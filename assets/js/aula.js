@@ -74,6 +74,7 @@
       vistos.add(videos[atual].id);
       gravar(nomeVistos, [...vistos]);
       marcar();
+      document.dispatchEvent(new Event("video-visto"));
       if (atual + 1 < videos.length) tocar(atual + 1, true);
     });
     if (visor) {
@@ -86,6 +87,40 @@
   }
   montarPlayer($("#aula"), dados.videos, "videos-vistos");
   montarPlayer($("#exercicios-video"), dados.videos_exercicios, "exercicios-vistos");
+
+  /* ---------- Aula concluída ---------- */
+  const CHAVE_CONCLUIDAS = "curso-python:concluidas";
+  const lerConcluidas = () => { try { return new Set(JSON.parse(localStorage.getItem(CHAVE_CONCLUIDAS)) || []); } catch { return new Set(); } };
+  const btnConcluir = $("#btn-concluir");
+  const estadoConcluida = $("#estado-concluida");
+  function mostrarConcluida(msg) {
+    if (!btnConcluir) return;
+    const feita = lerConcluidas().has(dados.numero);
+    btnConcluir.setAttribute("aria-pressed", String(feita));
+    btnConcluir.textContent = feita ? "✓ Aula concluída (clique para desmarcar)" : "✓ Marcar aula como concluída";
+    btnConcluir.classList.toggle("secundario", feita);
+    estadoConcluida.textContent = msg || (feita ? "Concluída. Siga para a próxima aula quando quiser."
+      : "Quando você assistir todos os vídeos, ela é marcada sozinha.");
+  }
+  function definirConcluida(feita, msg) {
+    const lista = lerConcluidas();
+    if (feita) lista.add(dados.numero); else lista.delete(dados.numero);
+    localStorage.setItem(CHAVE_CONCLUIDAS, JSON.stringify([...lista]));
+    mostrarConcluida(msg);
+  }
+  function viuTudo() {
+    const vistos = new Set([...ler("videos-vistos", []), ...ler("exercicios-vistos", [])]);
+    return [...dados.videos, ...dados.videos_exercicios].every((v) => vistos.has(v.id));
+  }
+  if (btnConcluir) {
+    btnConcluir.addEventListener("click", () => definirConcluida(!lerConcluidas().has(dados.numero)));
+    document.addEventListener("video-visto", () => {
+      if (viuTudo() && !lerConcluidas().has(dados.numero))
+        definirConcluida(true, "Você assistiu todos os vídeos, então marquei esta aula como concluída.");
+    });
+    if (viuTudo() && !lerConcluidas().has(dados.numero)) definirConcluida(true);
+    else mostrarConcluida();
+  }
 
   /* ---------- Prática com Pyodide ---------- */
   const workerUrl = $("#pratica").dataset.worker + location.search;
