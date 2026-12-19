@@ -1,7 +1,10 @@
 /* Worker do tipo módulo. Roda o código do aluno com Pyodide, fora da página, para não travar o navegador. */
-const PYODIDE_URL = (self.location.search.match(/pyodide=([^&]+)/) || [])[1]
-  ? decodeURIComponent(self.location.search.match(/pyodide=([^&]+)/)[1])
-  : "https://cdn.jsdelivr.net/npm/pyodide@314.0.8/";
+const PERSONALIZADO = (self.location.search.match(/pyodide=([^&]+)/) || [])[1];
+// Tenta os endereços oficiais do Pyodide na ordem; o primeiro que carregar é usado.
+const ENDERECOS = PERSONALIZADO ? [decodeURIComponent(PERSONALIZADO)] : [
+  "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/",
+  "https://cdn.jsdelivr.net/npm/pyodide@314.0.8/",
+];
 
 
 const HARNESS = `
@@ -95,10 +98,16 @@ const DO_PYPI = ["seaborn", "plotly"];   // puro Python: vêm do PyPI via microp
 const carregados = new Set();
 
 let pronto = (async () => {
-  const { loadPyodide } = await import(PYODIDE_URL + "pyodide.mjs");
-  const py = await loadPyodide({ indexURL: PYODIDE_URL });
-  py.runPython(HARNESS);
-  return py;
+  let ultimoErro;
+  for (const url of ENDERECOS) {
+    try {
+      const { loadPyodide } = await import(url + "pyodide.mjs");
+      const py = await loadPyodide({ indexURL: url });
+      py.runPython(HARNESS);
+      return py;
+    } catch (e) { ultimoErro = e; }
+  }
+  throw ultimoErro;
 })();
 
 self.onmessage = async (ev) => {
