@@ -105,3 +105,34 @@ video { width: 100%; border-radius: 12px; background: #000; aspect-ratio: 16/9; 
 li.concluida > a, p.concluida > a { color: var(--ok); }
 .progresso-curso { font-weight: 600; margin-top: 12px; }
 @media (max-width: 640px) { .nav-aulas .botao { max-width: 100%; width: 100%; } }
+
+/* Menu lateral com todas as aulas */
+.pagina:has(.com-menu) { max-width: 1500px; }
+.com-menu { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px; align-items: start; }
+.menu-aulas { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; background: var(--cartao);
+  border: 1px solid var(--borda); border-radius: 12px; padding: 12px 10px; font-size: .92rem; }
+.menu-inicio { display: block; font-weight: 700; text-decoration: none; padding: 6px 8px; color: var(--azul-escuro); }
+.menu-progresso { margin: 0 8px 6px; color: var(--suave); font-size: .82rem; }
+.menu-trilha { margin: 14px 8px 4px; font-size: .75rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--azul); }
+.menu-bloco { border-top: 1px solid var(--borda); }
+.menu-bloco summary { cursor: pointer; padding: 9px 8px; font-weight: 700; color: var(--azul-escuro); list-style-position: inside; }
+.menu-bloco summary:hover { background: var(--fundo); border-radius: 8px; }
+.menu-bloco ol { list-style: none; margin: 0 0 8px; padding: 0; }
+.menu-bloco a { display: flex; gap: 10px; align-items: flex-start; padding: 7px 8px; border-radius: 8px; text-decoration: none;
+  color: var(--texto); border-left: 3px solid transparent; }
+.menu-bloco a:hover { background: var(--fundo); }
+.menu-bloco a[aria-current="page"] { background: #eaf2fb; border-left-color: var(--amarelo); font-weight: 600; }
+.menu-num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--fundo); display: grid; place-items: center;
+  font-size: .8rem; font-weight: 700; color: var(--azul-escuro); }
+.menu-texto { line-height: 1.3; }
+.menu-texto small { display: block; color: var(--suave); font-size: .72rem; font-weight: 600; }
+.item-projeto .menu-num { background: #fff6d6; }
+li.concluida .menu-num { background: var(--ok); color: #fff; font-size: 0; }
+li.concluida .menu-num::after { content: "✓"; font-size: .85rem; }
+.abrir-menu { display: none; margin-bottom: 12px; }
+@media (max-width: 1000px) {
+  .com-menu { grid-template-columns: minmax(0, 1fr); }
+  .abrir-menu { display: inline-flex; }
+  .menu-aulas { display: none; position: static; max-height: 70vh; }
+  .menu-aulas.aberto { display: block; }
+}

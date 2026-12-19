@@ -18,7 +18,7 @@
   function abrirAba(id) {
     botoesAba.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.aba === id)));
     document.querySelectorAll(".painel").forEach((p) => (p.hidden = p.id !== id));
-    history.replaceState(null, "", "#" + id);
+    history.replaceState(null, "", id === "aula" ? location.pathname + location.search : "#" + id);
   }
   botoesAba.forEach((b) => b.addEventListener("click", () => abrirAba(b.dataset.aba)));
   abrirAba(location.hash.slice(1) && document.getElementById(location.hash.slice(1)) ? location.hash.slice(1) : "aula");
@@ -88,6 +88,28 @@
   montarPlayer($("#aula"), dados.videos, "videos-vistos");
   montarPlayer($("#exercicios-video"), dados.videos_exercicios, "exercicios-vistos");
 
+  /* ---------- Menu lateral de aulas ---------- */
+  const menu = $("#menu-aulas");
+  const btnMenu = $("#abrir-menu");
+  function atualizarMenu() {
+    if (!menu) return;
+    let feitas;
+    try { feitas = new Set(JSON.parse(localStorage.getItem("curso-python:concluidas")) || []); } catch { feitas = new Set(); }
+    const itens = menu.querySelectorAll("li[data-aula]");
+    let n = 0;
+    itens.forEach((li) => { const ok = feitas.has(Number(li.dataset.aula)); li.classList.toggle("concluida", ok); if (ok) n++; });
+    $("#menu-progresso").textContent = `${n} de ${itens.length} concluídas`;
+  }
+  if (btnMenu && menu) {
+    btnMenu.addEventListener("click", () => {
+      const aberto = menu.classList.toggle("aberto");
+      btnMenu.setAttribute("aria-expanded", String(aberto));
+    });
+  }
+  const itemAtual = menu?.querySelector('[aria-current="page"]');
+  if (itemAtual) menu.scrollTop = Math.max(0, itemAtual.offsetTop - menu.clientHeight / 2);
+  atualizarMenu();
+
   /* ---------- Aula concluída ---------- */
   const CHAVE_CONCLUIDAS = "curso-python:concluidas";
   const lerConcluidas = () => { try { return new Set(JSON.parse(localStorage.getItem(CHAVE_CONCLUIDAS)) || []); } catch { return new Set(); } };
@@ -108,6 +130,7 @@
     if (feita) lista.add(dados.numero); else lista.delete(dados.numero);
     localStorage.setItem(CHAVE_CONCLUIDAS, JSON.stringify([...lista]));
     mostrarConcluida(msg);
+    atualizarMenu();
   }
   function viuTudo() {
     const vistos = new Set([...ler("videos-vistos", []), ...ler("exercicios-vistos", [])]);
