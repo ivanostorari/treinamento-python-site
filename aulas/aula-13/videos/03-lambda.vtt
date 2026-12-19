@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.843
+A lambda é uma função pequena, sem nome, escrita em uma linha.
+
+2
+00:00:04.293 --> 00:00:10.214
+Lambda, os parâmetros, dois-pontos, e uma expressão, que é devolvida automaticamente.
+
+3
+00:00:10.664 --> 00:00:13.508
+As duas versões aqui fazem a mesma coisa.
+
+4
+00:00:13.958 --> 00:00:18.602
+Mas a lambda brilha mesmo quando é usada direto como argumento de outra função.
+
+5
+00:00:19.952 --> 00:00:24.318
+O uso mais comum: o parâmetro key do sorted, do max e do min.
+
+6
+00:00:24.768 --> 00:00:27.380
+Tenho uma lista de alunos com nome e nota.
+
+7
+00:00:27.830 --> 00:00:29.641
+Quero ordenar pela nota.
+
+8
+00:00:30.091 --> 00:00:33.795
+A lambda recebe um aluno e devolve a posição um, a nota.
+
+9
+00:00:34.245 --> 00:00:36.660
+O sorted usa esse valor para comparar.
+
+10
+00:00:37.110 --> 00:00:39.977
+Com reverse, a maior nota vem primeiro.
+
+11
+00:00:41.327 --> 00:00:43.533
+Com uma lista de dicionários é igual.
+
+12
+00:00:43.983 --> 00:00:46.630
+O min com key encontra o produto mais barato.
+
+13
+00:00:47.080 --> 00:00:50.308
+E o filter usa uma lambda para dizer quais itens ficam.
+
+14
+00:00:50.758 --> 00:00:56.737
+Na prática, muita gente prefere uma compreensão de lista no lugar do filter, porque é mais fácil de ler.
+
+15
+00:00:58.087 --> 00:01:01.036
+Fechando a aula e o conteúdo do bloco três.
+
+16
+00:01:01.486 --> 00:01:04.458
+Variáveis locais vivem só dentro da função.
+
+17
+00:01:04.908 --> 00:01:06.301
+Evite global.
+
+18
+00:01:06.751 --> 00:01:11.430
+Asterisco recebe vários argumentos numa tupla, dois asteriscos num dicionário.
+
+19
+00:01:11.880 --> 00:01:15.758
+E lambdas são perfeitas para o key do sorted, max e min.
+
+20
+00:01:16.208 --> 00:01:21.653
+Depois dos exercícios, vem o projetinho: uma agenda de contatos completa no terminal.
+
+21
+00:01:22.103 --> 00:01:23.182
+Até lá!

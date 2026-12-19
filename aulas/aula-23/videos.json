@@ -1,0 +1,58 @@
+{
+ "videos": [
+  {
+   "id": "01-datas",
+   "titulo": "Datas e horas a fundo",
+   "duracao": 84,
+   "mp4": "01-datas.mp4",
+   "vtt": "01-datas.vtt",
+   "poster": "slides/01-datas-01.png",
+   "slides": [
+    "slides/01-datas-01.png",
+    "slides/01-datas-02.png",
+    "slides/01-datas-03.png",
+    "slides/01-datas-04.png"
+   ]
+  },
+  {
+   "id": "02-regex",
+   "titulo": "Expressões regulares",
+   "duracao": 100,
+   "mp4": "02-regex.mp4",
+   "vtt": "02-regex.vtt",
+   "poster": "slides/02-regex-01.png",
+   "slides": [
+    "slides/02-regex-01.png",
+    "slides/02-regex-02.png",
+    "slides/02-regex-03.png",
+    "slides/02-regex-04.png"
+   ]
+  },
+  {
+   "id": "03-stdlib",
+   "titulo": "Mais módulos úteis",
+   "duracao": 65,
+   "mp4": "03-stdlib.mp4",
+   "vtt": "03-stdlib.vtt",
+   "poster": "slides/03-stdlib-01.png",
+   "slides": [
+    "slides/03-stdlib-01.png",
+    "slides/03-stdlib-02.png",
+    "slides/03-stdlib-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-emails",
+   "titulo": "Exercício resolvido: extraindo e-mails",
+   "duracao": 21,
+   "mp4": "ex1-emails.mp4",
+   "vtt": "ex1-emails.vtt",
+   "poster": "slides/ex1-emails-01.png",
+   "slides": [
+    "slides/ex1-emails-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.392
+O break interrompe o laço imediatamente.
+
+2
+00:00:02.842 --> 00:00:08.821
+Aqui, eu percorro de um a noventa e nove, mas quando n ao quadrado passar de cinquenta, paro.
+
+3
+00:00:09.271 --> 00:00:14.530
+Oito ao quadrado é sessenta e quatro, então o laço para no oito, sem mostrá-lo.
+
+4
+00:00:14.980 --> 00:00:16.977
+A saída vai de um a sete.
+
+5
+00:00:18.327 --> 00:00:20.347
+Já o continue não para o laço.
+
+6
+00:00:20.797 --> 00:00:23.816
+Ele só pula o resto daquela volta e vai para a próxima.
+
+7
+00:00:24.266 --> 00:00:28.248
+Aqui, quando n for múltiplo de três, o continue pula o print.
+
+8
+00:00:28.698 --> 00:00:33.446
+Resultado: um, dois, quatro, cinco, sete, oito, dez.
+
+9
+00:00:34.796 --> 00:00:39.266
+Um recurso pouco conhecido, mas lindo: o for pode ter um else.
+
+10
+00:00:39.716 --> 00:00:42.514
+Ele roda só se o laço terminar sem break.
+
+11
+00:00:42.964 --> 00:00:45.344
+Aqui procuro um divisor de noventa e um.
+
+12
+00:00:45.794 --> 00:00:48.070
+Se encontrar, mostro e paro.
+
+13
+00:00:48.520 --> 00:00:52.990
+Se o laço terminar sem achar nenhum, o else diz que o número é primo.
+
+14
+00:00:53.440 --> 00:00:56.632
+Noventa e um é divisível por sete, então não é primo.

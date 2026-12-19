@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:04.363
+Na aula passada você aprendeu o while.
+
+3
+00:00:04.813 --> 00:00:08.005
+Hoje vem o laço mais usado do Python: o for.
+
+4
+00:00:08.455 --> 00:00:14.725
+Ele é perfeito quando você sabe quantas vezes quer repetir, ou quando quer passar por cada item de alguma coisa.
+
+5
+00:00:16.075 --> 00:00:17.154
+Compare.
+
+6
+00:00:17.604 --> 00:00:23.084
+Com while, para contar de um a cinco, eu preciso criar o contador, testar e somar um.
+
+7
+00:00:23.534 --> 00:00:27.412
+Com for, uma linha resolve: for n in range um vírgula seis.
+
+8
+00:00:27.862 --> 00:00:31.194
+O for cria, atualiza e para o contador sozinho.
+
+9
+00:00:31.644 --> 00:00:34.709
+Menos código, e impossível esquecer o mais um.
+
+10
+00:00:36.059 --> 00:00:38.416
+O range gera uma sequência de números.
+
+11
+00:00:38.866 --> 00:00:43.475
+Com um valor só, range de cinco, começa em zero e vai até quatro.
+
+12
+00:00:43.925 --> 00:00:46.955
+Com dois valores, você diz o início e o fim.
+
+13
+00:00:47.405 --> 00:00:50.087
+E com três, o terceiro é o passo.
+
+14
+00:00:50.537 --> 00:00:54.217
+O detalhe que mais confunde: o número final nunca entra.
+
+15
+00:00:54.667 --> 00:00:56.920
+Range de um a seis para no cinco.
+
+16
+00:00:58.270 --> 00:01:01.544
+Com passo negativo, o range conta para trás.
+
+17
+00:01:01.994 --> 00:01:07.172
+De dez até zero, com passo menos um, mostra dez, nove, oito, até um.
+
+18
+00:01:07.622 --> 00:01:10.478
+Lembre, o zero não entra, porque o fim nunca entra.
+
+19
+00:01:11.828 --> 00:01:19.223
+Se você só quer repetir algo um número de vezes, e não precisa do número em si, é costume usar o sublinhado como nome da variável.
+
+20
+00:01:19.673 --> 00:01:23.029
+Ele diz para quem lê: aqui eu não vou usar esse valor.

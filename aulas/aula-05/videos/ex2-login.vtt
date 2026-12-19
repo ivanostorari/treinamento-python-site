@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.712
+Um login simples: o usuário precisa ser admin e a senha precisa ser um dois três quatro.
+
+2
+00:00:06.162 --> 00:00:09.448
+As duas condições ao mesmo tempo, então uso and.
+
+3
+00:00:09.898 --> 00:00:13.090
+Se qualquer uma estiver errada, acesso negado.
+
+4
+00:00:13.540 --> 00:00:19.195
+É só um exercício, claro: num sistema real, senhas nunca ficam escritas no código.

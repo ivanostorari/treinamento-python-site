@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.631
+O Livro é uma dataclass com título, autor, ISBN e disponível, que começa verdadeiro.
+
+2
+00:00:06.081 --> 00:00:10.075
+O Usuário guarda o nome e a lista de emprestados, criada no init.
+
+3
+00:00:10.525 --> 00:00:15.552
+O limite de três livros é um atributo de classe, compartilhado por todos.
+
+4
+00:00:16.002 --> 00:00:19.624
+E pode pegar responde se o usuário ainda tem espaço.
+
+5
+00:00:20.974 --> 00:00:26.291
+A Biblioteca guarda os livros num dicionário, com o ISBN como chave, para achar rápido.
+
+6
+00:00:26.741 --> 00:00:29.319
+O método emprestar é onde as regras moram.
+
+7
+00:00:29.769 --> 00:00:32.451
+Se o livro não existe, lança KeyError.
+
+8
+00:00:32.901 --> 00:00:39.228
+Se já está emprestado, ou se o usuário atingiu o limite, lança ValueError com uma mensagem clara.
+
+9
+00:00:39.678 --> 00:00:44.868
+Só se tudo estiver certo, o livro fica indisponível e vai para a lista do usuário.
+
+10
+00:00:46.218 --> 00:00:47.669
+E os testes.
+
+11
+00:00:48.119 --> 00:00:52.206
+O primeiro empresta e devolve um livro, conferindo a lista de disponíveis.
+
+12
+00:00:52.656 --> 00:00:56.313
+O segundo garante que um livro já emprestado é recusado.
+
+13
+00:00:56.763 --> 00:01:02.219
+Com esses testes, se alguém mexer no código e quebrar uma regra, você descobre na hora.
+
+14
+00:01:02.669 --> 00:01:07.662
+Agora é com você: construa a biblioteca etapa por etapa na aba Pratique.

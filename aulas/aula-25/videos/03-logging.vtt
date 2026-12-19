@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.029
+Quando um script roda sozinho, de madrugada, ninguém vê os prints.
+
+2
+00:00:04.479 --> 00:00:07.219
+Por isso, scripts profissionais usam logging.
+
+3
+00:00:07.669 --> 00:00:15.494
+Ele grava um diário num arquivo, com data, hora e nível de importância: info para o normal, warning para algo estranho, error para falhas.
+
+4
+00:00:15.944 --> 00:00:20.530
+No dia seguinte, você abre o arquivo e sabe exatamente o que aconteceu.
+
+5
+00:00:21.880 --> 00:00:24.910
+E para o script rodar sozinho, todos os dias?
+
+6
+00:00:25.360 --> 00:00:32.395
+No Windows, use o Agendador de Tarefas: crie uma tarefa que executa python com o caminho do seu script, no horário que quiser.
+
+7
+00:00:32.845 --> 00:00:40.717
+No Mac e no Linux, use o cron: a linha zero, oito, asterisco, asterisco, asterisco quer dizer todo dia às oito da manhã.
+
+8
+00:00:41.167 --> 00:00:44.093
+Pronto, você tem um robô trabalhando para você.
+
+9
+00:00:45.443 --> 00:00:46.592
+Fechando.
+
+10
+00:00:47.042 --> 00:00:50.258
+Pathlib e shutil movem, copiam e renomeiam.
+
+11
+00:00:50.708 --> 00:00:52.589
+Sempre simule antes.
+
+12
+00:00:53.039 --> 00:00:56.824
+Argparse transforma o script numa ferramenta de linha de comando.
+
+13
+00:00:57.274 --> 00:00:58.992
+Logging registra tudo.
+
+14
+00:00:59.442 --> 00:01:01.450
+E o agendador roda sozinho.
+
+15
+00:01:01.900 --> 00:01:07.880
+Na próxima aula, um assunto avançado: fazer várias coisas ao mesmo tempo, com threads e asyncio.
+
+16
+00:01:08.330 --> 00:01:09.444
+Até lá!

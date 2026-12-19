@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.322
+Uma thread é uma linha de execução.
+
+2
+00:00:02.772 --> 00:00:07.044
+Com várias threads, o programa pode esperar várias coisas ao mesmo tempo.
+
+3
+00:00:07.494 --> 00:00:11.488
+O jeito mais simples e seguro de usar threads é o ThreadPoolExecutor.
+
+4
+00:00:11.938 --> 00:00:17.813
+Criamos um grupo de cinco trabalhadores, e o executor map distribui as URLs entre eles.
+
+5
+00:00:18.263 --> 00:00:23.731
+Resultado: as cinco esperas acontecem juntas, e o total cai de cinco segundos para um.
+
+6
+00:00:24.181 --> 00:00:27.954
+E o map devolve os resultados na mesma ordem das entradas.
+
+7
+00:00:29.304 --> 00:00:30.605
+Cuidados.
+
+8
+00:00:31.055 --> 00:00:33.307
+As threads dividem a mesma memória.
+
+9
+00:00:33.757 --> 00:00:39.016
+Se duas alteram a mesma variável ao mesmo tempo, o resultado pode sair errado.
+
+10
+00:00:39.466 --> 00:00:48.023
+Por isso, prefira funções que recebem dados e devolvem resultados, sem mexer em variáveis globais, exatamente como o executor map faz.
+
+11
+00:00:48.473 --> 00:00:55.149
+E saiba que o Python tradicional tem o GIL, uma trava que deixa só uma thread executar código Python por vez.
+
+12
+00:00:55.599 --> 00:00:59.383
+Na espera isso não atrapalha, mas no cálculo pesado, sim.

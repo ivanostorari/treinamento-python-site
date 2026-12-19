@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.400
+Chegamos ao projeto final do Treinamento Python dois mil e vinte e sete!
+
+2
+00:00:04.850 --> 00:00:11.340
+Você vai construir, de ponta a ponta, um modelo que estima o preço de um imóvel a partir das suas características.
+
+3
+00:00:11.790 --> 00:00:15.656
+É o tipo de projeto que vai direto para o seu portfólio no GitHub.
+
+4
+00:00:17.006 --> 00:00:21.778
+O problema: uma imobiliária quer sugerir o preço de anúncio de cada imóvel novo.
+
+5
+00:00:22.228 --> 00:00:27.301
+As entradas são área, quartos, vagas de garagem, idade do imóvel e bairro.
+
+6
+00:00:27.751 --> 00:00:29.447
+A saída é o preço.
+
+7
+00:00:29.897 --> 00:00:31.789
+E como medimos o sucesso?
+
+8
+00:00:32.239 --> 00:00:38.880
+Com o MAE, o erro médio em reais, que precisa ser bem menor que o de um modelo bobo, que chuta sempre a média.
+
+9
+00:00:40.230 --> 00:00:43.132
+As etapas são as do fluxo que você aprendeu.
+
+10
+00:00:43.582 --> 00:00:45.231
+Explorar os dados.
+
+11
+00:00:45.681 --> 00:00:47.167
+Criar o baseline.
+
+12
+00:00:47.617 --> 00:00:50.392
+Montar o pipeline com a regressão linear.
+
+13
+00:00:50.842 --> 00:00:53.721
+Testar uma floresta aleatória e comparar.
+
+14
+00:00:54.171 --> 00:00:57.329
+E salvar o melhor modelo para prever imóveis novos.
+
+15
+00:00:57.779 --> 00:01:02.945
+Na aba Pratique, os dados são simulados no mesmo formato de bases reais.
+
+16
+00:01:03.395 --> 00:01:08.086
+Depois, repita com dados de verdade, como as bases de imóveis do Kaggle.

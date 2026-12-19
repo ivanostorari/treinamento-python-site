@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:04.165
+Hoje é uma das aulas mais práticas do curso.
+
+3
+00:00:04.615 --> 00:00:12.440
+Você vai aprender a fazer o Python trabalhar por você: organizar arquivos, renomear em massa, gerar relatórios, tudo com um comando.
+
+4
+00:00:12.890 --> 00:00:15.862
+Tarefas que levariam uma tarde viram segundos.
+
+5
+00:00:17.212 --> 00:00:19.906
+Pense nas tarefas repetitivas do seu dia.
+
+6
+00:00:20.356 --> 00:00:25.546
+Organizar a pasta de downloads, separando PDFs, imagens e planilhas.
+
+7
+00:00:25.996 --> 00:00:28.631
+Renomear centenas de fotos com a data.
+
+8
+00:00:29.081 --> 00:00:31.658
+Juntar vários arquivos CSV num só.
+
+9
+00:00:32.108 --> 00:00:33.502
+Fazer um backup.
+
+10
+00:00:33.952 --> 00:00:39.165
+Se você faz algo do mesmo jeito mais de três vezes, provavelmente vale um script.
+
+11
+00:00:40.514 --> 00:00:42.105
+Olha um script real.
+
+12
+00:00:42.555 --> 00:00:45.910
+Um dicionário diz para qual pasta vai cada extensão.
+
+13
+00:00:46.360 --> 00:00:51.236
+Path home barra Downloads é a sua pasta de downloads, em qualquer sistema.
+
+14
+00:00:51.686 --> 00:00:53.811
+Iterdir percorre os arquivos.
+
+15
+00:00:54.261 --> 00:01:01.436
+Para cada um cuja extensão está no dicionário, crio a pasta de destino, se ainda não existir, e movo o arquivo com shutil move.
+
+16
+00:01:01.886 --> 00:01:05.590
+Doze linhas, e a sua pasta fica organizada para sempre.
+
+17
+00:01:06.939 --> 00:01:13.093
+Renomear em massa: glob encontra todos os jpg, sorted ordena, e enumerate numera a partir de um.
+
+18
+00:01:13.543 --> 00:01:21.147
+With name troca o nome mantendo a pasta, e o dois-pontos zero três d preenche com zeros: viagem zero zero um, zero zero dois.
+
+19
+00:01:21.597 --> 00:01:27.809
+Dica de segurança: antes de renomear de verdade, rode só com o print, para conferir o que vai acontecer.

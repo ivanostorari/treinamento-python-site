@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.975
+Olá!
+
+2
+00:00:01.425 --> 00:00:05.001
+Na aula passada você criou suas primeiras classes.
+
+3
+00:00:05.451 --> 00:00:11.558
+Hoje vamos ver como uma classe pode aproveitar tudo o que outra já tem, sem copiar e colar código.
+
+4
+00:00:12.008 --> 00:00:13.587
+Isso se chama herança.
+
+5
+00:00:14.937 --> 00:00:17.212
+Imagine um sistema de animais.
+
+6
+00:00:17.662 --> 00:00:20.240
+Todo animal tem nome e sabe comer.
+
+7
+00:00:20.690 --> 00:00:23.232
+Mas o cachorro late, e o gato mia.
+
+8
+00:00:23.682 --> 00:00:33.133
+Em vez de repetir nome e comer em cada classe, criamos uma classe mãe Animal com o que é comum, e as classes filhas herdam isso e acrescentam o que é delas.
+
+9
+00:00:33.583 --> 00:00:38.366
+A regra para saber se cabe herança: a frase é um precisa fazer sentido.
+
+10
+00:00:38.816 --> 00:00:40.581
+Um cachorro é um animal.
+
+11
+00:00:41.031 --> 00:00:42.250
+Faz sentido.
+
+12
+00:00:43.600 --> 00:00:49.614
+Para herdar, coloque a classe mãe entre parênteses: class Cachorro, abre parênteses, Animal.
+
+13
+00:00:50.064 --> 00:00:51.074
+Pronto.
+
+14
+00:00:51.524 --> 00:00:56.899
+O Cachorro não tem init nem comer escritos nele, mas tem os dois, herdados do Animal.
+
+15
+00:00:57.349 --> 00:00:59.822
+E ainda tem o latir, que é só dele.
+
+16
+00:01:00.272 --> 00:01:03.604
+Em C sharp seria class Cachorro dois-pontos Animal.

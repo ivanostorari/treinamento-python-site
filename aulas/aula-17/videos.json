@@ -1,0 +1,70 @@
+{
+ "videos": [
+  {
+   "id": "01-venv",
+   "titulo": "Ambientes virtuais",
+   "duracao": 87,
+   "mp4": "01-venv.mp4",
+   "vtt": "01-venv.vtt",
+   "poster": "slides/01-venv-01.png",
+   "slides": [
+    "slides/01-venv-01.png",
+    "slides/01-venv-02.png",
+    "slides/01-venv-03.png",
+    "slides/01-venv-04.png"
+   ]
+  },
+  {
+   "id": "02-pep8",
+   "titulo": "PEP 8: o estilo do Python",
+   "duracao": 74,
+   "mp4": "02-pep8.mp4",
+   "vtt": "02-pep8.vtt",
+   "poster": "slides/02-pep8-01.png",
+   "slides": [
+    "slides/02-pep8-01.png",
+    "slides/02-pep8-02.png",
+    "slides/02-pep8-03.png",
+    "slides/02-pep8-04.png"
+   ]
+  },
+  {
+   "id": "03-ferramentas",
+   "titulo": "Ferramentas que ajudam",
+   "duracao": 50,
+   "mp4": "03-ferramentas.mp4",
+   "vtt": "03-ferramentas.vtt",
+   "poster": "slides/03-ferramentas-01.png",
+   "slides": [
+    "slides/03-ferramentas-01.png",
+    "slides/03-ferramentas-02.png"
+   ]
+  },
+  {
+   "id": "04-codigo-limpo",
+   "titulo": "Código limpo na prática",
+   "duracao": 77,
+   "mp4": "04-codigo-limpo.mp4",
+   "vtt": "04-codigo-limpo.vtt",
+   "poster": "slides/04-codigo-limpo-01.png",
+   "slides": [
+    "slides/04-codigo-limpo-01.png",
+    "slides/04-codigo-limpo-02.png",
+    "slides/04-codigo-limpo-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-refatorar",
+   "titulo": "Exercício resolvido: refatorando",
+   "duracao": 22,
+   "mp4": "ex1-refatorar.mp4",
+   "vtt": "ex1-refatorar.vtt",
+   "poster": "slides/ex1-refatorar-01.png",
+   "slides": [
+    "slides/ex1-refatorar-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.878
+Para entender o ganho, vamos simular um grupo de trabalhadores.
+
+2
+00:00:04.328 --> 00:00:07.161
+Cada trabalhador tem a hora em que fica livre.
+
+3
+00:00:07.611 --> 00:00:10.490
+Cada tarefa vai para quem fica livre primeiro.
+
+4
+00:00:10.940 --> 00:00:14.481
+No final, o tempo total é a hora do último a terminar.
+
+5
+00:00:14.931 --> 00:00:19.203
+Com um trabalhador, cinco tarefas de um segundo levam cinco segundos.
+
+6
+00:00:19.653 --> 00:00:22.242
+Com cinco trabalhadores, um segundo.
+
+7
+00:00:22.692 --> 00:00:25.711
+É exatamente o que o ThreadPoolExecutor faz.

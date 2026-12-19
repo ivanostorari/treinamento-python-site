@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.168
+Crie uma função de média que aceite qualquer quantidade de notas.
+
+2
+00:00:04.618 --> 00:00:07.381
+Com asterisco, as notas chegam numa tupla.
+
+3
+00:00:07.831 --> 00:00:12.881
+Mas cuidado: se ninguém passar nada, len é zero e daria divisão por zero.
+
+4
+00:00:13.331 --> 00:00:17.418
+Por isso, testo antes: se não houver notas, devolvo zero.
+
+5
+00:00:17.868 --> 00:00:21.073
+Uma tupla vazia é considerada falsa no if.

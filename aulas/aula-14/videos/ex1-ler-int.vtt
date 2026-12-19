@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.646
+Vamos transformar o padrão de entrada segura numa função.
+
+2
+00:00:04.096 --> 00:00:10.574
+Dentro de um while True, tento converter e já devolvo com return, que sai da função e do laço ao mesmo tempo.
+
+3
+00:00:11.024 --> 00:00:13.462
+Se der erro, aviso e repito.
+
+4
+00:00:13.912 --> 00:00:18.126
+Agora, em qualquer programa, ler um inteiro com segurança é uma linha só.

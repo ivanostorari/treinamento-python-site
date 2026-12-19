@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-big-o",
+   "titulo": "Quanto custa um algoritmo",
+   "duracao": 71,
+   "mp4": "01-big-o.mp4",
+   "vtt": "01-big-o.vtt",
+   "poster": "slides/01-big-o-01.png",
+   "slides": [
+    "slides/01-big-o-01.png",
+    "slides/01-big-o-02.png",
+    "slides/01-big-o-03.png"
+   ]
+  },
+  {
+   "id": "02-estruturas",
+   "titulo": "Pilhas, filas e conjuntos",
+   "duracao": 60,
+   "mp4": "02-estruturas.mp4",
+   "vtt": "02-estruturas.vtt",
+   "poster": "slides/02-estruturas-01.png",
+   "slides": [
+    "slides/02-estruturas-01.png",
+    "slides/02-estruturas-02.png",
+    "slides/02-estruturas-03.png"
+   ]
+  },
+  {
+   "id": "03-busca-ordenacao",
+   "titulo": "Busca e ordenação",
+   "duracao": 118,
+   "mp4": "03-busca-ordenacao.mp4",
+   "vtt": "03-busca-ordenacao.vtt",
+   "poster": "slides/03-busca-ordenacao-01.png",
+   "slides": [
+    "slides/03-busca-ordenacao-01.png",
+    "slides/03-busca-ordenacao-02.png",
+    "slides/03-busca-ordenacao-03.png",
+    "slides/03-busca-ordenacao-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-parenteses",
+   "titulo": "Exercício resolvido: parênteses balanceados",
+   "duracao": 27,
+   "mp4": "ex1-parenteses.mp4",
+   "vtt": "ex1-parenteses.vtt",
+   "poster": "slides/ex1-parenteses-01.png",
+   "slides": [
+    "slides/ex1-parenteses-01.png"
+   ]
+  }
+ ]
+}

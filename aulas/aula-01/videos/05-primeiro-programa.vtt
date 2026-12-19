@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.324
+Chegou a hora!
+
+2
+00:00:01.774 --> 00:00:11.270
+No arquivo ola ponto py, escreva exatamente isto: print, abre parênteses, aspas, Olá, mundo, exclamação, fecha aspas, fecha parênteses.
+
+3
+00:00:11.720 --> 00:00:13.892
+Preste atenção nos detalhes.
+
+4
+00:00:14.342 --> 00:00:18.858
+O texto fica entre aspas, e as aspas ficam dentro dos parênteses.
+
+5
+00:00:20.208 --> 00:00:22.530
+Salve o arquivo com Control S.
+
+6
+00:00:22.980 --> 00:00:27.914
+Agora clique no botão de play, aquele triângulo no canto de cima, à direita.
+
+7
+00:00:28.364 --> 00:00:32.857
+Lá embaixo vai abrir o terminal, e vai aparecer: Olá, mundo!
+
+8
+00:00:33.307 --> 00:00:34.596
+Parabéns!
+
+9
+00:00:35.046 --> 00:00:38.529
+Você acabou de escrever e rodar o seu primeiro programa.
+
+10
+00:00:38.979 --> 00:00:43.077
+Pode parecer pouco, mas é assim que todo programador começou.
+
+11
+00:00:44.427 --> 00:00:46.110
+Lembra da receita?
+
+12
+00:00:46.560 --> 00:00:48.743
+As instruções seguem uma ordem.
+
+13
+00:00:49.193 --> 00:00:51.503
+Aqui eu tenho três linhas com print.
+
+14
+00:00:51.953 --> 00:00:54.937
+O Python lê a primeira linha e executa.
+
+15
+00:00:55.387 --> 00:00:56.931
+Depois a segunda.
+
+16
+00:00:57.381 --> 00:00:59.007
+Depois a terceira.
+
+17
+00:00:59.457 --> 00:01:01.465
+Sempre de cima para baixo.
+
+18
+00:01:01.915 --> 00:01:05.607
+Então na tela vão aparecer três linhas, nessa mesma ordem.
+
+19
+00:01:06.957 --> 00:01:11.311
+Agora, uma coisa que vai acontecer com você, e é ótimo que aconteça.
+
+20
+00:01:11.761 --> 00:01:15.023
+Olha este código: eu esqueci de fechar as aspas.
+
+21
+00:01:15.473 --> 00:01:17.726
+O Python mostra um SyntaxError.
+
+22
+00:01:18.176 --> 00:01:21.484
+Sintaxe são as regras de escrita da linguagem.
+
+23
+00:01:21.934 --> 00:01:24.744
+A mensagem diz que o texto não foi fechado.
+
+24
+00:01:25.194 --> 00:01:28.282
+A dica é: leia a mensagem de erro com calma.
+
+25
+00:01:28.732 --> 00:01:32.749
+Ela quase sempre diz em qual linha está o problema e o que aconteceu.
+
+26
+00:01:34.099 --> 00:01:35.783
+Mais um erro muito comum.
+
+27
+00:01:36.233 --> 00:01:38.926
+Aqui eu escrevi Print com P maiúsculo.
+
+28
+00:01:39.376 --> 00:01:44.392
+Para o Python, print com p minúsculo e Print com P maiúsculo são coisas diferentes.
+
+29
+00:01:44.842 --> 00:01:50.763
+Ele não conhece esse Print maiúsculo, e mostra um NameError, que quer dizer: não conheço esse nome.
+
+30
+00:01:51.213 --> 00:01:54.289
+Então, cuidado com maiúsculas e minúsculas.
+
+31
+00:01:55.639 --> 00:01:59.215
+Uma última ferramenta para este vídeo: os comentários.
+
+32
+00:01:59.665 --> 00:02:04.855
+Quando você coloca um jogo da velha numa linha, tudo que vem depois dele é ignorado pelo Python.
+
+33
+00:02:05.305 --> 00:02:09.542
+Serve para deixar anotações no código, explicando o que ele faz.
+
+34
+00:02:09.992 --> 00:02:15.751
+Pode ser numa linha sozinha, como na primeira linha, ou no final de uma instrução, como na segunda.
+
+35
+00:02:16.201 --> 00:02:22.726
+Comentários ajudam muito quando você volta a um código depois de um tempo, ou quando outra pessoa vai ler o que você escreveu.

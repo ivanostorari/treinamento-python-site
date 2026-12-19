@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.865
+Uma pilha funciona como uma pilha de pratos: o último que entra é o primeiro que sai.
+
+2
+00:00:05.315 --> 00:00:08.600
+Em Python, uma lista com append e pop já é uma pilha.
+
+3
+00:00:09.050 --> 00:00:14.704
+É assim que funciona o botão voltar do navegador e o desfazer, o control Z, dos editores.
+
+4
+00:00:16.054 --> 00:00:21.000
+Uma fila funciona como a fila do banco: o primeiro que chega é o primeiro atendido.
+
+5
+00:00:21.450 --> 00:00:29.693
+Você até poderia usar uma lista com pop zero, mas tirar do começo de uma lista é lento, O de n, porque todos os itens precisam andar uma posição.
+
+6
+00:00:30.143 --> 00:00:33.406
+O deque, do collections, tira do começo em O de um.
+
+7
+00:00:33.856 --> 00:00:35.887
+Para filas, use deque.
+
+8
+00:00:37.237 --> 00:00:42.392
+E os conjuntos, além da busca rápida, fazem operações de conjunto da matemática.
+
+9
+00:00:42.842 --> 00:00:46.395
+O e comercial dá a interseção, o que está nos dois.
+
+10
+00:00:46.845 --> 00:00:48.969
+A barra vertical, a união.
+
+11
+00:00:49.419 --> 00:00:51.265
+O menos, a diferença.
+
+12
+00:00:51.715 --> 00:00:55.071
+E converter uma lista em set remove os duplicados.
+
+13
+00:00:55.521 --> 00:00:58.853
+Em análise de dados, você vai usar isso o tempo todo.

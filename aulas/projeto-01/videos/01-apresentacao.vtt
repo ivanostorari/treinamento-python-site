@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.159
+Parabéns por chegar até aqui!
+
+2
+00:00:02.609 --> 00:00:05.280
+Você terminou as quatro primeiras aulas.
+
+3
+00:00:05.730 --> 00:00:13.218
+Agora é hora de juntar tudo num projeto de verdade: uma calculadora que divide a conta do restaurante entre os amigos, incluindo a gorjeta.
+
+4
+00:00:14.568 --> 00:00:16.646
+Olha como o programa vai ficar.
+
+5
+00:00:17.096 --> 00:00:22.251
+Ele pergunta o valor da conta, a porcentagem de gorjeta e quantas pessoas vão dividir.
+
+6
+00:00:22.701 --> 00:00:28.622
+Depois mostra um resumo bonito: a conta, a gorjeta, o total e quanto cada pessoa paga.
+
+7
+00:00:29.972 --> 00:00:33.838
+Antes de escrever qualquer código, um bom programador planeja.
+
+8
+00:00:34.288 --> 00:00:36.076
+Quais são as entradas?
+
+9
+00:00:36.526 --> 00:00:40.334
+O valor da conta, a porcentagem e o número de pessoas.
+
+10
+00:00:40.784 --> 00:00:42.839
+Quais contas preciso fazer?
+
+11
+00:00:43.289 --> 00:00:46.412
+A gorjeta, o total e o valor por pessoa.
+
+12
+00:00:46.862 --> 00:00:48.465
+E qual é a saída?
+
+13
+00:00:48.915 --> 00:00:51.596
+Um resumo com duas casas decimais.
+
+14
+00:00:52.046 --> 00:00:55.866
+Com isso no papel, o código praticamente se escreve sozinho.

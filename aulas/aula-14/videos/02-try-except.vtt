@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.241
+A estrutura é try e except.
+
+2
+00:00:02.691 --> 00:00:06.278
+No try, tentar, você coloca o código que pode dar problema.
+
+3
+00:00:06.728 --> 00:00:10.583
+No except, você diz o que fazer se uma exceção específica acontecer.
+
+4
+00:00:11.033 --> 00:00:18.208
+Se o usuário digitar trinta por extenso, em vez de quebrar, o programa mostra uma mensagem amigável e segue em frente.
+
+5
+00:00:19.558 --> 00:00:23.203
+Combinando com o while, você cria uma entrada à prova de erros.
+
+6
+00:00:23.653 --> 00:00:27.206
+Tento converter; se der certo, o break sai do laço.
+
+7
+00:00:27.656 --> 00:00:32.149
+Se der ValueError, mostro um aviso e o laço pergunta de novo.
+
+8
+00:00:32.599 --> 00:00:36.302
+Esse padrão é tão útil que vale a pena guardar numa função.
+
+9
+00:00:37.652 --> 00:00:41.066
+Você pode ter vários except, um para cada tipo de problema.
+
+10
+00:00:41.516 --> 00:00:44.906
+Se o usuário digitar uma letra, cai no ValueError.
+
+11
+00:00:45.356 --> 00:00:48.572
+Se digitar zero no B, cai no ZeroDivisionError.
+
+12
+00:00:49.022 --> 00:00:52.075
+Cada problema ganha a sua mensagem específica.
+
+13
+00:00:53.425 --> 00:00:55.097
+Um alerta importante.
+
+14
+00:00:55.547 --> 00:00:59.576
+Existe a forma except, sem nome nenhum, que captura qualquer exceção.
+
+15
+00:01:00.026 --> 00:01:07.317
+Parece prático, mas é perigoso: ele esconde até erros de digitação no seu código, e você fica sem saber o que aconteceu.
+
+16
+00:01:07.767 --> 00:01:10.077
+Capture as exceções que você espera.
+
+17
+00:01:10.527 --> 00:01:16.286
+Se realmente precisar de algo genérico, use except Exception as e, e mostre a mensagem de e.

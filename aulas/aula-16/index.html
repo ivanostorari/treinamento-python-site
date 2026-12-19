@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 16: Módulos, pacotes e pip</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 4. Código de verdade · Aula 16</p>
+<h1>Módulos, pacotes e pip</h1>
+<p class="sub">4 vídeos · cerca de 4 minutos · 7 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Importar módulos da biblioteca padrão de várias formas</li><li>Usar math, random, datetime e collections</li><li>Criar o seu próprio módulo e entender if __name__ == &quot;__main__&quot;</li><li>Instalar pacotes externos com pip</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-16-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-16-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Módulo = arquivo .py. import módulo, from módulo import nome, import módulo as apelido.</li><li>Biblioteca padrão: math, random, datetime, collections (Counter), string, json, csv...</li><li>Qualquer .py na mesma pasta pode ser importado; pacote = pasta com módulos.</li><li>if __name__ == &quot;__main__&quot;: código que só roda quando o arquivo é executado direto.</li><li>pip install pacote instala do PyPI; requirements.txt lista as dependências.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>ModuleNotFoundError: No module named &#x27;requests&#x27;</code></td><td>Instale com pip install requests (no ambiente certo).</td></tr><tr><td><code>Seu arquivo se chama random.py e o import quebra</code></td><td>Não dê aos seus arquivos nomes de módulos padrão.</td></tr><tr><td><code>&#x27;pip&#x27; não é reconhecido</code></td><td>Use python -m pip install ...</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://wiki.python.org.br/ExerciciosArquivos" target="_blank" rel="noopener">Python Brasil: Exercícios com Arquivos</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 16, "videos": [{"id": "01-import", "titulo": "Importando módulos", "duracao": 65, "mp4": "videos/01-import.mp4", "vtt": "videos/01-import.vtt", "poster": "videos/slides/01-import-01.png", "slides": ["videos/slides/01-import-01.png", "videos/slides/01-import-02.png", "videos/slides/01-import-03.png"]}, {"id": "02-biblioteca-padrao", "titulo": "Passeio pela biblioteca padrão", "duracao": 60, "mp4": "videos/02-biblioteca-padrao.mp4", "vtt": "videos/02-biblioteca-padrao.vtt", "poster": "videos/slides/02-biblioteca-padrao-01.png", "slides": ["videos/slides/02-biblioteca-padrao-01.png", "videos/slides/02-biblioteca-padrao-02.png", "videos/slides/02-biblioteca-padrao-03.png"]}, {"id": "03-seu-modulo", "titulo": "Criando o seu módulo", "duracao": 69, "mp4": "videos/03-seu-modulo.mp4", "vtt": "videos/03-seu-modulo.vtt", "poster": "videos/slides/03-seu-modulo-01.png", "slides": ["videos/slides/03-seu-modulo-01.png", "videos/slides/03-seu-modulo-02.png", "videos/slides/03-seu-modulo-03.png", "videos/slides/03-seu-modulo-04.png"]}, {"id": "04-pip", "titulo": "Instalando pacotes com pip", "duracao": 75, "mp4": "videos/04-pip.mp4", "vtt": "videos/04-pip.vtt", "poster": "videos/slides/04-pip-01.png", "slides": ["videos/slides/04-pip-01.png", "videos/slides/04-pip-02.png", "videos/slides/04-pip-03.png", "videos/slides/04-pip-04.png"]}], "videos_exercicios": [{"id": "ex1-dado", "titulo": "Exercício resolvido: rolando dados", "duracao": 21, "mp4": "videos/ex1-dado.mp4", "vtt": "videos/ex1-dado.vtt", "poster": "videos/slides/ex1-dado-01.png", "slides": ["videos/slides/ex1-dado-01.png"]}, {"id": "ex2-idade", "titulo": "Exercício resolvido: idade exata", "duracao": 19, "mp4": "videos/ex2-idade.mp4", "vtt": "videos/ex2-idade.vtt", "poster": "videos/slides/ex2-idade-01.png", "slides": ["videos/slides/ex2-idade-01.png"]}], "exercicios": [{"id": "raiz", "titulo": "math na prática", "enunciado": "Leia um número e mostre a raiz quadrada arredondada para cima com <code>math.ceil<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["10"]}, {"descricao": "10 → 4", "verificacao": "linhas[-1] == '4'", "entradas": ["10"]}, {"descricao": "16 → 4", "verificacao": "linhas[-1] == '4'", "entradas": ["16"]}, {"descricao": "Usa math", "verificacao": "'import math' in codigo or 'from math' in codigo"}], "dicas": ["import math", "math.sqrt e math.ceil", "print(math.ceil(math.sqrt(float(input()))))"], "solucao": "import math\nprint(math.ceil(math.sqrt(float(input()))))\n"}, {"id": "from-import", "titulo": "from ... import", "enunciado": "Importe <b>apenas<\/b> <code>pi<\/code> do módulo math e mostre <code>pi<\/code> com 2 casas decimais.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra 3.14", "verificacao": "linhas == ['3.14']"}, {"descricao": "Usa from math import pi", "verificacao": "'from math import pi' in codigo"}], "dicas": ["from math import pi", "f\"{pi:.2f}\"", "from math import pi\nprint(f\"{pi:.2f}\")"], "solucao": "from math import pi\nprint(f\"{pi:.2f}\")\n"}, {"id": "counter", "titulo": "Votação com Counter", "enunciado": "Crie <code>vencedor(votos)<\/code> que devolve o nome mais votado usando <code>collections.Counter<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Ana vence", "verificacao": "ns['vencedor'](['Ana', 'Bia', 'Ana']) == 'Ana'"}, {"descricao": "Usa Counter", "verificacao": "'Counter' in codigo"}], "dicas": ["from collections import Counter", "most_common(1) devolve [(nome, votos)].", "Counter(votos).most_common(1)[0][0]"], "solucao": "from collections import Counter\n\ndef vencedor(votos):\n    return Counter(votos).most_common(1)[0][0]\n"}, {"id": "dias", "titulo": "Dias até uma data", "enunciado": "Crie <code>dias_entre(a, b)<\/code> que recebe duas datas no formato <code>AAAA-MM-DD<\/code> e devolve quantos dias há de a até b.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Um mês", "verificacao": "ns['dias_entre']('2027-01-01', '2027-02-01') == 31"}, {"descricao": "Ano bissexto 2028", "verificacao": "ns['dias_entre']('2028-02-28', '2028-03-01') == 2"}], "dicas": ["date.fromisoformat converte o texto em data.", "Subtraia as datas e use .days.", "(date.fromisoformat(b) - date.fromisoformat(a)).days"], "solucao": "from datetime import date\n\ndef dias_entre(a, b):\n    return (date.fromisoformat(b) - date.fromisoformat(a)).days\n"}, {"id": "idade", "titulo": "Idade exata", "enunciado": "Crie <code>idade(nasc, hoje)<\/code> que recebe duas <code>date<\/code> e devolve a idade em anos completos.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Já fez aniversário", "verificacao": "__import__('datetime').date and ns['idade'](__import__('datetime').date(1990, 3, 10), __import__('datetime').date(2027, 5, 1)) == 37"}, {"descricao": "Ainda não fez", "verificacao": "ns['idade'](__import__('datetime').date(1990, 12, 25), __import__('datetime').date(2027, 5, 1)) == 36"}], "dicas": ["Comece pela diferença dos anos.", "Compare (mês, dia) de hoje com o do nascimento.", "if (hoje.month, hoje.day) < (nasc.month, nasc.day): anos -= 1"], "solucao": "def idade(nasc, hoje):\n    anos = hoje.year - nasc.year\n    if (hoje.month, hoje.day) < (nasc.month, nasc.day):\n        anos -= 1\n    return anos\n"}, {"id": "seu-modulo", "titulo": "Seu próprio módulo", "enunciado": "O código inicial cria o arquivo <code>utilidades.py<\/code>. Importe a função <code>dobro<\/code> dele e mostre <code>dobro(21)<\/code>.", "codigo_inicial": "import sys\nsys.path.insert(0, \".\")  # procura módulos na pasta atual\n\nwith open(\"utilidades.py\", \"w\", encoding=\"utf-8\") as a:\n    a.write(\"def dobro(n):\\n    return n * 2\\n\")\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra 42", "verificacao": "linhas[-1] == '42'"}, {"descricao": "Importa de utilidades", "verificacao": "'from utilidades import dobro' in codigo or 'import utilidades' in codigo"}], "dicas": ["from utilidades import dobro", "Depois: print(dobro(21))", "from utilidades import dobro\nprint(dobro(21))"], "solucao": "import sys\nsys.path.insert(0, \".\")  # procura módulos na pasta atual\n\nwith open(\"utilidades.py\", \"w\", encoding=\"utf-8\") as a:\n    a.write(\"def dobro(n):\\n    return n * 2\\n\")\n\nfrom utilidades import dobro\nprint(dobro(21))\n"}, {"id": "senha", "titulo": "Desafio: gerador de senhas", "enunciado": "Crie <code>gerar_senha(n)<\/code> que devolve uma senha aleatória de n caracteres com letras e dígitos, usando <code>random<\/code> e <code>string<\/code> (<code>string.ascii_letters + string.digits<\/code>).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Tamanho certo", "verificacao": "len(ns['gerar_senha'](12)) == 12"}, {"descricao": "Só letras e dígitos", "verificacao": "ns['gerar_senha'](50).isalnum()"}, {"descricao": "É aleatória", "verificacao": "ns['gerar_senha'](20) != ns['gerar_senha'](20)"}], "dicas": ["import random, string", "random.choice(chars) sorteia um caractere.", "\"\".join(random.choice(chars) for _ in range(n))"], "solucao": "import random, string\n\ndef gerar_senha(n):\n    chars = string.ascii_letters + string.digits\n    return \"\".join(random.choice(chars) for _ in range(n))\n"}], "resumo": {"pontos": ["Módulo = arquivo .py. import módulo, from módulo import nome, import módulo as apelido.", "Biblioteca padrão: math, random, datetime, collections (Counter), string, json, csv...", "Qualquer .py na mesma pasta pode ser importado; pacote = pasta com módulos.", "if __name__ == \"__main__\": código que só roda quando o arquivo é executado direto.", "pip install pacote instala do PyPI; requirements.txt lista as dependências."], "erros_comuns": [["ModuleNotFoundError: No module named 'requests'", "Instale com pip install requests (no ambiente certo)."], ["Seu arquivo se chama random.py e o import quebra", "Não dê aos seus arquivos nomes de módulos padrão."], ["'pip' não é reconhecido", "Use python -m pip install ..."]], "quiz": [{"pergunta": "Como usar sqrt depois de 'import math'?", "opcoes": ["sqrt(4)", "math.sqrt(4)", "math->sqrt(4)"], "correta": 1}, {"pergunta": "Quando __name__ == '__main__' é True?", "opcoes": ["Ao importar o arquivo", "Ao executar o arquivo direto", "Sempre"], "correta": 1}, {"pergunta": "O que pip install faz?", "opcoes": ["Executa um programa", "Instala um pacote", "Cria um módulo"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.170
+Calcule a idade exata a partir da data de nascimento.
+
+2
+00:00:03.620 --> 00:00:09.018
+A diferença dos anos não basta: se a pessoa ainda não fez aniversário este ano, tiro um.
+
+3
+00:00:09.468 --> 00:00:12.475
+Para saber isso, comparo as tuplas mês e dia.
+
+4
+00:00:12.925 --> 00:00:17.349
+O Python compara tuplas item a item, então isso funciona perfeitamente.

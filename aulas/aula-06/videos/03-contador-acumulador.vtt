@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.402
+Existem dois padrões que aparecem em quase todo laço.
+
+2
+00:00:03.852 --> 00:00:07.451
+O contador, que conta quantas vezes alguma coisa aconteceu.
+
+3
+00:00:07.901 --> 00:00:10.780
+E o acumulador, que vai somando valores.
+
+4
+00:00:11.230 --> 00:00:16.362
+Os dois têm algo em comum: são criados antes do laço, normalmente valendo zero.
+
+5
+00:00:17.712 --> 00:00:19.569
+Quanto é a soma de um até cem?
+
+6
+00:00:20.019 --> 00:00:22.817
+Crio o acumulador soma, começando em zero.
+
+7
+00:00:23.267 --> 00:00:26.205
+A cada volta, somo o n atual na soma.
+
+8
+00:00:26.655 --> 00:00:29.035
+No final, cinco mil e cinquenta.
+
+9
+00:00:29.485 --> 00:00:33.885
+Conta que o matemático Gauss, ainda criança, resolveu isso de cabeça.
+
+10
+00:00:34.335 --> 00:00:36.599
+Nós deixamos o computador fazer.
+
+11
+00:00:37.949 --> 00:00:39.829
+Agora juntando os dois.
+
+12
+00:00:40.279 --> 00:00:43.542
+O contador controla quantas notas já foram lidas.
+
+13
+00:00:43.992 --> 00:00:46.569
+O acumulador total soma as notas.
+
+14
+00:00:47.019 --> 00:00:50.537
+A cada volta, leio uma nota, somo e conto mais uma.
+
+15
+00:00:50.987 --> 00:00:56.513
+Depois de três notas, o laço termina, e eu calculo a média dividindo o total pelo contador.

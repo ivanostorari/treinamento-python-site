@@ -1,0 +1,55 @@
+{
+ "videos": [
+  {
+   "id": "01-cv",
+   "titulo": "Validação cruzada",
+   "duracao": 63,
+   "mp4": "01-cv.mp4",
+   "vtt": "01-cv.vtt",
+   "poster": "slides/01-cv-01.png",
+   "slides": [
+    "slides/01-cv-01.png",
+    "slides/01-cv-02.png",
+    "slides/01-cv-03.png"
+   ]
+  },
+  {
+   "id": "02-pipeline",
+   "titulo": "Pipelines",
+   "duracao": 60,
+   "mp4": "02-pipeline.mp4",
+   "vtt": "02-pipeline.vtt",
+   "poster": "slides/02-pipeline-01.png",
+   "slides": [
+    "slides/02-pipeline-01.png",
+    "slides/02-pipeline-02.png"
+   ]
+  },
+  {
+   "id": "03-ajuste-salvar",
+   "titulo": "Ajustando e salvando",
+   "duracao": 78,
+   "mp4": "03-ajuste-salvar.mp4",
+   "vtt": "03-ajuste-salvar.vtt",
+   "poster": "slides/03-ajuste-salvar-01.png",
+   "slides": [
+    "slides/03-ajuste-salvar-01.png",
+    "slides/03-ajuste-salvar-02.png",
+    "slides/03-ajuste-salvar-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-vazamento",
+   "titulo": "Exercício resolvido: o vazamento de dados",
+   "duracao": 27,
+   "mp4": "ex1-vazamento.mp4",
+   "vtt": "ex1-vazamento.vtt",
+   "poster": "slides/ex1-vazamento-01.png",
+   "slides": [
+    "slides/ex1-vazamento-01.png"
+   ]
+  }
+ ]
+}

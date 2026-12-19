@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.437
+O usuário tem três tentativas para acertar a senha.
+
+2
+00:00:03.887 --> 00:00:09.065
+O laço continua enquanto a senha estiver errada e as tentativas forem menos que três.
+
+3
+00:00:09.515 --> 00:00:12.127
+Ele para quando acerta ou quando esgota.
+
+4
+00:00:12.577 --> 00:00:16.211
+Depois do laço, um if descobre qual dos dois aconteceu.

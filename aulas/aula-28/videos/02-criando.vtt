@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.612
+Existem várias formas de criar arrays.
+
+2
+00:00:03.062 --> 00:00:06.510
+Zeros e ones criam arrays cheios de zeros ou de uns.
+
+3
+00:00:06.960 --> 00:00:09.677
+Arange é como o range, mas devolve um array.
+
+4
+00:00:10.127 --> 00:00:15.642
+Linspace cria pontos igualmente espaçados entre dois valores, ótimo para gráficos.
+
+5
+00:00:16.092 --> 00:00:27.377
+E o gerador aleatório, com uma semente fixa, como quarenta e dois, cria números sorteados que se repetem igual toda vez que você roda, o que é essencial para resultados reproduzíveis.
+
+6
+00:00:28.727 --> 00:00:33.092
+Todo array tem um shape, a forma, e um dtype, o tipo dos dados.
+
+7
+00:00:33.542 --> 00:00:36.119
+Um array de doze números tem shape doze.
+
+8
+00:00:36.569 --> 00:00:40.912
+Com reshape, transformo em uma matriz de três linhas por quatro colunas.
+
+9
+00:00:41.362 --> 00:00:46.772
+Para acessar um elemento de uma matriz, use linha vírgula coluna dentro dos colchetes.
+
+10
+00:00:47.222 --> 00:00:52.992
+Matrizes são tabelas de números, e é assim que dados e imagens são representados.
+
+11
+00:00:54.342 --> 00:00:57.105
+As fatias funcionam em cada dimensão.
+
+12
+00:00:57.555 --> 00:01:01.816
+Dois-pontos vírgula zero quer dizer: todas as linhas, coluna zero.
+
+13
+00:01:02.266 --> 00:01:05.493
+E as agregações aceitam o parâmetro axis.
+
+14
+00:01:05.943 --> 00:01:09.984
+Axis zero soma descendo pelas linhas, dando o total de cada coluna.
+
+15
+00:01:10.434 --> 00:01:14.567
+Axis um soma atravessando as colunas, dando o total de cada linha.
+
+16
+00:01:15.017 --> 00:01:17.943
+Guarde isso, porque o pandas usa a mesma ideia.

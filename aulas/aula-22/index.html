@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 22: Testes com pytest e type hints</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 5. Orientação a objetos · Aula 22</p>
+<h1>Testes com pytest e type hints</h1>
+<p class="sub">4 vídeos · cerca de 4 minutos · 5 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Entender por que testes automatizados importam</li><li>Escrever testes com assert e rodar com pytest</li><li>Testar exceções e organizar casos com parametrize</li><li>Usar type hints e verificar com mypy</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-22-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-22-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>assert condição: se for falsa, AssertionError.</li><li>pytest: arquivos test_*.py com funções test_*; rode só pytest no terminal.</li><li>pytest.raises(Erro) testa exceções; @pytest.mark.parametrize testa vários casos.</li><li>Teste o caso comum, os limites (zero, vazio) e os erros.</li><li>TDD: vermelho → verde → refatorar.</li><li>Type hints (list[float], dict | None) + mypy encontram erros de tipo sem rodar.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>pytest não encontra meus testes</code></td><td>Arquivo e funções precisam começar com test_.</td></tr><tr><td><code>ModuleNotFoundError no teste</code></td><td>Rode pytest na pasta do projeto, com o .venv ativo.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/pythonprobr/pythonbirds" target="_blank" rel="noopener">Python Birds</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 22, "videos": [{"id": "01-por-que", "titulo": "Por que testar", "duracao": 66, "mp4": "videos/01-por-que.mp4", "vtt": "videos/01-por-que.vtt", "poster": "videos/slides/01-por-que-01.png", "slides": ["videos/slides/01-por-que-01.png", "videos/slides/01-por-que-02.png", "videos/slides/01-por-que-03.png"]}, {"id": "02-pytest", "titulo": "pytest", "duracao": 78, "mp4": "videos/02-pytest.mp4", "vtt": "videos/02-pytest.vtt", "poster": "videos/slides/02-pytest-01.png", "slides": ["videos/slides/02-pytest-01.png", "videos/slides/02-pytest-02.png", "videos/slides/02-pytest-03.png", "videos/slides/02-pytest-04.png"]}, {"id": "03-boas-praticas", "titulo": "Bons testes e TDD", "duracao": 48, "mp4": "videos/03-boas-praticas.mp4", "vtt": "videos/03-boas-praticas.vtt", "poster": "videos/slides/03-boas-praticas-01.png", "slides": ["videos/slides/03-boas-praticas-01.png", "videos/slides/03-boas-praticas-02.png"]}, {"id": "04-type-hints", "titulo": "Type hints e mypy", "duracao": 68, "mp4": "videos/04-type-hints.mp4", "vtt": "videos/04-type-hints.vtt", "poster": "videos/slides/04-type-hints-01.png", "slides": ["videos/slides/04-type-hints-01.png", "videos/slides/04-type-hints-02.png", "videos/slides/04-type-hints-03.png"]}], "videos_exercicios": [{"id": "ex1-tdd", "titulo": "Exercício resolvido: TDD na prática", "duracao": 27, "mp4": "videos/ex1-tdd.mp4", "vtt": "videos/ex1-tdd.vtt", "poster": "videos/slides/ex1-tdd-01.png", "slides": ["videos/slides/ex1-tdd-01.png"]}], "exercicios": [{"id": "assert", "titulo": "Primeiro assert", "enunciado": "A função <code>triplo<\/code> está pronta. Escreva <b>três<\/b> linhas <code>assert<\/code> testando-a, e no final <code>print(\"ok\")<\/code>.", "codigo_inicial": "def triplo(n):\n    return n * 3\n\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra ok", "verificacao": "linhas == ['ok']"}, {"descricao": "Três asserts", "verificacao": "codigo.count('assert ') >= 3"}], "dicas": ["assert triplo(2) == 6", "Teste também 0 e um negativo.", "Depois dos asserts: print(\"ok\")"], "solucao": "def triplo(n):\n    return n * 3\n\n\nassert triplo(2) == 6\nassert triplo(0) == 0\nassert triplo(-1) == -3\nprint(\"ok\")\n"}, {"id": "conserte", "titulo": "O teste encontrou um bug", "enunciado": "O teste abaixo falha. Corrija a função <code>media<\/code> (não altere o teste).", "codigo_inicial": "def media(notas):\n    return sum(notas) / 2\n\n\ndef test_media():\n    assert media([6, 8]) == 7\n    assert media([10]) == 10\n\n\ntest_media()\n", "testes": [{"descricao": "O teste passa", "verificacao": "erro is None"}, {"descricao": "Teste mantido", "verificacao": "'assert media([6, 8]) == 7' in codigo"}], "dicas": ["Olhe a fórmula: divide pelo quê?", "A média divide pela quantidade de notas.", "return sum(notas) / len(notas)"], "solucao": "def media(notas):\n    return sum(notas) / len(notas)\n\n\ndef test_media():\n    assert media([6, 8]) == 7\n    assert media([10]) == 10\n\n\ntest_media()\n"}, {"id": "test-funcoes", "titulo": "Funções de teste", "enunciado": "Escreva <code>eh_par(n)<\/code> e duas funções de teste, <code>test_par()<\/code> e <code>test_impar()<\/code>, chamando as duas no final.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "eh_par correta", "verificacao": "ns['eh_par'](10) and not ns['eh_par'](3)"}, {"descricao": "Tem as funções de teste", "verificacao": "callable(ns.get('test_par')) and callable(ns.get('test_impar'))"}, {"descricao": "Os testes passam", "verificacao": "ns['test_par']() is None and ns['test_impar']() is None"}], "dicas": ["def eh_par(n): return n % 2 == 0", "def test_par(): assert eh_par(4)", "def test_impar(): assert not eh_par(7)"], "solucao": "def eh_par(n):\n    return n % 2 == 0\n\n\ndef test_par():\n    assert eh_par(4)\n\n\ndef test_impar():\n    assert not eh_par(7)\n\n\ntest_par()\ntest_impar()\n"}, {"id": "excecao", "titulo": "Testando exceções", "enunciado": "Crie <code>dividir(a, b)<\/code> que lança <code>ValueError<\/code> se b for 0, e <code>test_divisao_por_zero()<\/code> que confere isso com <code>try/except<\/code> (sem pytest).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "dividir funciona", "verificacao": "ns['dividir'](6, 3) == 2"}, {"descricao": "Lança ValueError", "verificacao": "_lanca(ns['dividir'], 1, 0) is not None"}, {"descricao": "Teste existe e passa", "verificacao": "callable(ns.get('test_divisao_por_zero')) and ns['test_divisao_por_zero']() is None"}], "dicas": ["if b == 0: raise ValueError(...)", "No teste: try: dividir(1, 0) except ValueError: return", "Depois do try: assert False, \"deveria lançar ValueError\""], "solucao": "def dividir(a, b):\n    if b == 0:\n        raise ValueError(\"divisão por zero\")\n    return a / b\n\n\ndef test_divisao_por_zero():\n    try:\n        dividir(1, 0)\n    except ValueError:\n        return\n    assert False, \"deveria lançar ValueError\"\n\n\ntest_divisao_por_zero()\n"}, {"id": "tdd", "titulo": "Desafio: TDD do palíndromo", "enunciado": "Os testes já estão escritos. Escreva <code>eh_palindromo(texto)<\/code> que ignora espaços e maiúsculas para que eles passem.", "codigo_inicial": "def eh_palindromo(texto):\n    ...\n\n\ndef test_palindromo():\n    assert eh_palindromo(\"arara\")\n    assert eh_palindromo(\"Ame a ema\")\n    assert not eh_palindromo(\"python\")\n\n\ntest_palindromo()\n", "testes": [{"descricao": "Os testes passam", "verificacao": "erro is None"}, {"descricao": "Função correta", "verificacao": "ns['eh_palindromo']('Socorram me subi no onibus em marrocos')"}], "dicas": ["Deixe minúsculo: texto.lower()", "Tire os espaços: .replace(\" \", \"\")", "Compare com o invertido: limpo == limpo[::-1]"], "solucao": "def eh_palindromo(texto):\n    limpo = texto.lower().replace(\" \", \"\")\n    return limpo == limpo[::-1]\n\n\ndef test_palindromo():\n    assert eh_palindromo(\"arara\")\n    assert eh_palindromo(\"Ame a ema\")\n    assert not eh_palindromo(\"python\")\n\n\ntest_palindromo()\n"}], "resumo": {"pontos": ["assert condição: se for falsa, AssertionError.", "pytest: arquivos test_*.py com funções test_*; rode só pytest no terminal.", "pytest.raises(Erro) testa exceções; @pytest.mark.parametrize testa vários casos.", "Teste o caso comum, os limites (zero, vazio) e os erros.", "TDD: vermelho → verde → refatorar.", "Type hints (list[float], dict | None) + mypy encontram erros de tipo sem rodar."], "erros_comuns": [["pytest não encontra meus testes", "Arquivo e funções precisam começar com test_."], ["ModuleNotFoundError no teste", "Rode pytest na pasta do projeto, com o .venv ativo."]], "quiz": [{"pergunta": "O que assert 1 == 2 faz?", "opcoes": ["Nada", "Lança AssertionError", "Mostra False"], "correta": 1}, {"pergunta": "Como o pytest encontra testes?", "opcoes": ["Funções e arquivos que começam com test_", "Qualquer função", "Só com @test"], "correta": 0}, {"pergunta": "O Python verifica type hints ao executar?", "opcoes": ["Sim, sempre", "Não; ferramentas como mypy verificam", "Só em classes"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

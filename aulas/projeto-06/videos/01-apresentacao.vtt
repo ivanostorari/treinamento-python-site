@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.254
+Parabéns!
+
+2
+00:00:01.704 --> 00:00:04.839
+Você chegou ao projeto final da trilha Python.
+
+3
+00:00:05.289 --> 00:00:12.916
+Vamos construir um robô que consulta a cotação do dólar, do euro e do bitcoin numa API pública, e gera um relatório diário, sozinho.
+
+4
+00:00:13.366 --> 00:00:16.002
+Ele junta quase tudo o que você aprendeu.
+
+5
+00:00:17.352 --> 00:00:24.736
+O resultado é um relatório em Markdown, um formato de texto simples que o GitHub, o VS Code e o Notion mostram formatado.
+
+6
+00:00:25.186 --> 00:00:32.337
+Cada moeda com o valor, uma setinha de alta ou de baixa, a variação do dia, e no final qual moeda mais subiu.
+
+7
+00:00:32.787 --> 00:00:35.876
+Um arquivo novo por dia, com a data no nome.
+
+8
+00:00:37.226 --> 00:00:38.677
+As etapas.
+
+9
+00:00:39.127 --> 00:00:43.899
+Buscar os dados com requests na AwesomeAPI, uma API brasileira gratuita.
+
+10
+00:00:44.349 --> 00:00:46.671
+Extrair o que interessa do JSON.
+
+11
+00:00:47.121 --> 00:00:49.175
+Montar o texto do relatório.
+
+12
+00:00:49.625 --> 00:00:52.737
+Salvar o arquivo com a data e registrar no log.
+
+13
+00:00:53.187 --> 00:00:55.451
+E agendar para rodar todo dia.
+
+14
+00:00:55.901 --> 00:01:00.406
+Repare que cada etapa é uma função separada, que dá para testar sozinha.

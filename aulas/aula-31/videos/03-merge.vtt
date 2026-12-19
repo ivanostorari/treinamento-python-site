@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.326
+Dados reais vêm em várias tabelas: as vendas têm só o código do cliente, e o nome e o estado estão na tabela de clientes.
+
+2
+00:00:07.776 --> 00:00:12.966
+O merge junta as duas pela coluna em comum, como o PROCV do Excel ou o JOIN do SQL.
+
+3
+00:00:13.416 --> 00:00:17.166
+Depois disso, cada venda tem o nome e o estado do cliente.
+
+4
+00:00:18.516 --> 00:00:21.975
+O parâmetro how decide o que fazer com quem não tem par.
+
+5
+00:00:22.425 --> 00:00:25.931
+Inner mantém só as linhas que existem nas duas tabelas.
+
+6
+00:00:26.381 --> 00:00:30.689
+Left mantém todas as vendas, e onde não achar o cliente, deixa nulo.
+
+7
+00:00:31.139 --> 00:00:32.625
+Right é o contrário.
+
+8
+00:00:33.075 --> 00:00:34.770
+E outer mantém tudo.
+
+9
+00:00:35.220 --> 00:00:44.612
+Na dúvida, use left a partir da tabela principal, e depois confira os nulos: eles mostram registros sem par, o que muitas vezes revela um problema nos dados.
+
+10
+00:00:45.962 --> 00:00:50.409
+E o concat empilha tabelas com as mesmas colunas, uma embaixo da outra.
+
+11
+00:00:50.859 --> 00:00:53.901
+Perfeito para juntar o arquivo de cada mês num só.
+
+12
+00:00:54.351 --> 00:00:56.638
+Ignore index renumera as linhas.
+
+13
+00:00:57.988 --> 00:00:59.195
+Fechando.
+
+14
+00:00:59.645 --> 00:01:02.675
+Filtros com e, ou, não, isin e query.
+
+15
+00:01:03.125 --> 00:01:05.157
+Groupby e agg para resumir.
+
+16
+00:01:05.607 --> 00:01:07.372
+Pivot table para cruzar.
+
+17
+00:01:07.822 --> 00:01:11.131
+Merge para juntar tabelas, e concat para empilhar.
+
+18
+00:01:11.581 --> 00:01:15.354
+Com isso, você responde a maioria das perguntas de negócio.
+
+19
+00:01:15.804 --> 00:01:21.040
+Na próxima aula, a linguagem dos bancos de dados: SQL, junto com o Python.
+
+20
+00:01:21.490 --> 00:01:22.616
+Até lá!

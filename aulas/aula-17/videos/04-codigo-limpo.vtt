@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.428
+Olha esta função.
+
+2
+00:00:01.878 --> 00:00:05.210
+Ela funciona, mas você consegue dizer o que ela faz?
+
+3
+00:00:05.660 --> 00:00:09.584
+F, l, t, i, sete, zero vírgula nove.
+
+4
+00:00:10.034 --> 00:00:12.298
+Nenhum desses nomes explica nada.
+
+5
+00:00:12.748 --> 00:00:17.148
+Quem for mexer nisso daqui a seis meses, inclusive você, vai sofrer.
+
+6
+00:00:18.498 --> 00:00:20.704
+Agora a mesma lógica reescrita.
+
+7
+00:00:21.154 --> 00:00:24.254
+Os números mágicos viraram constantes com nome.
+
+8
+00:00:24.704 --> 00:00:29.185
+A função tem um nome que diz o que faz, dicas de tipo e uma docstring.
+
+9
+00:00:29.635 --> 00:00:35.278
+As variáveis dizem o que guardam, e o desempacotamento nome vírgula preço substitui o i de um.
+
+10
+00:00:35.728 --> 00:00:42.404
+Hum, e repare: ao dar nomes, eu percebi que a constante devia se chamar preço mínimo, e não nota mínima.
+
+11
+00:00:42.854 --> 00:00:45.640
+Nomes bons revelam até erros de lógica!
+
+12
+00:00:46.990 --> 00:00:49.265
+Um checklist para levar para a vida.
+
+13
+00:00:49.715 --> 00:00:51.167
+Nomes que explicam.
+
+14
+00:00:51.617 --> 00:00:53.962
+Funções pequenas, com uma tarefa.
+
+15
+00:00:54.412 --> 00:00:57.523
+Nada de números mágicos: use constantes.
+
+16
+00:00:57.973 --> 00:00:59.936
+Comentários explicam o porquê.
+
+17
+00:01:00.386 --> 00:01:04.136
+E sempre formate com o ruff e trabalhe num ambiente virtual.
+
+18
+00:01:04.586 --> 00:01:07.476
+Com isso, termina o conteúdo do bloco quatro.
+
+19
+00:01:07.926 --> 00:01:13.557
+Depois dos exercícios, vem o projetinho: um controle de gastos que salva os dados em arquivo.
+
+20
+00:01:14.007 --> 00:01:15.157
+Até lá!

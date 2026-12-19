@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.577
+Para fechar, a clássica tabuada.
+
+2
+00:00:03.027 --> 00:00:06.000
+Leio o número, e um contador i vai de um a dez.
+
+3
+00:00:06.450 --> 00:00:10.432
+A cada volta, mostro n vezes i, igual, o resultado.
+
+4
+00:00:10.882 --> 00:00:14.713
+Com quatro linhas de código você mostra dez linhas de tabuada.
+
+5
+00:00:15.163 --> 00:00:17.079
+Esse é o poder da repetição.
+
+6
+00:00:18.429 --> 00:00:19.566
+Resumindo.
+
+7
+00:00:20.016 --> 00:00:23.244
+O while repete enquanto a condição for verdadeira.
+
+8
+00:00:23.694 --> 00:00:27.920
+Sempre atualize a variável da condição, para não cair num laço infinito.
+
+9
+00:00:28.370 --> 00:00:31.946
+Contadores e acumuladores começam antes do laço.
+
+10
+00:00:32.396 --> 00:00:38.688
+E o while é perfeito quando você não sabe quantas vezes vai repetir, como na validação de entradas.
+
+11
+00:00:39.138 --> 00:00:41.519
+Bons estudos e até a próxima!

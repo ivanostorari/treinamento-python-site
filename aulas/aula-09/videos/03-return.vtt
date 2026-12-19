@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.344
+Até agora nossas funções mostravam coisas na tela.
+
+2
+00:00:03.794 --> 00:00:09.657
+Mas muitas vezes queremos que a função calcule algo e devolva o resultado, para usarmos depois.
+
+3
+00:00:10.107 --> 00:00:11.941
+Para isso existe o return.
+
+4
+00:00:12.391 --> 00:00:15.038
+A função dobro devolve n vezes dois.
+
+5
+00:00:15.488 --> 00:00:21.293
+O valor devolvido pode ser guardado numa variável ou usado numa conta, como qualquer valor.
+
+6
+00:00:22.643 --> 00:00:25.197
+Essa é a confusão número um com funções.
+
+7
+00:00:25.647 --> 00:00:28.387
+Print mostra na tela, para o ser humano ver.
+
+8
+00:00:28.837 --> 00:00:32.053
+Return devolve o valor, para o programa continuar usando.
+
+9
+00:00:32.503 --> 00:00:39.202
+Se a função só tem print e você tentar guardar o resultado numa variável, vai receber None, que significa nada.
+
+10
+00:00:39.652 --> 00:00:43.251
+Regra prática: funções que calculam devem usar return.
+
+11
+00:00:44.601 --> 00:00:49.361
+Outro detalhe: quando o Python encontra um return, a função termina na hora.
+
+12
+00:00:49.811 --> 00:00:52.679
+Por isso, aqui não precisei de elif nem else.
+
+13
+00:00:53.129 --> 00:00:57.390
+Se a nota for sete ou mais, devolve aprovado e acabou.
+
+14
+00:00:57.840 --> 00:01:00.347
+Se não, segue para o próximo teste.
+
+15
+00:01:00.797 --> 00:01:03.665
+Esse estilo é muito comum e deixa o código limpo.
+
+16
+00:01:05.015 --> 00:01:09.020
+Uma função pode devolver mais de um valor, separados por vírgula.
+
+17
+00:01:09.470 --> 00:01:13.093
+E quem chama pode receber em duas variáveis de uma vez.
+
+18
+00:01:13.543 --> 00:01:16.689
+Menor recebe quatro e maior recebe nove.
+
+19
+00:01:17.139 --> 00:01:21.690
+Na próxima aula você vai entender que, por baixo dos panos, isso é uma tupla.

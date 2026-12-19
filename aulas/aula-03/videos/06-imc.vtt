@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.991
+Vamos usar tudo o que aprendemos num exemplo real: o cálculo do IMC, o índice de massa corporal.
+
+2
+00:00:06.441 --> 00:00:09.599
+A fórmula é o peso dividido pela altura ao quadrado.
+
+3
+00:00:10.049 --> 00:00:12.707
+O peso em quilos e a altura em metros.
+
+4
+00:00:13.157 --> 00:00:16.269
+E vamos mostrar o resultado com uma casa decimal.
+
+5
+00:00:17.619 --> 00:00:19.627
+Primeiro, os dados.
+
+6
+00:00:20.077 --> 00:00:23.874
+Uma variável para o nome, uma para o peso, uma para a altura.
+
+7
+00:00:24.324 --> 00:00:28.225
+Repare nos comentários: eles dizem a unidade de cada valor.
+
+8
+00:00:28.675 --> 00:00:33.365
+Esse é um ótimo uso de comentário, porque a unidade não aparece no código.
+
+9
+00:00:34.715 --> 00:00:36.062
+Agora o cálculo.
+
+10
+00:00:36.512 --> 00:00:39.960
+Em Python, dois asteriscos significam potência.
+
+11
+00:00:40.410 --> 00:00:44.636
+Então altura, dois asteriscos, dois, é altura ao quadrado.
+
+12
+00:00:45.086 --> 00:00:49.602
+Coloquei entre parênteses para deixar claro que o quadrado vem antes da divisão.
+
+13
+00:00:50.052 --> 00:00:53.361
+Guardei o resultado numa variável chamada imc.
+
+14
+00:00:54.711 --> 00:01:01.561
+Por fim, uma f-string com o nome e o IMC formatado com uma casa decimal, usando dois pontos, ponto um f.
+
+15
+00:01:02.011 --> 00:01:06.272
+O resultado: Carlos, seu IMC é vinte e dois vírgula nove.
+
+16
+00:01:06.722 --> 00:01:11.250
+Na próxima aula, o usuário vai poder digitar o próprio peso e altura.
+
+17
+00:01:11.700 --> 00:01:14.405
+Aí o programa fica interativo de verdade.
+
+18
+00:01:15.755 --> 00:01:16.823
+Fechando.
+
+19
+00:01:17.273 --> 00:01:19.862
+Variável é um nome que guarda um valor.
+
+20
+00:01:20.312 --> 00:01:22.761
+O sinal de igual quer dizer guarde.
+
+21
+00:01:23.211 --> 00:01:27.426
+Os quatro tipos básicos são int, float, str e bool.
+
+22
+00:01:27.876 --> 00:01:31.858
+E a f-string é a melhor forma de montar textos com variáveis.
+
+23
+00:01:32.308 --> 00:01:33.934
+Agora, prática!
+
+24
+00:01:34.384 --> 00:01:35.986
+Até a próxima aula.

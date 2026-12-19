@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.184
+Quer ir além?
+
+2
+00:00:01.634 --> 00:00:09.924
+Troque os dados simulados por dados reais: a Olist, uma empresa brasileira, publicou no Kaggle cem mil pedidos de verdade do seu e-commerce.
+
+3
+00:00:10.374 --> 00:00:13.601
+Calcule o crescimento de cada mês com pct change.
+
+4
+00:00:14.051 --> 00:00:16.640
+Descubra o dia da semana que mais vende.
+
+5
+00:00:17.090 --> 00:00:20.840
+Ou guarde tudo num banco SQLite, como na última aula.

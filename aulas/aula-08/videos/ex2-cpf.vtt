@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.238
+Um caso real: limpar um CPF, tirando pontos e traço.
+
+2
+00:00:04.688 --> 00:00:10.249
+Uso replace para trocar ponto por nada e, em seguida, outro replace para o traço.
+
+3
+00:00:10.699 --> 00:00:14.031
+Repare que dá para encadear métodos, um depois do outro.
+
+4
+00:00:14.481 --> 00:00:17.418
+Depois confiro se sobraram onze dígitos.

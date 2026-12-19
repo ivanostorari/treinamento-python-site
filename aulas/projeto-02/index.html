@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetinho do bloco 2: Jogo de adivinhação</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 2. Decisões e repetições · Projetinho do bloco 2</p>
+<h1>Jogo de adivinhação</h1>
+<p class="sub">2 vídeos · cerca de 2 minutos · 4 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Gerar números aleatórios com o módulo random</li><li>Combinar while, if/elif/else e contadores num jogo</li><li>Validar entradas e dar dicas ao jogador</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="projeto-02-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="projeto-02-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>import random e random.randint(a, b) sorteiam um inteiro de a até b (b incluso).</li><li>O laço principal do jogo é um while com duas condições.</li><li>Depois do laço, um if descobre como o jogo terminou.</li><li>Busca binária: chutar o meio acerta de 1 a 100 em até 7 tentativas.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>NameError: name &#x27;random&#x27; is not defined</code></td><td>Faltou import random no começo.</td></tr><tr><td><code>O jogo nunca termina</code></td><td>Confira se o palpite é lido e atualizado dentro do while.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://wiki.python.org.br/EstruturaDeDecisao" target="_blank" rel="noopener">Python Brasil: Estrutura de Decisão</a></li><li><a href="https://wiki.python.org.br/EstruturaDeRepeticao" target="_blank" rel="noopener">Python Brasil: Estrutura de Repetição</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 102, "videos": [{"id": "01-apresentacao", "titulo": "O jogo", "duracao": 55, "mp4": "videos/01-apresentacao.mp4", "vtt": "videos/01-apresentacao.vtt", "poster": "videos/slides/01-apresentacao-01.png", "slides": ["videos/slides/01-apresentacao-01.png", "videos/slides/01-apresentacao-02.png", "videos/slides/01-apresentacao-03.png"]}, {"id": "02-construindo", "titulo": "Construindo o jogo", "duracao": 56, "mp4": "videos/02-construindo.mp4", "vtt": "videos/02-construindo.vtt", "poster": "videos/slides/02-construindo-01.png", "slides": ["videos/slides/02-construindo-01.png", "videos/slides/02-construindo-02.png", "videos/slides/02-construindo-03.png"]}], "videos_exercicios": [{"id": "ex1-estrategia", "titulo": "Qual é a melhor estratégia?", "duracao": 34, "mp4": "videos/ex1-estrategia.mp4", "vtt": "videos/ex1-estrategia.vtt", "poster": "videos/slides/ex1-estrategia-01.png", "slides": ["videos/slides/ex1-estrategia-01.png"]}], "exercicios": [{"id": "etapa1", "titulo": "Etapa 1: uma rodada de dica", "enunciado": "Leia o número secreto e depois um palpite. Mostre <code>É maior!<\/code>, <code>É menor!<\/code> ou <code>Acertou!<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["37", "50"]}, {"descricao": "secreto 37, palpite 50", "verificacao": "linhas[-1] == 'É menor!'", "entradas": ["37", "50"]}, {"descricao": "secreto 37, palpite 20", "verificacao": "linhas[-1] == 'É maior!'", "entradas": ["37", "20"]}, {"descricao": "secreto 37, palpite 37", "verificacao": "linhas[-1] == 'Acertou!'", "entradas": ["37", "37"]}], "dicas": ["Três casos: menor, maior, igual.", "if palpite < secreto: a dica é É maior!", "if palpite < secreto:\n    print(\"É maior!\")\nelif palpite > secreto:\n    print(\"É menor!\")\nelse:\n    print(\"Acertou!\")"], "solucao": "secreto = int(input())\npalpite = int(input())\nif palpite < secreto:\n    print(\"É maior!\")\nelif palpite > secreto:\n    print(\"É menor!\")\nelse:\n    print(\"Acertou!\")\n"}, {"id": "etapa2", "titulo": "Etapa 2: repetir até acertar", "enunciado": "Leia o secreto. Depois leia palpites até acertar, dando a dica a cada erro. No fim, mostre <code>Acertou em N tentativas!<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["37", "50", "25", "37"]}, {"descricao": "37: 50, 25, 37", "verificacao": "saida.count('É menor!') == 1 and saida.count('É maior!') == 1 and 'Acertou em 3 tentativas!' in saida", "entradas": ["37", "50", "25", "37"]}, {"descricao": "10: acerta de primeira", "verificacao": "'Acertou em 1 tentativas!' in saida", "entradas": ["10", "10"]}], "dicas": ["Use while palpite != secreto:", "Conte as tentativas com += 1.", "Veja o vídeo Construindo o jogo."], "solucao": "secreto = int(input())\ntentativas = 0\npalpite = 0\nwhile palpite != secreto:\n    palpite = int(input())\n    tentativas += 1\n    if palpite < secreto:\n        print(\"É maior!\")\n    elif palpite > secreto:\n        print(\"É menor!\")\nprint(f\"Acertou em {tentativas} tentativas!\")\n"}, {"id": "etapa3", "titulo": "Etapa 3: limite de 7 tentativas", "enunciado": "Igual à etapa 2, mas com no máximo 7 tentativas. Se esgotar, mostre <code>Fim de jogo! Era N<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["8", "50", "8"]}, {"descricao": "Acerta na 2ª", "verificacao": "'Acertou em 2 tentativas!' in saida", "entradas": ["8", "50", "8"]}, {"descricao": "Esgota as 7", "verificacao": "'Fim de jogo! Era 99' in saida and saida.count('É maior!') == 7", "falha": "Pare depois de 7 palpites errados.", "entradas": ["99", "1", "2", "3", "4", "5", "6", "7"]}], "dicas": ["Duas condições no while: palpite != secreto and tentativas < 7.", "Depois do laço, descubra se acertou com um if.", "if palpite == secreto:\n    print(f\"Acertou em {tentativas} tentativas!\")\nelse:\n    print(f\"Fim de jogo! Era {secreto}\")"], "solucao": "secreto = int(input())\ntentativas = 0\npalpite = 0\nwhile palpite != secreto and tentativas < 7:\n    palpite = int(input())\n    tentativas += 1\n    if palpite < secreto:\n        print(\"É maior!\")\n    elif palpite > secreto:\n        print(\"É menor!\")\nif palpite == secreto:\n    print(f\"Acertou em {tentativas} tentativas!\")\nelse:\n    print(f\"Fim de jogo! Era {secreto}\")\n"}, {"id": "versao-final", "titulo": "Versão final com random", "enunciado": "Escreva o jogo completo usando <code>random.randint(1, 100)<\/code>. Rode com <b>Executar<\/b>, colocando seus palpites na caixa de entradas. Esta etapa só confere a estrutura do código.", "codigo_inicial": "", "testes": [{"descricao": "Usa random.randint", "verificacao": "'import random' in codigo and 'randint(1, 100)' in codigo.replace('randint(1,100)', 'randint(1, 100)')", "entradas": ["50", "25", "75", "12", "88", "37", "63"]}, {"descricao": "Tem while e if/elif", "verificacao": "'while' in codigo and 'elif' in codigo"}, {"descricao": "Roda até o fim com 7 palpites", "verificacao": "'Acertou' in saida or 'Fim de jogo' in saida", "entradas": ["50", "25", "75", "12", "88", "37", "63"]}], "dicas": ["Comece com import random.", "secreto = random.randint(1, 100)", "Junte com o código da etapa 3."], "solucao": "import random\nsecreto = random.randint(1, 100)\nprint(\"Pensei em um número de 1 a 100.\")\ntentativas = 0\npalpite = 0\nwhile palpite != secreto and tentativas < 7:\n    palpite = int(input(\"Seu palpite: \"))\n    tentativas += 1\n    if palpite < secreto:\n        print(\"É maior!\")\n    elif palpite > secreto:\n        print(\"É menor!\")\nif palpite == secreto:\n    print(f\"Acertou em {tentativas} tentativas!\")\nelse:\n    print(f\"Fim de jogo! Era {secreto}\")\n"}], "resumo": {"pontos": ["import random e random.randint(a, b) sorteiam um inteiro de a até b (b incluso).", "O laço principal do jogo é um while com duas condições.", "Depois do laço, um if descobre como o jogo terminou.", "Busca binária: chutar o meio acerta de 1 a 100 em até 7 tentativas."], "erros_comuns": [["NameError: name 'random' is not defined", "Faltou import random no começo."], ["O jogo nunca termina", "Confira se o palpite é lido e atualizado dentro do while."]], "quiz": [{"pergunta": "random.randint(1, 3) pode sortear o 3?", "opcoes": ["Sim", "Não"], "correta": 0}, {"pergunta": "Com busca binária, quantos palpites no máximo de 1 a 100?", "opcoes": ["7", "10", "50"], "correta": 0}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

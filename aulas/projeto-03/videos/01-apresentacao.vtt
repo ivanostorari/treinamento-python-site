@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.612
+Parabéns por concluir o bloco três!
+
+2
+00:00:03.062 --> 00:00:10.516
+O projetinho agora é maior: uma agenda de contatos no terminal, com menu, cadastro, busca, listagem e remoção.
+
+3
+00:00:10.966 --> 00:00:15.668
+É o seu primeiro programa organizado em funções, como os programas de verdade.
+
+4
+00:00:17.018 --> 00:00:22.022
+O programa mostra um menu com cinco opções e repete até a pessoa escolher sair.
+
+5
+00:00:22.472 --> 00:00:24.492
+Cada opção chama uma função.
+
+6
+00:00:24.942 --> 00:00:29.679
+Os contatos ficam guardados numa lista de dicionários, com nome e telefone.
+
+7
+00:00:31.029 --> 00:00:33.896
+Planejando: uma função para cada tarefa.
+
+8
+00:00:34.346 --> 00:00:37.853
+Adicionar recebe a agenda, o nome e o telefone.
+
+9
+00:00:38.303 --> 00:00:40.694
+Listar devolve o texto da listagem.
+
+10
+00:00:41.144 --> 00:00:44.418
+Buscar devolve o contato, ou None se não existir.
+
+11
+00:00:44.868 --> 00:00:47.399
+Remover devolve verdadeiro se conseguiu.
+
+12
+00:00:47.849 --> 00:00:50.926
+E o menu é o laço principal que junta tudo.
+
+13
+00:00:51.376 --> 00:00:57.076
+Repare que só o menu conversa com o usuário: as outras funções recebem e devolvem dados.
+
+14
+00:00:57.526 --> 00:01:00.127
+Isso deixa cada uma fácil de testar.

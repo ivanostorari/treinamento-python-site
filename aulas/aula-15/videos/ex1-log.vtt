@@ -1,0 +1,9 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.231
+Um diário simples: cada vez que o programa roda, ele acrescenta uma anotação no arquivo, com o modo a, e mostra tudo o que já foi escrito.
+
+2
+00:00:08.681 --> 00:00:12.780
+Se eu usasse o modo w, só a última anotação sobreviveria.

@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.891
+Lembra do operador de resto, da aula quatro?
+
+2
+00:00:03.341 --> 00:00:05.651
+Agora ele ganha superpoderes.
+
+3
+00:00:06.101 --> 00:00:10.432
+Se o resto da divisão por dois for igual a zero, o número é par.
+
+4
+00:00:10.882 --> 00:00:12.496
+Senão, é ímpar.
+
+5
+00:00:12.946 --> 00:00:14.942
+Simples, e muito usado.
+
+6
+00:00:16.292 --> 00:00:19.346
+Outro uso importantíssimo do if: proteger o programa.
+
+7
+00:00:19.796 --> 00:00:24.637
+Lembra do projetinho da gorjeta, que dava erro se alguém digitasse zero pessoas?
+
+8
+00:00:25.087 --> 00:00:27.595
+Com um if, eu verifico antes de dividir.
+
+9
+00:00:28.045 --> 00:00:31.075
+Se b for zero, mostro uma mensagem amigável.
+
+10
+00:00:31.525 --> 00:00:33.464
+Senão, faço a conta.
+
+11
+00:00:34.814 --> 00:00:35.963
+Fechando.
+
+12
+00:00:36.413 --> 00:00:39.536
+Comparadores sempre dão verdadeiro ou falso.
+
+13
+00:00:39.986 --> 00:00:44.236
+If, elif e else escolhem um caminho, e só um bloco é executado.
+
+14
+00:00:44.686 --> 00:00:47.600
+Não esqueça os dois-pontos e a indentação.
+
+15
+00:00:48.050 --> 00:00:50.894
+E and, or e not combinam condições.
+
+16
+00:00:51.344 --> 00:00:52.970
+Agora, prática!
+
+17
+00:00:53.420 --> 00:00:54.813
+Até a próxima.

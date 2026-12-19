@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.763
+Por fim, dois tipos especiais de método.
+
+2
+00:00:03.213 --> 00:00:08.461
+O arroba classmethod recebe a classe, chamada cls, em vez do objeto.
+
+3
+00:00:08.911 --> 00:00:16.643
+É ótimo para construtores alternativos, como criar uma pessoa a partir de um texto Ana ponto e vírgula mil novecentos e noventa.
+
+4
+00:00:17.093 --> 00:00:24.605
+E o arroba staticmethod não recebe nem o objeto nem a classe: é só uma função que mora dentro da classe porque tem a ver com ela.
+
+5
+00:00:25.955 --> 00:00:27.139
+Fechando.
+
+6
+00:00:27.589 --> 00:00:30.352
+O sublinhado avisa que um atributo é interno.
+
+7
+00:00:30.802 --> 00:00:34.308
+Property controla a leitura, e o setter valida a escrita.
+
+8
+00:00:34.758 --> 00:00:38.555
+Dataclass elimina o código repetido das classes de dados.
+
+9
+00:00:39.005 --> 00:00:42.035
+E classmethod e staticmethod completam o kit.
+
+10
+00:00:42.485 --> 00:00:46.467
+Na próxima aula: iteradores, geradores e decoradores.
+
+11
+00:00:46.917 --> 00:00:48.055
+Até lá!

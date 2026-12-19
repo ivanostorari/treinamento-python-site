@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.297
+No Python, o módulo sqlite3 conecta ao banco.
+
+2
+00:00:03.747 --> 00:00:07.044
+Connect com um nome de arquivo cria o arquivo se ele não existir.
+
+3
+00:00:07.494 --> 00:00:12.742
+Com dois-pontos memory dois-pontos, o banco fica só na memória, ótimo para testes.
+
+4
+00:00:13.192 --> 00:00:19.694
+E execute roda um comando SQL, como o CREATE TABLE, que cria a tabela com suas colunas e tipos.
+
+5
+00:00:21.044 --> 00:00:26.907
+Para inserir, escreva interrogações no lugar dos valores, e passe os valores numa tupla separada.
+
+6
+00:00:27.357 --> 00:00:30.457
+Executemany insere várias linhas de uma vez.
+
+7
+00:00:30.907 --> 00:00:33.321
+E commit grava de verdade no arquivo.
+
+8
+00:00:33.771 --> 00:00:39.309
+Uma regra de segurança muito importante: nunca monte o SQL juntando texto com f-string.
+
+9
+00:00:39.759 --> 00:00:43.707
+Se alguém digitar um nome malicioso, ele pode apagar o seu banco.
+
+10
+00:00:44.157 --> 00:00:48.812
+Isso se chama SQL injection, e as interrogações evitam esse ataque.
+
+11
+00:00:50.162 --> 00:00:57.407
+Para consultar, execute o SELECT, também com interrogação para o filtro, e fetchall devolve uma lista de tuplas, uma por linha.
+
+12
+00:00:57.857 --> 00:01:00.980
+Desempacotando no for, você usa cada coluna.
+
+13
+00:01:01.430 --> 00:01:03.880
+No final, feche a conexão com close.

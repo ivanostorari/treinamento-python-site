@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.231
+Quer ir além?
+
+2
+00:00:01.681 --> 00:00:05.698
+Guarde cada cotação num CSV e calcule a média da semana.
+
+3
+00:00:06.148 --> 00:00:09.433
+Envie o relatório por e-mail ou por um bot do Telegram.
+
+4
+00:00:09.883 --> 00:00:13.076
+Consulte várias APIs em paralelo com asyncio.
+
+5
+00:00:13.526 --> 00:00:17.764
+Ou publique o relatório automaticamente numa página do GitHub.
+
+6
+00:00:18.214 --> 00:00:25.110
+E na trilha de dados, que começa agora, você vai aprender a analisar e desenhar gráficos com esse tipo de dado.

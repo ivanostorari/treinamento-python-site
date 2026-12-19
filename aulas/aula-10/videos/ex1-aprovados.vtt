@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.075
+A partir de uma lista de notas, crie outra só com as aprovadas.
+
+2
+00:00:04.525 --> 00:00:11.154
+A receita: lista vazia, um for percorrendo as notas, um if testando, e append para guardar as que passam.
+
+3
+00:00:11.604 --> 00:00:17.166
+Essa receita de filtro aparece o tempo todo em programação, inclusive em ciência de dados.

@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.974
+Como saber se o modelo é bom?
+
+2
+00:00:02.424 --> 00:00:04.003
+Três métricas.
+
+3
+00:00:04.453 --> 00:00:09.399
+O MAE, erro absoluto médio: em média, quanto o modelo erra, em reais.
+
+4
+00:00:09.849 --> 00:00:11.892
+É a mais fácil de explicar.
+
+5
+00:00:12.342 --> 00:00:18.449
+O RMSE, a raiz do erro quadrático médio, também em reais, mas que pune mais os erros grandes.
+
+6
+00:00:18.899 --> 00:00:23.798
+E o R quadrado, de zero a um, que diz quanto da variação do preço o modelo explica.
+
+7
+00:00:24.248 --> 00:00:28.091
+Um R quadrado de zero vírgula nove explica noventa por cento.
+
+8
+00:00:29.441 --> 00:00:30.497
+Como ler?
+
+9
+00:00:30.947 --> 00:00:36.903
+Um MAE de trinta e dois mil quer dizer que o modelo erra, em média, trinta e dois mil reais.
+
+10
+00:00:37.353 --> 00:00:38.793
+É muito ou pouco?
+
+11
+00:00:39.243 --> 00:00:43.005
+Depende da escala: em imóveis de seiscentos mil, é bom.
+
+12
+00:00:43.455 --> 00:00:48.958
+Se o RMSE for muito maior que o MAE, existem alguns erros bem grandes, que valem investigar.
+
+13
+00:00:49.408 --> 00:00:52.101
+E sempre calcule no conjunto de teste.
+
+14
+00:00:53.451 --> 00:00:57.735
+Uma boa prática é olhar os resíduos, que são os erros de cada previsão.
+
+15
+00:00:58.185 --> 00:01:04.153
+Num gráfico de previsto contra erro, os pontos devem ficar espalhados aleatoriamente em volta do zero.
+
+16
+00:01:04.603 --> 00:01:13.020
+Se aparecer um padrão, como uma curva, o modelo não está capturando alguma relação, e talvez precise de outra variável ou de um modelo não linear.

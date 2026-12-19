@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.730
+Vamos simular um placar.
+
+2
+00:00:02.180 --> 00:00:04.908
+Começo com duas variáveis valendo zero.
+
+3
+00:00:05.358 --> 00:00:07.436
+Cada gol soma um com mais igual.
+
+4
+00:00:07.886 --> 00:00:12.205
+O time da casa fez um, o de fora fez dois, e a casa fez mais um.
+
+5
+00:00:12.655 --> 00:00:17.079
+No final, uma f-string mostra Casa dois, x, dois, Fora.
+
+6
+00:00:17.529 --> 00:00:20.547
+Repare como os nomes deixam o código fácil de ler.

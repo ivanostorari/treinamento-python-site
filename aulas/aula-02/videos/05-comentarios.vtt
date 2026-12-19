@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.564
+Na aula passada vimos que o jogo da velha cria um comentário.
+
+2
+00:00:04.014 --> 00:00:06.696
+Tudo depois dele é ignorado pelo Python.
+
+3
+00:00:07.146 --> 00:00:10.130
+Agora a pergunta é: o que vale a pena comentar?
+
+4
+00:00:10.580 --> 00:00:14.144
+A regra de ouro é: o código mostra o que está sendo feito.
+
+5
+00:00:14.594 --> 00:00:16.510
+O comentário explica por quê.
+
+6
+00:00:17.860 --> 00:00:19.497
+Compare estes dois.
+
+7
+00:00:19.947 --> 00:00:23.209
+O primeiro comentário diz multiplica doze por trinta.
+
+8
+00:00:23.659 --> 00:00:26.631
+Isso eu já vejo no código, então ele não ajuda.
+
+9
+00:00:27.081 --> 00:00:30.727
+O segundo diz que é a área do terreno em metros quadrados.
+
+10
+00:00:31.177 --> 00:00:33.685
+Esse sim explica o sentido da conta.
+
+11
+00:00:34.135 --> 00:00:36.491
+Escreva comentários como o segundo.
+
+12
+00:00:37.841 --> 00:00:44.505
+Um truque prático: você pode colocar o jogo da velha na frente de uma linha de código para desativá-la, sem apagar.
+
+13
+00:00:44.955 --> 00:00:48.241
+No VS Code, o atalho é Control e barra.
+
+14
+00:00:48.691 --> 00:00:51.454
+Isso é ótimo para testar alternativas.

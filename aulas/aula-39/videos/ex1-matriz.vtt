@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.415
+Para fixar, vamos calcular na mão.
+
+2
+00:00:02.865 --> 00:00:11.131
+O ravel transforma a matriz em quatro números: verdadeiro negativo, falso positivo, falso negativo e verdadeiro positivo.
+
+3
+00:00:11.581 --> 00:00:14.600
+Precisão é VP dividido por VP mais FP.
+
+4
+00:00:15.050 --> 00:00:17.964
+Recall é VP dividido por VP mais FN.
+
+5
+00:00:18.414 --> 00:00:21.119
+E o F1 é a média harmônica dos dois.
+
+6
+00:00:21.569 --> 00:00:25.168
+Confira: os números batem com o classification report.

@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.471
+Peça um número inteiro e mostre o dobro e a metade.
+
+2
+00:00:03.921 --> 00:00:06.162
+Converto com int, porque é inteiro.
+
+3
+00:00:06.612 --> 00:00:08.679
+O dobro é n vezes dois.
+
+4
+00:00:09.129 --> 00:00:16.211
+A metade é n dividido por dois, e como a barra simples sempre dá float, nove dividido por dois dá quatro ponto cinco.

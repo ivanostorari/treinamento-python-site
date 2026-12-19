@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-centro",
+   "titulo": "Medidas de centro",
+   "duracao": 64,
+   "mp4": "01-centro.mp4",
+   "vtt": "01-centro.vtt",
+   "poster": "slides/01-centro-01.png",
+   "slides": [
+    "slides/01-centro-01.png",
+    "slides/01-centro-02.png",
+    "slides/01-centro-03.png"
+   ]
+  },
+  {
+   "id": "02-dispersao",
+   "titulo": "Dispersão e outliers",
+   "duracao": 82,
+   "mp4": "02-dispersao.mp4",
+   "vtt": "02-dispersao.vtt",
+   "poster": "slides/02-dispersao-01.png",
+   "slides": [
+    "slides/02-dispersao-01.png",
+    "slides/02-dispersao-02.png",
+    "slides/02-dispersao-03.png"
+   ]
+  },
+  {
+   "id": "03-relacoes",
+   "titulo": "Grupos e correlação",
+   "duracao": 71,
+   "mp4": "03-relacoes.mp4",
+   "vtt": "03-relacoes.vtt",
+   "poster": "slides/03-relacoes-01.png",
+   "slides": [
+    "slides/03-relacoes-01.png",
+    "slides/03-relacoes-02.png",
+    "slides/03-relacoes-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-resumo",
+   "titulo": "Exercício resolvido: resumo robusto",
+   "duracao": 18,
+   "mp4": "ex1-resumo.mp4",
+   "vtt": "ex1-resumo.vtt",
+   "poster": "slides/ex1-resumo-01.png",
+   "slides": [
+    "slides/ex1-resumo-01.png"
+   ]
+  }
+ ]
+}

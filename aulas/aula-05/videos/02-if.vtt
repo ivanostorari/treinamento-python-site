@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.312
+Agora o if.
+
+2
+00:00:01.762 --> 00:00:05.222
+Escrevo if, a condição, e dois-pontos no final.
+
+3
+00:00:05.672 --> 00:00:12.034
+Na linha de baixo, com um recuo de quatro espaços, vai o que deve acontecer se a condição for verdadeira.
+
+4
+00:00:12.484 --> 00:00:15.270
+Como a nota é oito, aparece Aprovado.
+
+5
+00:00:15.720 --> 00:00:19.993
+E a linha Fim, que está sem recuo, roda sempre, porque está fora do if.
+
+6
+00:00:21.343 --> 00:00:23.769
+Esse recuo tem nome: indentação.
+
+7
+00:00:24.219 --> 00:00:26.855
+Em muitas linguagens ele é só estética.
+
+8
+00:00:27.305 --> 00:00:33.458
+Em Python, ele é obrigatório e tem significado: é o recuo que diz quais linhas estão dentro do if.
+
+9
+00:00:33.908 --> 00:00:40.978
+O padrão é quatro espaços, e o VS Code coloca automaticamente quando você aperta Tab depois dos dois-pontos.
+
+10
+00:00:42.328 --> 00:00:44.766
+O bloco do if pode ter várias linhas.
+
+11
+00:00:45.216 --> 00:00:47.051
+Todas com o mesmo recuo.
+
+12
+00:00:47.501 --> 00:00:52.516
+Aqui, as duas mensagens de atenção só aparecem se o saldo for menor que cem.
+
+13
+00:00:52.966 --> 00:00:55.973
+A mensagem de agradecimento aparece sempre.
+
+14
+00:00:57.323 --> 00:00:59.622
+Os dois erros mais comuns com if.
+
+15
+00:01:00.072 --> 00:01:02.673
+Primeiro: esquecer os dois-pontos.
+
+16
+00:01:03.123 --> 00:01:05.886
+O Python avisa: esperava dois-pontos.
+
+17
+00:01:06.336 --> 00:01:08.635
+Segundo: esquecer o recuo.
+
+18
+00:01:09.085 --> 00:01:13.287
+Aí vem o IndentationError, dizendo que esperava um bloco recuado.
+
+19
+00:01:13.737 --> 00:01:16.570
+Se aparecer um desses, você já sabe onde olhar.

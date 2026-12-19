@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:07.277
+Existe uma frase famosa na área de dados: oitenta por cento do trabalho é limpar os dados.
+
+3
+00:00:07.727 --> 00:00:09.073
+E é verdade.
+
+4
+00:00:09.523 --> 00:00:17.151
+Dados reais vêm com buracos, repetições, números escritos como texto e nomes digitados de cinco jeitos diferentes.
+
+5
+00:00:17.601 --> 00:00:20.202
+Hoje você aprende a arrumar tudo isso.
+
+6
+00:00:21.552 --> 00:00:24.814
+Olhe esta base de funcionários e conte os problemas.
+
+7
+00:00:25.264 --> 00:00:28.550
+Nomes com espaços sobrando e em maiúsculas.
+
+8
+00:00:29.000 --> 00:00:31.380
+São Paulo escrito de dois jeitos.
+
+9
+00:00:31.830 --> 00:00:33.873
+Idade e salário faltando.
+
+10
+00:00:34.323 --> 00:00:36.634
+O Bruno aparece duas vezes.
+
+11
+00:00:37.084 --> 00:00:41.797
+O salário com ponto de milhar e vírgula decimal, que o pandas lê como texto.
+
+12
+00:00:42.247 --> 00:00:45.312
+E uma data num formato diferente das outras.
+
+13
+00:00:45.762 --> 00:00:47.330
+Vamos resolver um por um.
+
+14
+00:00:48.679 --> 00:00:50.758
+Um roteiro para toda limpeza.
+
+15
+00:00:51.208 --> 00:00:52.995
+Primeiro, os nulos.
+
+16
+00:00:53.445 --> 00:00:55.442
+Depois, os duplicados.
+
+17
+00:00:55.892 --> 00:00:58.296
+Depois, os tipos de cada coluna.
+
+18
+00:00:58.746 --> 00:01:01.776
+E por fim, a padronização dos textos.
+
+19
+00:01:02.226 --> 00:01:05.941
+Sempre confira com info e head entre um passo e outro.

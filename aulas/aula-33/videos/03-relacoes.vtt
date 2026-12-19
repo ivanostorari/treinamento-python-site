@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.861
+Juntando com o groupby, você compara grupos: contagem, mediana, média e desvio do preço em cada bairro.
+
+2
+00:00:07.311 --> 00:00:12.966
+Se a média de um bairro for muito maior que a mediana, desconfie de um outlier puxando para cima.
+
+3
+00:00:14.316 --> 00:00:17.787
+A correlação mede se duas variáveis andam juntas.
+
+4
+00:00:18.237 --> 00:00:19.618
+Vai de menos um a um.
+
+5
+00:00:20.068 --> 00:00:24.295
+Perto de um, quando uma sobe a outra sobe, como área e preço.
+
+6
+00:00:24.745 --> 00:00:28.100
+Perto de menos um, quando uma sobe a outra desce.
+
+7
+00:00:28.550 --> 00:00:31.313
+E perto de zero, não há relação linear.
+
+8
+00:00:31.763 --> 00:00:36.500
+Corr calcula entre duas colunas, ou monta a matriz de correlação de várias.
+
+9
+00:00:37.850 --> 00:00:42.505
+E o alerta mais importante da estatística: correlação não é causalidade.
+
+10
+00:00:42.955 --> 00:00:46.891
+A venda de sorvetes e o número de afogamentos sobem juntos.
+
+11
+00:00:47.341 --> 00:00:49.350
+Sorvete causa afogamento?
+
+12
+00:00:49.800 --> 00:00:52.087
+Não: os dois aumentam no verão.
+
+13
+00:00:52.537 --> 00:00:56.171
+Uma correlação é uma pista para investigar, não uma prova.
+
+14
+00:00:56.621 --> 00:01:04.643
+Fechando: centro com média e mediana, dispersão com desvio e quartis, outliers com IQR, e relações com correlação.
+
+15
+00:01:05.093 --> 00:01:07.949
+Na próxima aula, tudo isso vira gráfico.
+
+16
+00:01:08.399 --> 00:01:09.549
+Até lá!

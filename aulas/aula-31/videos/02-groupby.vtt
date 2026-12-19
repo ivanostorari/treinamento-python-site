@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.760
+O groupby segue três passos, conhecidos como dividir, aplicar e combinar.
+
+2
+00:00:05.210 --> 00:00:09.401
+Primeiro, ele divide as linhas em grupos, por exemplo por categoria.
+
+3
+00:00:09.851 --> 00:00:14.019
+Depois, aplica um cálculo em cada grupo, como a soma do total.
+
+4
+00:00:14.469 --> 00:00:17.209
+E combina os resultados numa tabela nova.
+
+5
+00:00:17.659 --> 00:00:21.932
+É o mesmo que a tabela dinâmica do Excel, ou o GROUP BY do SQL.
+
+6
+00:00:23.282 --> 00:00:28.262
+A forma mais simples: groupby categoria, escolho a coluna total, e somo.
+
+7
+00:00:28.712 --> 00:00:37.965
+Para vários cálculos de uma vez, use agg com agregações nomeadas: faturamento é a soma do total, pedidos é a contagem, ticket médio é a média.
+
+8
+00:00:38.415 --> 00:00:45.056
+O reset index transforma a categoria de volta em uma coluna normal, o que facilita os próximos passos.
+
+9
+00:00:46.406 --> 00:00:52.745
+Agrupar por mês é muito comum: converto a data e uso to period M, que transforma cada data no seu mês.
+
+10
+00:00:53.195 --> 00:01:00.951
+E a pivot table monta a tabela dinâmica clássica: meses nas linhas, categorias nas colunas, e a soma do total no cruzamento.
+
+11
+00:01:01.401 --> 00:01:04.512
+Fill value zero preenche os cruzamentos sem vendas.

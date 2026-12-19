@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-o-que-e",
+   "titulo": "O que é machine learning",
+   "duracao": 77,
+   "mp4": "01-o-que-e.mp4",
+   "vtt": "01-o-que-e.vtt",
+   "poster": "slides/01-o-que-e-01.png",
+   "slides": [
+    "slides/01-o-que-e-01.png",
+    "slides/01-o-que-e-02.png",
+    "slides/01-o-que-e-03.png"
+   ]
+  },
+  {
+   "id": "02-treino-teste",
+   "titulo": "Treino, teste e overfitting",
+   "duracao": 78,
+   "mp4": "02-treino-teste.mp4",
+   "vtt": "02-treino-teste.vtt",
+   "poster": "slides/02-treino-teste-01.png",
+   "slides": [
+    "slides/02-treino-teste-01.png",
+    "slides/02-treino-teste-02.png",
+    "slides/02-treino-teste-03.png"
+   ]
+  },
+  {
+   "id": "03-fluxo",
+   "titulo": "O fluxo de um projeto",
+   "duracao": 85,
+   "mp4": "03-fluxo.mp4",
+   "vtt": "03-fluxo.vtt",
+   "poster": "slides/03-fluxo-01.png",
+   "slides": [
+    "slides/03-fluxo-01.png",
+    "slides/03-fluxo-02.png",
+    "slides/03-fluxo-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-tipo",
+   "titulo": "Exercício resolvido: que tipo de problema é?",
+   "duracao": 27,
+   "mp4": "ex1-tipo.mp4",
+   "vtt": "ex1-tipo.vtt",
+   "poster": "slides/ex1-tipo-01.png",
+   "slides": [
+    "slides/ex1-tipo-01.png"
+   ]
+  }
+ ]
+}

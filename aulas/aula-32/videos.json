@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-sql",
+   "titulo": "SQL: a língua dos bancos de dados",
+   "duracao": 98,
+   "mp4": "01-sql.mp4",
+   "vtt": "01-sql.vtt",
+   "poster": "slides/01-sql-01.png",
+   "slides": [
+    "slides/01-sql-01.png",
+    "slides/01-sql-02.png",
+    "slides/01-sql-03.png",
+    "slides/01-sql-04.png"
+   ]
+  },
+  {
+   "id": "02-sqlite3",
+   "titulo": "sqlite3 no Python",
+   "duracao": 65,
+   "mp4": "02-sqlite3.mp4",
+   "vtt": "02-sqlite3.vtt",
+   "poster": "slides/02-sqlite3-01.png",
+   "slides": [
+    "slides/02-sqlite3-01.png",
+    "slides/02-sqlite3-02.png",
+    "slides/02-sqlite3-03.png"
+   ]
+  },
+  {
+   "id": "03-pandas-sql",
+   "titulo": "SQL + pandas",
+   "duracao": 80,
+   "mp4": "03-pandas-sql.mp4",
+   "vtt": "03-pandas-sql.vtt",
+   "poster": "slides/03-pandas-sql-01.png",
+   "slides": [
+    "slides/03-pandas-sql-01.png",
+    "slides/03-pandas-sql-02.png",
+    "slides/03-pandas-sql-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-ranking",
+   "titulo": "Exercício resolvido: ranking em SQL",
+   "duracao": 18,
+   "mp4": "ex1-ranking.mp4",
+   "vtt": "ex1-ranking.vtt",
+   "poster": "slides/ex1-ranking-01.png",
+   "slides": [
+    "slides/ex1-ranking-01.png"
+   ]
+  }
+ ]
+}

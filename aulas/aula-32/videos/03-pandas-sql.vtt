@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.269
+E o melhor dos dois mundos: pd read sql roda uma consulta e devolve um DataFrame direto.
+
+2
+00:00:06.719 --> 00:00:15.485
+Então você usa o SQL para buscar e filtrar no banco, que é rápido mesmo com milhões de linhas, e o pandas para analisar e fazer gráficos.
+
+3
+00:00:15.935 --> 00:00:20.440
+E to sql faz o caminho inverso, gravando um DataFrame numa tabela.
+
+4
+00:00:20.890 --> 00:00:23.409
+If exists append acrescenta as linhas.
+
+5
+00:00:24.759 --> 00:00:34.616
+Na vida real, as empresas usam PostgreSQL, MySQL ou SQL Server, e se você vem do C sharp, provavelmente já viu o SQL Server.
+
+6
+00:00:35.066 --> 00:00:42.554
+O SQL é praticamente o mesmo: só muda o conector, e a biblioteca SQLAlchemy liga o pandas a qualquer um deles.
+
+7
+00:00:43.004 --> 00:00:50.794
+E na nuvem, o BigQuery, com o projeto brasileiro Base dos Dados, oferece milhares de bases públicas consultáveis com SQL.
+
+8
+00:00:51.244 --> 00:00:54.298
+Em toda entrevista para dados, tem SQL.
+
+9
+00:00:55.648 --> 00:00:58.620
+Fechando a aula e o conteúdo do bloco sete.
+
+10
+00:00:59.070 --> 00:01:01.113
+SELECT com WHERE e ORDER BY.
+
+11
+00:01:01.563 --> 00:01:03.444
+GROUP BY, HAVING e JOIN.
+
+12
+00:01:03.894 --> 00:01:06.959
+Sqlite3 com interrogações para segurança.
+
+13
+00:01:07.409 --> 00:01:11.554
+E read sql e to sql para integrar com o pandas.
+
+14
+00:01:12.004 --> 00:01:16.799
+No projetinho do bloco, você vai montar um painel de vendas de uma loja com tudo isso.
+
+15
+00:01:17.249 --> 00:01:18.352
+Até lá!

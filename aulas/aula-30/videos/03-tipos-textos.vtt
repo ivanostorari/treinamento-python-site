@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.040
+O salário veio como texto, com ponto de milhar e vírgula decimal.
+
+2
+00:00:04.490 --> 00:00:10.005
+A receita: tirar os pontos, trocar a vírgula por ponto, e converter com astype float.
+
+3
+00:00:10.455 --> 00:00:15.482
+O ponto str dá acesso aos métodos de texto, aplicados à coluna inteira.
+
+4
+00:00:15.932 --> 00:00:22.283
+Se o arquivo inteiro está nesse padrão, é mais fácil passar thousands e decimal direto no read csv.
+
+5
+00:00:23.633 --> 00:00:26.721
+Datas viram datas de verdade com to datetime.
+
+6
+00:00:27.171 --> 00:00:34.578
+Como temos formatos misturados, uso format mixed e dayfirst, para entender que dezenove barra cinco é dezenove de maio.
+
+7
+00:00:35.028 --> 00:00:39.556
+Depois, o acessor ponto dt dá o ano, o mês, o dia da semana.
+
+8
+00:00:40.006 --> 00:00:43.164
+E subtraindo datas, calculo o tempo de casa.
+
+9
+00:00:44.514 --> 00:00:45.884
+E os textos.
+
+10
+00:00:46.334 --> 00:00:49.341
+Strip tira os espaços sobrando nas pontas.
+
+11
+00:00:49.791 --> 00:00:53.018
+Title deixa cada palavra com inicial maiúscula.
+
+12
+00:00:53.468 --> 00:01:00.283
+Para as cidades, deixo tudo minúsculo, troco as grafias erradas com um dicionário no replace, e volto para title.
+
+13
+00:01:00.733 --> 00:01:05.273
+Agora São Paulo é um valor só, e o agrupamento por cidade vai funcionar.
+
+14
+00:01:06.623 --> 00:01:07.784
+Fechando.
+
+15
+00:01:08.234 --> 00:01:10.556
+Nulos com isna, fillna e dropna.
+
+16
+00:01:11.006 --> 00:01:13.409
+Duplicados com drop duplicates.
+
+17
+00:01:13.859 --> 00:01:16.959
+Números brasileiros com replace e astype.
+
+18
+00:01:17.409 --> 00:01:20.288
+Datas com to datetime e ponto dt.
+
+19
+00:01:20.738 --> 00:01:23.687
+E textos com o acessor ponto str.
+
+20
+00:01:24.137 --> 00:01:29.605
+Na próxima aula, com os dados limpos, vamos filtrar, agrupar e juntar tabelas.
+
+21
+00:01:30.055 --> 00:01:31.158
+Até lá!

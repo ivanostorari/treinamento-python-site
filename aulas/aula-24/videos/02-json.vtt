@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.536
+Este é o JSON que a API ViaCEP, que é brasileira e gratuita, devolve quando você pergunta por um CEP.
+
+2
+00:00:06.986 --> 00:00:11.805
+Repare: é igualzinho a um dicionário do Python, com chaves e valores.
+
+3
+00:00:13.155 --> 00:00:17.636
+Para transformar esse texto num dicionário, use json loads, com s de string.
+
+4
+00:00:18.086 --> 00:00:21.093
+Daí em diante, é só acessar as chaves.
+
+5
+00:00:21.543 --> 00:00:25.932
+E use get quando uma chave pode não existir, para não levar um KeyError.
+
+6
+00:00:27.281 --> 00:00:33.876
+Muitas respostas são aninhadas: um dicionário com uma lista dentro, e cada item da lista é outro dicionário.
+
+7
+00:00:34.326 --> 00:00:38.935
+Navegue camada por camada: dados, colchete previsão, dá a lista.
+
+8
+00:00:39.385 --> 00:00:41.382
+Um for percorre os dias.
+
+9
+00:00:41.832 --> 00:00:45.466
+E com uma expressão geradora você calcula a máxima da semana.
+
+10
+00:00:45.916 --> 00:00:49.678
+Tudo que você aprendeu sobre listas e dicionários vale aqui.

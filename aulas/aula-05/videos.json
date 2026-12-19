@@ -1,0 +1,97 @@
+{
+ "videos": [
+  {
+   "id": "01-decisoes",
+   "titulo": "Programas que tomam decisões",
+   "duracao": 85,
+   "mp4": "01-decisoes.mp4",
+   "vtt": "01-decisoes.vtt",
+   "poster": "slides/01-decisoes-01.png",
+   "slides": [
+    "slides/01-decisoes-01.png",
+    "slides/01-decisoes-02.png",
+    "slides/01-decisoes-03.png",
+    "slides/01-decisoes-04.png"
+   ]
+  },
+  {
+   "id": "02-if",
+   "titulo": "O if e a indentação",
+   "duracao": 78,
+   "mp4": "02-if.mp4",
+   "vtt": "02-if.vtt",
+   "poster": "slides/02-if-01.png",
+   "slides": [
+    "slides/02-if-01.png",
+    "slides/02-if-02.png",
+    "slides/02-if-03.png",
+    "slides/02-if-04.png"
+   ]
+  },
+  {
+   "id": "03-else-elif",
+   "titulo": "else e elif",
+   "duracao": 87,
+   "mp4": "03-else-elif.mp4",
+   "vtt": "03-else-elif.vtt",
+   "poster": "slides/03-else-elif-01.png",
+   "slides": [
+    "slides/03-else-elif-01.png",
+    "slides/03-else-elif-02.png",
+    "slides/03-else-elif-03.png",
+    "slides/03-else-elif-04.png"
+   ]
+  },
+  {
+   "id": "04-logicos",
+   "titulo": "and, or e not",
+   "duracao": 75,
+   "mp4": "04-logicos.mp4",
+   "vtt": "04-logicos.vtt",
+   "poster": "slides/04-logicos-01.png",
+   "slides": [
+    "slides/04-logicos-01.png",
+    "slides/04-logicos-02.png",
+    "slides/04-logicos-03.png",
+    "slides/04-logicos-04.png"
+   ]
+  },
+  {
+   "id": "05-par-impar",
+   "titulo": "Na prática: par ou ímpar e validação",
+   "duracao": 56,
+   "mp4": "05-par-impar.mp4",
+   "vtt": "05-par-impar.vtt",
+   "poster": "slides/05-par-impar-01.png",
+   "slides": [
+    "slides/05-par-impar-01.png",
+    "slides/05-par-impar-02.png",
+    "slides/05-par-impar-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-maior",
+   "titulo": "Exercício resolvido: o maior de dois números",
+   "duracao": 19,
+   "mp4": "ex1-maior.mp4",
+   "vtt": "ex1-maior.vtt",
+   "poster": "slides/ex1-maior-01.png",
+   "slides": [
+    "slides/ex1-maior-01.png"
+   ]
+  },
+  {
+   "id": "ex2-login",
+   "titulo": "Exercício resolvido: login simples",
+   "duracao": 21,
+   "mp4": "ex2-login.mp4",
+   "vtt": "ex2-login.vtt",
+   "poster": "slides/ex2-login-01.png",
+   "slides": [
+    "slides/ex2-login-01.png"
+   ]
+  }
+ ]
+}

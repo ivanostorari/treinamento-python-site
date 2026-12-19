@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.738
+Um projeto de machine learning tem etapas bem definidas.
+
+2
+00:00:04.188 --> 00:00:07.033
+Entender o problema e como medir o sucesso.
+
+3
+00:00:07.483 --> 00:00:11.314
+Coletar e explorar os dados, como você fez no bloco oito.
+
+4
+00:00:11.764 --> 00:00:16.338
+Preparar: limpar, criar variáveis e separar treino e teste.
+
+5
+00:00:16.788 --> 00:00:21.212
+Treinar modelos, começando sempre por um modelo bem simples, o baseline.
+
+6
+00:00:21.662 --> 00:00:23.252
+Avaliar no teste.
+
+7
+00:00:23.702 --> 00:00:28.370
+E colocar em uso e monitorar, porque o mundo muda e o modelo envelhece.
+
+8
+00:00:28.820 --> 00:00:33.684
+Repare que treinar o modelo é só uma etapa, e quase sempre não é a mais demorada.
+
+9
+00:00:35.034 --> 00:00:38.819
+E a beleza do scikit-learn: todo modelo segue o mesmo padrão.
+
+10
+00:00:39.269 --> 00:00:46.502
+Você cria o modelo, treina com fit, passando X e y de treino, prevê com predict, e avalia, por exemplo com score.
+
+11
+00:00:46.952 --> 00:00:50.934
+Trocar uma regressão linear por uma floresta aleatória é trocar uma linha.
+
+12
+00:00:51.384 --> 00:00:54.496
+Na próxima aula, vamos aprofundar a regressão.
+
+13
+00:00:55.846 --> 00:00:59.015
+E sempre compare com um modelo bobo, o baseline.
+
+14
+00:00:59.465 --> 00:01:03.250
+O DummyRegressor sempre prevê a média, sem olhar para nada.
+
+15
+00:01:03.700 --> 00:01:07.450
+Se o seu modelo não for bem melhor que ele, não aprendeu nada útil.
+
+16
+00:01:07.900 --> 00:01:11.929
+Fechando: machine learning aprende regras a partir de exemplos.
+
+17
+00:01:12.379 --> 00:01:16.036
+Regressão prevê números, classificação prevê categorias.
+
+18
+00:01:16.486 --> 00:01:21.362
+Separe treino e teste, cuidado com o overfitting, e compare com um baseline.
+
+19
+00:01:21.812 --> 00:01:23.275
+Até a próxima!

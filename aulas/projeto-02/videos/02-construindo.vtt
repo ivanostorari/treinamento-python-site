@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.500
+O coração do jogo é um while: enquanto o palpite for diferente do número secreto, peço um novo palpite e conto mais uma tentativa.
+
+2
+00:00:07.950 --> 00:00:12.966
+Comecei o palpite com zero, que nunca é sorteado, para garantir que o laço comece.
+
+3
+00:00:14.316 --> 00:00:17.590
+Dentro do laço, depois de ler o palpite, comparo.
+
+4
+00:00:18.040 --> 00:00:21.314
+Se o palpite for menor que o secreto, digo que é maior.
+
+5
+00:00:21.764 --> 00:00:24.027
+Se for maior, digo que é menor.
+
+6
+00:00:24.477 --> 00:00:28.854
+Quando acertar, o laço termina e mostro quantas tentativas foram.
+
+7
+00:00:30.204 --> 00:00:31.946
+E dá para melhorar muito.
+
+8
+00:00:32.396 --> 00:00:35.542
+Limitar o número de tentativas, por exemplo sete.
+
+9
+00:00:35.992 --> 00:00:38.477
+Validar palpites fora do intervalo.
+
+10
+00:00:38.927 --> 00:00:41.574
+Perguntar se a pessoa quer jogar de novo.
+
+11
+00:00:42.024 --> 00:00:47.248
+Na aba Pratique, você vai construir o jogo em etapas, incluindo essas melhorias.
+
+12
+00:00:47.698 --> 00:00:53.201
+Nos testes, o número secreto é a primeira entrada, para que o resultado seja sempre o mesmo.
+
+13
+00:00:53.651 --> 00:00:55.021
+Divirta-se!

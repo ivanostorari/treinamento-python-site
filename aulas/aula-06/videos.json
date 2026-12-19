@@ -1,0 +1,93 @@
+{
+ "videos": [
+  {
+   "id": "01-repetir",
+   "titulo": "Por que repetir?",
+   "duracao": 86,
+   "mp4": "01-repetir.mp4",
+   "vtt": "01-repetir.vtt",
+   "poster": "slides/01-repetir-01.png",
+   "slides": [
+    "slides/01-repetir-01.png",
+    "slides/01-repetir-02.png",
+    "slides/01-repetir-03.png",
+    "slides/01-repetir-04.png"
+   ]
+  },
+  {
+   "id": "02-infinito",
+   "titulo": "Cuidado com o laço infinito",
+   "duracao": 51,
+   "mp4": "02-infinito.mp4",
+   "vtt": "02-infinito.vtt",
+   "poster": "slides/02-infinito-01.png",
+   "slides": [
+    "slides/02-infinito-01.png",
+    "slides/02-infinito-02.png",
+    "slides/02-infinito-03.png"
+   ]
+  },
+  {
+   "id": "03-contador-acumulador",
+   "titulo": "Contadores e acumuladores",
+   "duracao": 58,
+   "mp4": "03-contador-acumulador.mp4",
+   "vtt": "03-contador-acumulador.vtt",
+   "poster": "slides/03-contador-acumulador-01.png",
+   "slides": [
+    "slides/03-contador-acumulador-01.png",
+    "slides/03-contador-acumulador-02.png",
+    "slides/03-contador-acumulador-03.png"
+   ]
+  },
+  {
+   "id": "04-sentinela",
+   "titulo": "Repetir até o usuário mandar parar",
+   "duracao": 60,
+   "mp4": "04-sentinela.mp4",
+   "vtt": "04-sentinela.vtt",
+   "poster": "slides/04-sentinela-01.png",
+   "slides": [
+    "slides/04-sentinela-01.png",
+    "slides/04-sentinela-02.png",
+    "slides/04-sentinela-03.png"
+   ]
+  },
+  {
+   "id": "05-fechando",
+   "titulo": "Na prática: tabuada e resumo",
+   "duracao": 43,
+   "mp4": "05-fechando.mp4",
+   "vtt": "05-fechando.vtt",
+   "poster": "slides/05-fechando-01.png",
+   "slides": [
+    "slides/05-fechando-01.png",
+    "slides/05-fechando-02.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-pares",
+   "titulo": "Exercício resolvido: pares até 20",
+   "duracao": 18,
+   "mp4": "ex1-pares.mp4",
+   "vtt": "ex1-pares.vtt",
+   "poster": "slides/ex1-pares-01.png",
+   "slides": [
+    "slides/ex1-pares-01.png"
+   ]
+  },
+  {
+   "id": "ex2-senha",
+   "titulo": "Exercício resolvido: tentativas de senha",
+   "duracao": 18,
+   "mp4": "ex2-senha.mp4",
+   "vtt": "ex2-senha.vtt",
+   "poster": "slides/ex2-senha-01.png",
+   "slides": [
+    "slides/ex2-senha-01.png"
+   ]
+  }
+ ]
+}

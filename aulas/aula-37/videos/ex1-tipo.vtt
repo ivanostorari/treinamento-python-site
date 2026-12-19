@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.718
+Vamos treinar o olhar.
+
+2
+00:00:02.168 --> 00:00:06.835
+Prever o faturamento do próximo mês: o alvo é um número, então é regressão.
+
+3
+00:00:07.285 --> 00:00:11.256
+Detectar fraude numa transação: sim ou não, classificação.
+
+4
+00:00:11.706 --> 00:00:15.328
+Separar clientes em perfis sem rótulos: agrupamento.
+
+5
+00:00:15.778 --> 00:00:20.155
+E prever a nota de um aluno de zero a dez: é um número, regressão.
+
+6
+00:00:20.605 --> 00:00:25.215
+A pergunta-chave é sempre: o que exatamente eu quero prever, e de que tipo ele é?

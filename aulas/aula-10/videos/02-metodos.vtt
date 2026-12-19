@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.480
+Para adicionar itens, o método mais usado é o append, que coloca o item no final da lista.
+
+2
+00:00:05.930 --> 00:00:11.096
+Se quiser colocar numa posição específica, use insert, informando o índice e o item.
+
+3
+00:00:11.546 --> 00:00:13.601
+Aqui coloquei café no começo.
+
+4
+00:00:14.951 --> 00:00:17.691
+Para remover, existem três jeitos.
+
+5
+00:00:18.141 --> 00:00:19.906
+Remove apaga pelo valor.
+
+6
+00:00:20.356 --> 00:00:23.885
+Pop remove o último item e devolve ele, para você usar.
+
+7
+00:00:24.335 --> 00:00:26.193
+E del apaga pelo índice.
+
+8
+00:00:26.643 --> 00:00:30.312
+Cuidado: remove de um valor que não existe dá ValueError.
+
+9
+00:00:30.762 --> 00:00:33.687
+Na dúvida, verifique antes com o operador in.
+
+10
+00:00:35.037 --> 00:00:40.215
+Um padrão muito comum: começar com uma lista vazia e ir adicionando dentro de um laço.
+
+11
+00:00:40.665 --> 00:00:44.113
+Aqui leio cinco números e guardo cada um com append.
+
+12
+00:00:44.563 --> 00:00:47.443
+No final, todos estão juntinhos na lista.

@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.728
+Chegou a hora do projetinho do bloco dois!
+
+2
+00:00:03.178 --> 00:00:08.264
+Vamos fazer um jogo: o computador pensa num número de um a cem, e você tenta adivinhar.
+
+3
+00:00:08.714 --> 00:00:12.742
+A cada palpite, ele diz se o número secreto é maior ou menor.
+
+4
+00:00:13.192 --> 00:00:16.640
+No final, mostra quantas tentativas você usou.
+
+5
+00:00:17.990 --> 00:00:19.488
+Olha uma partida.
+
+6
+00:00:19.938 --> 00:00:23.502
+O jogador chuta cinquenta, o jogo diz que é menor.
+
+7
+00:00:23.952 --> 00:00:26.332
+Chuta vinte e cinco, é maior.
+
+8
+00:00:26.782 --> 00:00:30.463
+Chuta trinta e sete, acertou em três tentativas.
+
+9
+00:00:30.913 --> 00:00:36.880
+Simples, mas usa tudo o que aprendemos no bloco: while, if, elif, else e contador.
+
+10
+00:00:38.230 --> 00:00:42.909
+Para o computador pensar num número, usamos o módulo random, que já vem com o Python.
+
+11
+00:00:43.359 --> 00:00:45.240
+Importamos com import random.
+
+12
+00:00:45.690 --> 00:00:49.207
+A função randint sorteia um inteiro entre dois valores.
+
+13
+00:00:49.657 --> 00:00:53.419
+Atenção: aqui o valor final entra, diferente do range.

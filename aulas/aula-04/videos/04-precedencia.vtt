@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.426
+Quanto é dois mais três vezes quatro?
+
+2
+00:00:02.876 --> 00:00:08.902
+O Python responde quatorze, porque, assim como na matemática, a multiplicação vem antes da soma.
+
+3
+00:00:09.352 --> 00:00:16.272
+Se você quer somar primeiro, use parênteses: dois mais três, entre parênteses, vezes quatro, dá vinte.
+
+4
+00:00:17.622 --> 00:00:19.073
+A ordem é esta.
+
+5
+00:00:19.523 --> 00:00:21.299
+Primeiro os parênteses.
+
+6
+00:00:21.749 --> 00:00:23.351
+Depois a potência.
+
+7
+00:00:23.801 --> 00:00:27.981
+Depois multiplicação, divisão, divisão inteira e resto.
+
+8
+00:00:28.431 --> 00:00:30.834
+E por último soma e subtração.
+
+9
+00:00:31.284 --> 00:00:34.581
+Quando estão no mesmo nível, vai da esquerda para a direita.
+
+10
+00:00:35.931 --> 00:00:37.882
+O erro mais comum é na média.
+
+11
+00:00:38.332 --> 00:00:45.483
+Se você esquecer os parênteses, só a última nota é dividida por três, e o resultado sai errado, sem nenhum aviso.
+
+12
+00:00:45.933 --> 00:00:49.579
+Então, minha dica: na dúvida, use parênteses.
+
+13
+00:00:50.029 --> 00:00:53.570
+Eles nunca atrapalham e deixam a intenção clara para quem lê.

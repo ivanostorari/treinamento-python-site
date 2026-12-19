@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.926
+Calcule a média da turma a partir de um CSV.
+
+2
+00:00:03.376 --> 00:00:09.982
+Com o DictReader e uma compreensão de lista, pego a coluna nota de todas as linhas, já convertida em float.
+
+3
+00:00:10.432 --> 00:00:12.522
+Depois, a média de sempre.
+
+4
+00:00:12.972 --> 00:00:16.907
+Três linhas para ler uma planilha e calcular um indicador.
+
+5
+00:00:17.357 --> 00:00:21.247
+No bloco de dados, o pandas vai deixar isso ainda mais simples.

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 30: Limpeza: nulos, duplicados e tipos</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 7. Fundamentos de dados · Aula 30</p>
+<h1>Limpeza: nulos, duplicados e tipos</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 6 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Encontrar e tratar valores nulos</li><li>Remover duplicados</li><li>Corrigir tipos: números com vírgula, datas e textos</li><li>Padronizar textos com o acessor .str</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-30-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-30-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Roteiro: nulos → duplicados → tipos → textos. Confira com info() a cada passo.</li><li>df.isna().sum(); fillna(valor/mediana); dropna(subset=[...]).</li><li>duplicated().sum(); drop_duplicates(subset=[...], keep=&#x27;first&#x27;).</li><li>Número BR em texto: .str.replace(&#x27;.&#x27;, &#x27;&#x27;).str.replace(&#x27;,&#x27;, &#x27;.&#x27;).astype(float), ou read_csv(thousands=&#x27;.&#x27;, decimal=&#x27;,&#x27;).</li><li>pd.to_datetime(..., dayfirst=True); .dt.year, .dt.month.</li><li>.str.strip(), .str.lower(), .str.title(), .replace({...}).</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>AttributeError: Can only use .str accessor with string values</code></td><td>A coluna não é texto: confira o dtype.</td></tr><tr><td><code>ValueError: could not convert string to float: &#x27;5.200,00&#x27;</code></td><td>Tire o ponto de milhar e troque a vírgula antes do astype.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/rougier/numpy-100" target="_blank" rel="noopener">100 exercícios de NumPy</a></li><li><a href="https://github.com/guipsamora/pandas_exercises" target="_blank" rel="noopener">Pandas exercises</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 30, "videos": [{"id": "01-sujeira", "titulo": "Dados reais são sujos", "duracao": 67, "mp4": "videos/01-sujeira.mp4", "vtt": "videos/01-sujeira.vtt", "poster": "videos/slides/01-sujeira-01.png", "slides": ["videos/slides/01-sujeira-01.png", "videos/slides/01-sujeira-02.png", "videos/slides/01-sujeira-03.png"]}, {"id": "02-nulos-duplicados", "titulo": "Nulos e duplicados", "duracao": 65, "mp4": "videos/02-nulos-duplicados.mp4", "vtt": "videos/02-nulos-duplicados.vtt", "poster": "videos/slides/02-nulos-duplicados-01.png", "slides": ["videos/slides/02-nulos-duplicados-01.png", "videos/slides/02-nulos-duplicados-02.png", "videos/slides/02-nulos-duplicados-03.png"]}, {"id": "03-tipos-textos", "titulo": "Tipos e textos", "duracao": 93, "mp4": "videos/03-tipos-textos.mp4", "vtt": "videos/03-tipos-textos.vtt", "poster": "videos/slides/03-tipos-textos-01.png", "slides": ["videos/slides/03-tipos-textos-01.png", "videos/slides/03-tipos-textos-02.png", "videos/slides/03-tipos-textos-03.png", "videos/slides/03-tipos-textos-04.png"]}], "videos_exercicios": [{"id": "ex1-funcao", "titulo": "Exercício resolvido: uma função de limpeza", "duracao": 18, "mp4": "videos/ex1-funcao.mp4", "vtt": "videos/ex1-funcao.vtt", "poster": "videos/slides/ex1-funcao-01.png", "slides": ["videos/slides/ex1-funcao-01.png"]}], "exercicios": [{"id": "nulos", "titulo": "Contando nulos", "enunciado": "Com o <code>df<\/code> sujo carregado, crie <code>nulos = df.isna().sum()<\/code> e mostre quantos nulos tem a coluna <code>idade<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "2 nulos", "verificacao": "linhas[-1] == '2'"}, {"descricao": "Usa isna", "verificacao": "'isna()' in codigo"}], "dicas": ["df.isna() é a máscara de nulos.", ".sum() conta por coluna.", "print(nulos['idade'])"], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\nnulos = df.isna().sum()\nprint(nulos['idade'])\n"}, {"id": "duplicados", "titulo": "Removendo duplicados", "enunciado": "Remova as linhas duplicadas de <code>df<\/code> (guarde de volta em <code>df<\/code>).", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Sobram 4 linhas", "verificacao": "len(ns['df']) == 4"}, {"descricao": "ids únicos", "verificacao": "ns['df']['id'].is_unique"}], "dicas": ["df.drop_duplicates()", "Atribua de volta: df = ...", "df = df.drop_duplicates()"], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\ndf = df.drop_duplicates()\n"}, {"id": "salario", "titulo": "Salário em número", "enunciado": "Converta a coluna <code>salario<\/code> (texto como <code>5.200,00<\/code>) para float.", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Tipo float", "verificacao": "ns['df']['salario'].dtype == float"}, {"descricao": "Valor da Ana", "verificacao": "ns['df'].loc[0, 'salario'] == 5200.0"}, {"descricao": "Nulo continua nulo", "verificacao": "ns['df']['salario'].isna().sum() == 1"}], "dicas": [".str.replace(\".\", \"\", regex=False) tira o milhar.", ".str.replace(\",\", \".\", regex=False) troca o decimal.", ".astype(float) converte."], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\ndf[\"salario\"] = df[\"salario\"].str.replace(\".\", \"\", regex=False).str.replace(\",\", \".\", regex=False).astype(float)\n"}, {"id": "fillna", "titulo": "Preenchendo idades", "enunciado": "Preencha as idades vazias com a <b>mediana<\/b> da coluna.", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Sem nulos", "verificacao": "ns['df']['idade'].isna().sum() == 0"}, {"descricao": "Mediana 34", "verificacao": "ns['df'].loc[1, 'idade'] == 34"}], "dicas": ["df['idade'].median()", "df['idade'].fillna(valor)", "df[\"idade\"] = df[\"idade\"].fillna(df[\"idade\"].median())"], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\ndf[\"idade\"] = df[\"idade\"].fillna(df[\"idade\"].median())\n"}, {"id": "textos", "titulo": "Padronizando textos", "enunciado": "Deixe <code>nome<\/code> sem espaços nas pontas e em formato título, e <code>cidade<\/code> padronizada, com <code>sao paulo<\/code> virando <code>São Paulo<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Nomes", "verificacao": "ns['df']['nome'].tolist()[:2] == ['Ana Silva', 'Bruno Costa']"}, {"descricao": "Cidades", "verificacao": "sorted(ns['df']['cidade'].unique()) == ['Recife', 'São Paulo']"}], "dicas": [".str.strip().str.title()", "Para a cidade: .str.lower() e depois .replace({...})", ".replace({\"sao paulo\": \"são paulo\"}).str.title()"], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\ndf[\"nome\"] = df[\"nome\"].str.strip().str.title()\ndf[\"cidade\"] = df[\"cidade\"].str.strip().str.lower().replace({\"sao paulo\": \"são paulo\"}).str.title()\n"}, {"id": "datas", "titulo": "Desafio: datas misturadas", "enunciado": "Converta <code>data_admissao<\/code> com <code>pd.to_datetime(..., format='mixed', dayfirst=True)<\/code> e crie a coluna <code>ano<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Anos", "verificacao": "ns['df']['ano'].tolist() == [2021, 2022, 2020, 2022, 2019]"}, {"descricao": "É data", "verificacao": "str(ns['df']['data_admissao'].dtype).startswith('datetime64')"}], "dicas": ["pd.to_datetime(coluna, format='mixed', dayfirst=True)", "O acessor .dt dá partes da data.", "df[\"ano\"] = df[\"data_admissao\"].dt.year"], "solucao": "import io\nimport pandas as pd\n\nCSV = 'id,nome,cidade,idade,salario,data_admissao\\n1, ana silva ,São Paulo,34,\"5.200,00\",2021-03-15\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n3,Carla Dias,Recife,29,,2020-11-20\\n2,BRUNO COSTA,sao paulo,,\"4.100,50\",2022-07-01\\n4,Davi Lima,Recife,41,\"7.800,00\",19/05/2019\\n'\ndf = pd.read_csv(io.StringIO(CSV))\ndf[\"data_admissao\"] = pd.to_datetime(df[\"data_admissao\"], format=\"mixed\", dayfirst=True)\ndf[\"ano\"] = df[\"data_admissao\"].dt.year\n"}], "resumo": {"pontos": ["Roteiro: nulos → duplicados → tipos → textos. Confira com info() a cada passo.", "df.isna().sum(); fillna(valor/mediana); dropna(subset=[...]).", "duplicated().sum(); drop_duplicates(subset=[...], keep='first').", "Número BR em texto: .str.replace('.', '').str.replace(',', '.').astype(float), ou read_csv(thousands='.', decimal=',').", "pd.to_datetime(..., dayfirst=True); .dt.year, .dt.month.", ".str.strip(), .str.lower(), .str.title(), .replace({...})."], "erros_comuns": [["AttributeError: Can only use .str accessor with string values", "A coluna não é texto: confira o dtype."], ["ValueError: could not convert string to float: '5.200,00'", "Tire o ponto de milhar e troque a vírgula antes do astype."]], "quiz": [{"pergunta": "Como contar nulos por coluna?", "opcoes": ["df.null()", "df.isna().sum()", "df.count_nan()"], "correta": 1}, {"pergunta": "Para idades com valores extremos, preencher com...", "opcoes": ["Média", "Mediana", "Zero"], "correta": 1}, {"pergunta": "O que .str.strip() faz?", "opcoes": ["Remove espaços das pontas", "Deixa maiúsculo", "Apaga a coluna"], "correta": 0}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

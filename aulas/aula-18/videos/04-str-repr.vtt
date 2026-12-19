@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.118
+Se você der print num objeto, aparece algo estranho: o nome da classe e um endereço de memória.
+
+2
+00:00:06.568 --> 00:00:08.229
+Isso não ajuda ninguém.
+
+3
+00:00:08.679 --> 00:00:11.256
+Vamos ensinar o objeto a se apresentar.
+
+4
+00:00:12.606 --> 00:00:18.539
+O método dunder str devolve o texto que o print mostra: algo amigável, para pessoas.
+
+5
+00:00:18.989 --> 00:00:26.140
+O dunder repr devolve uma representação técnica, para programadores, de preferência parecida com o código que cria o objeto.
+
+6
+00:00:26.590 --> 00:00:30.991
+Ele aparece no terminal interativo e quando o objeto está dentro de uma lista.
+
+7
+00:00:31.441 --> 00:00:35.063
+Em C sharp, o dunder str seria o ToString.
+
+8
+00:00:36.413 --> 00:00:37.527
+Fechando.
+
+9
+00:00:37.977 --> 00:00:40.903
+Classe é o molde, objeto é a coisa concreta.
+
+10
+00:00:41.353 --> 00:00:45.103
+O init prepara cada objeto, e self é o próprio objeto.
+
+11
+00:00:45.553 --> 00:00:47.829
+Métodos são funções da classe.
+
+12
+00:00:48.279 --> 00:00:52.423
+E str e repr ensinam o objeto a se apresentar.
+
+13
+00:00:52.873 --> 00:00:57.111
+Na próxima aula, herança: como uma classe pode aproveitar outra.
+
+14
+00:00:57.561 --> 00:00:58.676
+Até lá!

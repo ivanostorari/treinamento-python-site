@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:04.119
+Hoje vamos proteger os nossos objetos.
+
+3
+00:00:04.569 --> 00:00:10.223
+Imagine uma conta bancária em que qualquer parte do programa pode escrever saldo igual a menos um milhão.
+
+4
+00:00:10.673 --> 00:00:12.147
+Não pode, né?
+
+5
+00:00:12.597 --> 00:00:17.323
+Encapsular é controlar como os dados de um objeto são lidos e alterados.
+
+6
+00:00:18.672 --> 00:00:23.398
+Do jeito que fizemos até agora, o atributo saldo fica totalmente aberto.
+
+7
+00:00:23.848 --> 00:00:29.049
+Qualquer código pode alterar, com qualquer valor, e o objeto não tem como se defender.
+
+8
+00:00:30.399 --> 00:00:32.941
+Em C sharp você escreveria private.
+
+9
+00:00:33.391 --> 00:00:37.118
+O Python não tem private de verdade: ele usa convenções.
+
+10
+00:00:37.568 --> 00:00:43.722
+Um sublinhado no início, como sublinhado saldo, quer dizer: isso é interno, não mexa de fora.
+
+11
+00:00:44.172 --> 00:00:49.384
+Dois sublinhados fazem o Python embaralhar o nome, o que dificulta o acesso acidental.
+
+12
+00:00:49.834 --> 00:00:53.573
+A filosofia do Python é: somos todos adultos aqui.
+
+13
+00:00:54.023 --> 00:00:57.076
+A convenção avisa, e quem programa respeita.

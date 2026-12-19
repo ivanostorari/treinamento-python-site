@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:04.688
+Bem-vindo ao bloco oito, análise e visualização.
+
+3
+00:00:05.138 --> 00:00:10.223
+Antes de qualquer gráfico ou modelo, um analista resume os dados com números.
+
+4
+00:00:10.673 --> 00:00:16.594
+Isso é a estatística descritiva, e você vai ver que ela é muito mais intuitiva do que parece.
+
+5
+00:00:17.944 --> 00:00:21.171
+Três medidas dizem onde fica o centro dos dados.
+
+6
+00:00:21.621 --> 00:00:24.361
+A média é a soma dividida pela quantidade.
+
+7
+00:00:24.811 --> 00:00:28.747
+A mediana é o valor do meio, quando você ordena os dados.
+
+8
+00:00:29.197 --> 00:00:31.716
+E a moda é o valor que mais aparece.
+
+9
+00:00:32.166 --> 00:00:36.973
+A diferença crucial: a média é puxada por valores extremos, a mediana não.
+
+10
+00:00:38.323 --> 00:00:39.972
+Um exemplo clássico.
+
+11
+00:00:40.422 --> 00:00:44.996
+Cinco pessoas num bar, com rendas entre três e cinco mil reais.
+
+12
+00:00:45.446 --> 00:00:49.091
+Média e mediana parecidas, perto de quatro mil.
+
+13
+00:00:49.541 --> 00:00:51.271
+Agora entra um bilionário.
+
+14
+00:00:51.721 --> 00:00:55.878
+A média salta para mais de oito milhões, e ninguém ali ganha isso!
+
+15
+00:00:56.328 --> 00:00:58.301
+A mediana quase não muda.
+
+16
+00:00:58.751 --> 00:01:03.128
+Por isso, salário e preço de imóvel costumam ser descritos pela mediana.

@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.964
+Olá!
+
+2
+00:00:01.414 --> 00:00:05.976
+Uma das maiores forças do Python é que você quase nunca começa do zero.
+
+3
+00:00:06.426 --> 00:00:14.275
+Existe uma biblioteca padrão enorme, que já vem instalada, e centenas de milhares de pacotes gratuitos feitos pela comunidade.
+
+4
+00:00:14.725 --> 00:00:17.372
+Hoje você vai aprender a usar tudo isso.
+
+5
+00:00:18.722 --> 00:00:23.830
+Um módulo é simplesmente um arquivo ponto py com funções, variáveis e classes.
+
+6
+00:00:24.280 --> 00:00:27.902
+Quando você importa um módulo, ganha acesso a tudo o que tem dentro.
+
+7
+00:00:28.352 --> 00:00:31.185
+O Python tem um lema: pilhas incluídas.
+
+8
+00:00:31.635 --> 00:00:38.172
+Ou seja, ele já vem com módulos para matemática, datas, arquivos, internet, e muito mais.
+
+9
+00:00:39.522 --> 00:00:42.285
+Existem três formas principais de importar.
+
+10
+00:00:42.735 --> 00:00:47.344
+Import math traz o módulo inteiro, e você usa com math ponto alguma coisa.
+
+11
+00:00:47.794 --> 00:00:52.821
+From math import pi traz só o que você pediu, e você usa direto, sem o prefixo.
+
+12
+00:00:53.271 --> 00:00:56.870
+E import com as dá um apelido ao módulo, para encurtar o nome.
+
+13
+00:00:57.320 --> 00:01:03.183
+Evite from módulo import asterisco: ele traz tudo e você perde o controle de onde veio cada nome.

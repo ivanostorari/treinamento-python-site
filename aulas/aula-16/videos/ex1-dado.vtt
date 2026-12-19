@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.656
+Role um dado seiscentas vezes e conte quantas vezes saiu cada face.
+
+2
+00:00:05.106 --> 00:00:09.459
+Uma compreensão de lista com randint gera as rolagens, e o Counter conta.
+
+3
+00:00:09.909 --> 00:00:13.276
+Cada face deve aparecer perto de cem vezes.
+
+4
+00:00:13.726 --> 00:00:19.578
+Você acabou de fazer uma simulação estatística, que é algo muito usado em ciência de dados.

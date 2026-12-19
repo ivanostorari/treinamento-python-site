@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:06.023
+Até agora, você testava seus programas rodando e olhando o resultado.
+
+3
+00:00:06.473 --> 00:00:10.223
+E na aba Pratique, os botões de teste conferiam o seu código.
+
+4
+00:00:10.673 --> 00:00:14.330
+Hoje você vai aprender a escrever esses testes você mesmo.
+
+5
+00:00:14.780 --> 00:00:17.973
+É uma das habilidades mais valorizadas no mercado.
+
+6
+00:00:19.323 --> 00:00:21.830
+Imagine um sistema com cem funções.
+
+7
+00:00:22.280 --> 00:00:26.936
+Você corrige uma delas e, sem perceber, quebra outra que dependia dela.
+
+8
+00:00:27.386 --> 00:00:30.509
+Testar tudo na mão a cada mudança é impossível.
+
+9
+00:00:30.959 --> 00:00:36.218
+Testes automatizados são pequenos programas que conferem se o seu código faz o que deveria.
+
+10
+00:00:36.668 --> 00:00:40.976
+Você roda um comando, e em segundos sabe se tudo continua funcionando.
+
+11
+00:00:42.326 --> 00:00:44.706
+A base de tudo é a palavra assert.
+
+12
+00:00:45.156 --> 00:00:46.955
+Ela recebe uma condição.
+
+13
+00:00:47.405 --> 00:00:50.493
+Se a condição for verdadeira, nada acontece.
+
+14
+00:00:50.943 --> 00:00:54.217
+Se for falsa, o programa para com um AssertionError.
+
+15
+00:00:54.667 --> 00:01:00.600
+Então assert dobro de três igual a seis quer dizer: eu garanto que o dobro de três é seis.
+
+16
+00:01:01.050 --> 00:01:04.289
+Se alguém estragar a função, o assert avisa.

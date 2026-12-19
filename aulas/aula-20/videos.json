@@ -1,0 +1,68 @@
+{
+ "videos": [
+  {
+   "id": "01-encapsulamento",
+   "titulo": "Encapsulamento",
+   "duracao": 58,
+   "mp4": "01-encapsulamento.mp4",
+   "vtt": "01-encapsulamento.vtt",
+   "poster": "slides/01-encapsulamento-01.png",
+   "slides": [
+    "slides/01-encapsulamento-01.png",
+    "slides/01-encapsulamento-02.png",
+    "slides/01-encapsulamento-03.png"
+   ]
+  },
+  {
+   "id": "02-property",
+   "titulo": "Propriedades com @property",
+   "duracao": 67,
+   "mp4": "02-property.mp4",
+   "vtt": "02-property.vtt",
+   "poster": "slides/02-property-01.png",
+   "slides": [
+    "slides/02-property-01.png",
+    "slides/02-property-02.png",
+    "slides/02-property-03.png"
+   ]
+  },
+  {
+   "id": "03-dataclass",
+   "titulo": "dataclasses",
+   "duracao": 54,
+   "mp4": "03-dataclass.mp4",
+   "vtt": "03-dataclass.vtt",
+   "poster": "slides/03-dataclass-01.png",
+   "slides": [
+    "slides/03-dataclass-01.png",
+    "slides/03-dataclass-02.png",
+    "slides/03-dataclass-03.png"
+   ]
+  },
+  {
+   "id": "04-classmethod",
+   "titulo": "Métodos de classe e estáticos",
+   "duracao": 49,
+   "mp4": "04-classmethod.mp4",
+   "vtt": "04-classmethod.vtt",
+   "poster": "slides/04-classmethod-01.png",
+   "slides": [
+    "slides/04-classmethod-01.png",
+    "slides/04-classmethod-02.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-temperatura",
+   "titulo": "Exercício resolvido: temperatura",
+   "duracao": 21,
+   "mp4": "ex1-temperatura.mp4",
+   "vtt": "ex1-temperatura.vtt",
+   "poster": "slides/ex1-temperatura-01.png",
+   "slides": [
+    "slides/ex1-temperatura-01.png"
+   ]
+  }
+ ]
+}

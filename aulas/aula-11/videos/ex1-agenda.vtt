@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.748
+Uma mini agenda: o usuário digita um nome e o programa mostra o telefone.
+
+2
+00:00:05.198 --> 00:00:11.120
+Se o nome não existir, em vez de quebrar com KeyError, o get devolve a mensagem contato não encontrado.
+
+3
+00:00:11.570 --> 00:00:14.310
+Uma linha, e o programa fica robusto.
+
+4
+00:00:14.760 --> 00:00:17.499
+Esse vai ser o começo do projetinho do bloco.

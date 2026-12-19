@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.622
+Converta uma lista de temperaturas de Celsius para Fahrenheit.
+
+2
+00:00:04.072 --> 00:00:08.159
+A fórmula do conversor da aula quatro vira a expressão da compreensão.
+
+3
+00:00:08.609 --> 00:00:10.792
+Uma linha transforma a lista inteira.
+
+4
+00:00:11.242 --> 00:00:15.688
+Em ciência de dados, você vai fazer muito isso, só que com o pandas.

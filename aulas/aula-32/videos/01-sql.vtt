@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:04.781
+Nas empresas, os dados raramente estão num CSV.
+
+3
+00:00:05.231 --> 00:00:10.211
+Eles estão em bancos de dados, e a língua para conversar com eles é o SQL.
+
+4
+00:00:10.661 --> 00:00:17.360
+A boa notícia: se você entendeu filtrar, agrupar e juntar no pandas, você já entende a lógica do SQL.
+
+5
+00:00:17.810 --> 00:00:19.668
+Só muda a forma de escrever.
+
+6
+00:00:21.018 --> 00:00:25.418
+Um banco de dados relacional guarda tabelas, como DataFrames.
+
+7
+00:00:25.868 --> 00:00:30.396
+Cada tabela tem uma chave primária, que identifica cada linha, como o id.
+
+8
+00:00:30.846 --> 00:00:36.035
+E uma chave estrangeira liga uma tabela a outra: o pedido guarda o id do cliente.
+
+9
+00:00:36.485 --> 00:00:42.476
+O SQLite é um banco completo dentro de um único arquivo, e já vem com o Python, sem instalar nada.
+
+10
+00:00:42.926 --> 00:00:47.350
+Perfeito para aprender, e usado de verdade em celulares e navegadores.
+
+11
+00:00:48.699 --> 00:00:51.254
+O comando mais importante é o SELECT.
+
+12
+00:00:51.704 --> 00:00:57.961
+Você diz quais colunas quer, de qual tabela com FROM, o filtro com WHERE, e a ordem com ORDER BY.
+
+13
+00:00:58.411 --> 00:01:05.656
+Leia em voz alta: selecione nome e estado, dos clientes, onde o estado é SP, ordenado por nome.
+
+14
+00:01:06.106 --> 00:01:09.763
+O SQL foi feito para parecer uma frase em inglês.
+
+15
+00:01:11.113 --> 00:01:13.435
+E o equivalente ao merge com groupby.
+
+16
+00:01:13.885 --> 00:01:16.904
+JOIN junta pedidos e clientes pela chave.
+
+17
+00:01:17.354 --> 00:01:19.583
+GROUP BY agrupa por nome.
+
+18
+00:01:20.033 --> 00:01:23.806
+Count e sum calculam, e AS dá nomes às colunas.
+
+19
+00:01:24.256 --> 00:01:28.854
+HAVING é um filtro aplicado depois do agrupamento, enquanto o WHERE filtra antes.
+
+20
+00:01:29.304 --> 00:01:32.717
+E ORDER BY total DESC ordena do maior para o menor.
+
+21
+00:01:33.167 --> 00:01:36.638
+Compare com o que você fez no pandas: é a mesma ideia.

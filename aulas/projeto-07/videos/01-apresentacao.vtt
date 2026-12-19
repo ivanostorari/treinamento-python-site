@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.543
+Parabéns por concluir o bloco sete!
+
+2
+00:00:02.993 --> 00:00:11.491
+Agora você vai fazer o trabalho que um analista de dados faz toda semana: um painel de vendas, com os números que o gerente da loja quer ver logo de manhã.
+
+3
+00:00:12.841 --> 00:00:15.268
+Todo painel começa com perguntas.
+
+4
+00:00:15.718 --> 00:00:23.101
+O gerente quer saber: quanto faturamos, quantos pedidos, e qual o ticket médio, que é o valor médio de cada pedido.
+
+5
+00:00:23.551 --> 00:00:25.932
+Como as vendas evoluíram mês a mês.
+
+6
+00:00:26.382 --> 00:00:28.785
+Quais produtos trazem mais dinheiro.
+
+7
+00:00:29.235 --> 00:00:31.232
+E qual loja vende mais.
+
+8
+00:00:31.682 --> 00:00:34.004
+Cada pergunta vai virar uma função.
+
+9
+00:00:35.354 --> 00:00:42.029
+Para treinar, vamos simular quinhentas vendas de seis meses, em três lojas, com o gerador aleatório do NumPy.
+
+10
+00:00:42.479 --> 00:00:47.054
+A semente sete garante que todo mundo tem exatamente os mesmos dados.
+
+11
+00:00:47.504 --> 00:00:51.207
+Map troca cada produto pelo seu preço, usando o dicionário.
+
+12
+00:00:51.657 --> 00:00:56.731
+No mundo real, você trocaria essas linhas por um read csv ou um read sql.

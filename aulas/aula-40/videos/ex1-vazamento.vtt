@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.964
+O erro mais comum de iniciantes em machine learning: padronizar ou preencher nulos com todos os dados antes de separar treino e teste.
+
+2
+00:00:08.414 --> 00:00:14.475
+A média usada na padronização já inclui o teste, e o modelo, sem querer, espiou a prova.
+
+3
+00:00:14.925 --> 00:00:20.161
+O jeito certo é colocar o preparo dentro do pipeline, que aprende tudo só com o treino.
+
+4
+00:00:20.611 --> 00:00:25.383
+Esse cuidado separa um modelo que funciona no notebook de um que funciona no mundo real.

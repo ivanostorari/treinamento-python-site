@@ -1,0 +1,137 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.249
+Vamos começar pela pergunta mais básica de todas: o que é programar?
+
+2
+00:00:05.599 --> 00:00:08.490
+Pense numa receita de bolo, ou de omelete.
+
+3
+00:00:08.940 --> 00:00:12.144
+Uma receita é uma lista de instruções, em ordem.
+
+4
+00:00:12.594 --> 00:00:14.208
+Pegue dois ovos.
+
+5
+00:00:14.658 --> 00:00:16.551
+Quebre os ovos numa tigela.
+
+6
+00:00:17.001 --> 00:00:18.475
+Bata por um minuto.
+
+7
+00:00:18.925 --> 00:00:23.256
+Se você seguir os passos na ordem certa, o resultado sai certinho.
+
+8
+00:00:23.706 --> 00:00:30.242
+Um programa é exatamente isso: uma lista de instruções, em ordem, só que quem segue as instruções é o computador.
+
+9
+00:00:31.592 --> 00:00:33.508
+E onde estão os programas?
+
+10
+00:00:33.958 --> 00:00:35.328
+Em todo lugar.
+
+11
+00:00:35.778 --> 00:00:40.781
+Quando o despertador do seu celular toca na hora certa, é um programa seguindo instruções.
+
+12
+00:00:41.231 --> 00:00:44.796
+Quando o aplicativo do banco mostra o seu saldo, é um programa.
+
+13
+00:00:45.246 --> 00:00:48.868
+Quando o GPS calcula o caminho mais rápido, é um programa.
+
+14
+00:00:49.318 --> 00:00:53.498
+Alguém, em algum momento, escreveu cada uma dessas instruções.
+
+15
+00:00:53.948 --> 00:00:56.931
+E daqui a pouco, esse alguém vai ser você.
+
+16
+00:00:58.281 --> 00:00:59.802
+Só tem um detalhe.
+
+17
+00:01:00.252 --> 00:01:02.725
+O computador é extremamente literal.
+
+18
+00:01:03.175 --> 00:01:08.434
+Uma pessoa lendo uma receita entende se você esquecer de dizer que é para tirar a casca do ovo.
+
+19
+00:01:08.884 --> 00:01:10.684
+O computador não entende.
+
+20
+00:01:11.134 --> 00:01:15.174
+Ele faz exatamente o que você escreveu, nem mais, nem menos.
+
+21
+00:01:15.624 --> 00:01:20.280
+Por isso, programar é aprender a dar instruções bem claras e precisas.
+
+22
+00:01:21.630 --> 00:01:24.416
+E em que língua a gente escreve essas instruções?
+
+23
+00:01:24.866 --> 00:01:28.477
+Lá no fundo, o computador só entende zeros e uns.
+
+24
+00:01:28.927 --> 00:01:32.259
+Escrever em zeros e uns seria muito difícil para nós.
+
+25
+00:01:32.709 --> 00:01:40.011
+Então foram criadas as linguagens de programação, que são formas de escrever instruções de um jeito mais parecido com a nossa língua.
+
+26
+00:01:40.461 --> 00:01:44.548
+E existe um programa que traduz o que a gente escreve para o computador entender.
+
+27
+00:01:44.998 --> 00:01:48.655
+No caso do Python, esse tradutor se chama interpretador.
+
+28
+00:01:50.005 --> 00:01:51.607
+Olha que interessante.
+
+29
+00:01:52.057 --> 00:01:54.437
+Isto aqui é uma instrução em Python.
+
+30
+00:01:54.887 --> 00:01:58.011
+A palavra print, em inglês, quer dizer imprimir.
+
+31
+00:01:58.461 --> 00:02:01.549
+Ela manda o computador mostrar alguma coisa na tela.
+
+32
+00:02:01.999 --> 00:02:05.238
+Nesse caso, o texto: Olá, mundo!
+
+33
+00:02:05.688 --> 00:02:08.440
+Repare que dá quase para ler como uma frase.
+
+34
+00:02:08.890 --> 00:02:13.034
+Daqui a pouco você vai rodar exatamente essa instrução no seu computador.

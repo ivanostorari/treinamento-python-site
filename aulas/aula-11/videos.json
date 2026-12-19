@@ -1,0 +1,69 @@
+{
+ "videos": [
+  {
+   "id": "01-dicionarios",
+   "titulo": "Dicionários: chave e valor",
+   "duracao": 81,
+   "mp4": "01-dicionarios.mp4",
+   "vtt": "01-dicionarios.vtt",
+   "poster": "slides/01-dicionarios-01.png",
+   "slides": [
+    "slides/01-dicionarios-01.png",
+    "slides/01-dicionarios-02.png",
+    "slides/01-dicionarios-03.png",
+    "slides/01-dicionarios-04.png"
+   ]
+  },
+  {
+   "id": "02-percorrendo",
+   "titulo": "Percorrendo dicionários",
+   "duracao": 61,
+   "mp4": "02-percorrendo.mp4",
+   "vtt": "02-percorrendo.vtt",
+   "poster": "slides/02-percorrendo-01.png",
+   "slides": [
+    "slides/02-percorrendo-01.png",
+    "slides/02-percorrendo-02.png",
+    "slides/02-percorrendo-03.png"
+   ]
+  },
+  {
+   "id": "03-conjuntos",
+   "titulo": "Conjuntos (set)",
+   "duracao": 80,
+   "mp4": "03-conjuntos.mp4",
+   "vtt": "03-conjuntos.vtt",
+   "poster": "slides/03-conjuntos-01.png",
+   "slides": [
+    "slides/03-conjuntos-01.png",
+    "slides/03-conjuntos-02.png",
+    "slides/03-conjuntos-03.png",
+    "slides/03-conjuntos-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-agenda",
+   "titulo": "Exercício resolvido: mini agenda",
+   "duracao": 19,
+   "mp4": "ex1-agenda.mp4",
+   "vtt": "ex1-agenda.vtt",
+   "poster": "slides/ex1-agenda-01.png",
+   "slides": [
+    "slides/ex1-agenda-01.png"
+   ]
+  },
+  {
+   "id": "ex2-palavras",
+   "titulo": "Exercício resolvido: palavra mais frequente",
+   "duracao": 21,
+   "mp4": "ex2-palavras.mp4",
+   "vtt": "ex2-palavras.vtt",
+   "poster": "slides/ex2-palavras-01.png",
+   "slides": [
+    "slides/ex2-palavras-01.png"
+   ]
+  }
+ ]
+}

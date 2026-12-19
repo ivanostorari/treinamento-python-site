@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 35: Gráficos interativos com plotly</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 8. Análise e visualização · Aula 35</p>
+<h1>Gráficos interativos com plotly</h1>
+<p class="sub">3 vídeos · cerca de 3 minutos · 4 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Criar gráficos interativos com plotly express</li><li>Usar cor, tamanho, facetas e animação para mostrar mais dimensões</li><li>Exportar para HTML e conhecer dashboards (Streamlit)</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-35-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-35-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>import plotly.express as px; px.line/bar/scatter/histogram(df, x=, y=, color=).</li><li>Formato longo (uma linha por observação); df.melt() converte.</li><li>size, hover_data, facet_col, animation_frame, trendline mostram mais.</li><li>fig.update_layout(title=, yaxis_title=, template=).</li><li>fig.write_html(&#x27;arquivo.html&#x27;) compartilha interativo; Streamlit cria dashboards.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>Uma linha só em vez de uma por loja</code></td><td>Faltou color=&#x27;loja&#x27;, ou os dados estão no formato largo.</td></tr><tr><td><code>write_image dá erro</code></td><td>Instale o pacote kaleido: pip install kaleido.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/microsoft/Data-Science-For-Beginners" target="_blank" rel="noopener">Data Science for Beginners</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 35, "videos": [{"id": "01-px", "titulo": "plotly express", "duracao": 63, "mp4": "videos/01-px.mp4", "vtt": "videos/01-px.vtt", "poster": "videos/slides/01-px-01.png", "slides": ["videos/slides/01-px-01.png", "videos/slides/01-px-02.png", "videos/slides/01-px-03.png"]}, {"id": "02-dimensoes", "titulo": "Mais dimensões", "duracao": 67, "mp4": "videos/02-dimensoes.mp4", "vtt": "videos/02-dimensoes.vtt", "poster": "videos/slides/02-dimensoes-01.png", "slides": ["videos/slides/02-dimensoes-01.png", "videos/slides/02-dimensoes-02.png", "videos/slides/02-dimensoes-03.png"]}, {"id": "03-compartilhar", "titulo": "Personalizar e compartilhar", "duracao": 79, "mp4": "videos/03-compartilhar.mp4", "vtt": "videos/03-compartilhar.vtt", "poster": "videos/slides/03-compartilhar-01.png", "slides": ["videos/slides/03-compartilhar-01.png", "videos/slides/03-compartilhar-02.png", "videos/slides/03-compartilhar-03.png"]}], "videos_exercicios": [{"id": "ex1-comparar", "titulo": "Exercício resolvido: comparar lojas", "duracao": 17, "mp4": "videos/ex1-comparar.mp4", "vtt": "videos/ex1-comparar.vtt", "poster": "videos/slides/ex1-comparar-01.png", "slides": ["videos/slides/ex1-comparar-01.png"]}], "exercicios": [{"id": "linha", "titulo": "Linha interativa", "enunciado": "Com <code>vendas<\/code> (formato longo) carregado, crie <code>fig = px.line(...)<\/code> com x=<code>mes<\/code>, y=<code>valor<\/code> e uma linha por loja (<code>color<\/code>).", "codigo_inicial": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Duas séries", "verificacao": "len(ns['fig'].data) == 2"}, {"descricao": "Nomes das séries", "verificacao": "[t.name for t in ns['fig'].data] == ['A', 'B']"}, {"descricao": "Dados da loja A", "verificacao": "list(ns['fig'].data[0].y) == [120, 135, 150, 145, 170, 190]"}], "dicas": ["px.line(vendas, x=\"mes\", y=\"valor\", ...)", "color=\"loja\" cria uma linha por loja.", "fig = px.line(vendas, x=\"mes\", y=\"valor\", color=\"loja\")"], "solucao": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\nfig = px.line(vendas, x=\"mes\", y=\"valor\", color=\"loja\")\n"}, {"id": "barras", "titulo": "Barras agrupadas", "enunciado": "Crie <code>fig<\/code> com <code>px.bar<\/code>, barras agrupadas por loja (<code>barmode='group'<\/code>) e o título <code>Vendas por loja<\/code>.", "codigo_inicial": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Barras", "verificacao": "all(t.type == 'bar' for t in ns['fig'].data) and len(ns['fig'].data) == 2"}, {"descricao": "Agrupadas", "verificacao": "ns['fig'].layout.barmode == 'group'"}, {"descricao": "Título", "verificacao": "ns['fig'].layout.title.text == 'Vendas por loja'"}], "dicas": ["px.bar(vendas, x=\"mes\", y=\"valor\", color=\"loja\")", "barmode=\"group\"", "title=\"Vendas por loja\""], "solucao": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\nfig = px.bar(vendas, x=\"mes\", y=\"valor\", color=\"loja\", barmode=\"group\", title=\"Vendas por loja\")\n"}, {"id": "melt", "titulo": "Do largo para o longo", "enunciado": "Converta <code>largo<\/code> para o formato longo com <code>melt<\/code> (colunas <code>mes<\/code>, <code>loja<\/code>, <code>valor<\/code>) em <code>longo<\/code>.", "codigo_inicial": "import pandas as pd\n\nlargo = pd.DataFrame({\"mes\": [\"jan\", \"fev\"], \"A\": [120, 135], \"B\": [100, 98]})\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Colunas", "verificacao": "list(ns['longo'].columns) == ['mes', 'loja', 'valor']"}, {"descricao": "4 linhas", "verificacao": "len(ns['longo']) == 4"}, {"descricao": "Valores", "verificacao": "ns['longo']['valor'].tolist() == [120, 135, 100, 98]"}], "dicas": ["largo.melt(id_vars='mes', ...)", "var_name='loja', value_name='valor'", "longo = largo.melt(id_vars=\"mes\", var_name=\"loja\", value_name=\"valor\")"], "solucao": "import pandas as pd\n\nlargo = pd.DataFrame({\"mes\": [\"jan\", \"fev\"], \"A\": [120, 135], \"B\": [100, 98]})\nlongo = largo.melt(id_vars=\"mes\", var_name=\"loja\", value_name=\"valor\")\n"}, {"id": "layout", "titulo": "Desafio: personalizando", "enunciado": "Crie um <code>px.scatter<\/code> de <code>vendas<\/code> (x=mes, y=valor, color=loja) e use <code>update_layout<\/code> para o título <code>Loja B passou a A em abril<\/code> e <code>yaxis_title='Vendas (mil R$)'<\/code>.", "codigo_inicial": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Dispersão", "verificacao": "ns['fig'].data[0].type == 'scatter' and ns['fig'].data[0].mode == 'markers'"}, {"descricao": "Título", "verificacao": "ns['fig'].layout.title.text == 'Loja B passou a A em abril'"}, {"descricao": "Eixo y", "verificacao": "ns['fig'].layout.yaxis.title.text == 'Vendas (mil R$)'"}], "dicas": ["fig = px.scatter(vendas, x=\"mes\", y=\"valor\", color=\"loja\")", "fig.update_layout(title=..., yaxis_title=...)", "O título conta a conclusão."], "solucao": "import pandas as pd\nimport plotly.express as px\n\nvendas = pd.DataFrame({\n    \"mes\": [\"jan\", \"fev\", \"mar\", \"abr\", \"mai\", \"jun\"] * 2,\n    \"loja\": [\"A\"] * 6 + [\"B\"] * 6,\n    \"valor\": [120, 135, 150, 145, 170, 190, 100, 98, 130, 160, 155, 180],\n})\nfig = px.scatter(vendas, x=\"mes\", y=\"valor\", color=\"loja\")\nfig.update_layout(title=\"Loja B passou a A em abril\", yaxis_title=\"Vendas (mil R$)\")\n"}], "resumo": {"pontos": ["import plotly.express as px; px.line/bar/scatter/histogram(df, x=, y=, color=).", "Formato longo (uma linha por observação); df.melt() converte.", "size, hover_data, facet_col, animation_frame, trendline mostram mais.", "fig.update_layout(title=, yaxis_title=, template=).", "fig.write_html('arquivo.html') compartilha interativo; Streamlit cria dashboards."], "erros_comuns": [["Uma linha só em vez de uma por loja", "Faltou color='loja', ou os dados estão no formato largo."], ["write_image dá erro", "Instale o pacote kaleido: pip install kaleido."]], "quiz": [{"pergunta": "Qual parâmetro cria um gráfico por grupo, lado a lado?", "opcoes": ["color", "facet_col", "size"], "correta": 1}, {"pergunta": "Como compartilhar um gráfico interativo sem Python?", "opcoes": ["fig.write_html()", "print(fig)", "fig.save()"], "correta": 0}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

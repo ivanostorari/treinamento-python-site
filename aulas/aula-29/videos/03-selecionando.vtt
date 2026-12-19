@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.783
+Para pegar uma coluna, use colchetes com o nome: o resultado é uma Series.
+
+2
+00:00:05.233 --> 00:00:11.445
+Para várias colunas, passe uma lista de nomes, por isso os colchetes duplos, e o resultado é um DataFrame.
+
+3
+00:00:11.895 --> 00:00:16.829
+O atalho com ponto funciona, mas evite quando o nome tem espaço ou acento.
+
+4
+00:00:18.179 --> 00:00:20.814
+Para linhas, existem dois métodos.
+
+5
+00:00:21.264 --> 00:00:25.583
+Loc seleciona por rótulo: o índice e os nomes das colunas.
+
+6
+00:00:26.033 --> 00:00:29.075
+Cuidado, que no loc a fatia inclui o final.
+
+7
+00:00:29.525 --> 00:00:35.574
+Iloc seleciona por posição, com i de inteiro, e funciona como as fatias de lista, sem incluir o final.
+
+8
+00:00:36.024 --> 00:00:42.316
+E o loc aceita uma máscara, como no NumPy: df loc, preço maior que cinco, filtra as linhas.
+
+9
+00:00:42.766 --> 00:00:45.982
+Na aula trinta e um vamos aprofundar os filtros.
+
+10
+00:00:47.332 --> 00:00:53.486
+Criar uma coluna nova é atribuir: df, colchete, total, igual a preço vezes quantidade.
+
+11
+00:00:53.936 --> 00:00:57.175
+A conta é vetorizada, linha a linha, como no NumPy.
+
+12
+00:00:57.625 --> 00:01:02.675
+Sort values ordena por uma coluna, e ascending igual a False deixa do maior para o menor.
+
+13
+00:01:03.125 --> 00:01:05.528
+E rename troca nomes de colunas.
+
+14
+00:01:05.978 --> 00:01:09.810
+Com isso você já faz o ranking dos produtos que mais faturaram.
+
+15
+00:01:11.160 --> 00:01:12.320
+Fechando.
+
+16
+00:01:12.770 --> 00:01:16.230
+Series é uma coluna, DataFrame é uma tabela.
+
+17
+00:01:16.680 --> 00:01:20.163
+Read csv e read excel carregam os dados.
+
+18
+00:01:20.613 --> 00:01:24.595
+Head, info, describe e value counts dão o primeiro contato.
+
+19
+00:01:25.045 --> 00:01:27.565
+Colchetes, loc e iloc selecionam.
+
+20
+00:01:28.015 --> 00:01:31.359
+E colunas novas e sort values fazem o resto.
+
+21
+00:01:31.809 --> 00:01:36.383
+Na próxima aula, o trabalho mais comum do dia a dia de dados: limpeza.
+
+22
+00:01:36.833 --> 00:01:37.913
+Até lá!

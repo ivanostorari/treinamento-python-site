@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.422
+A função buscar é a única que usa a internet: faz o get com timeout e confere o status.
+
+2
+00:00:05.872 --> 00:00:08.171
+Ela devolve o texto da resposta.
+
+3
+00:00:08.621 --> 00:00:17.142
+Separar a parte da internet do resto é uma ótima prática: as outras funções podem ser testadas com uma resposta salva, sem depender da rede.
+
+4
+00:00:18.492 --> 00:00:26.608
+Extrair cotações converte o JSON e monta uma lista de dicionários só com o que interessa: o código da moeda, o valor e a variação.
+
+5
+00:00:27.058 --> 00:00:31.295
+Repare que a API manda os números como texto, então converto com float.
+
+6
+00:00:32.645 --> 00:00:36.802
+O relatório monta uma lista de linhas e junta tudo com quebra de linha.
+
+7
+00:00:37.252 --> 00:00:40.897
+A função seta escolhe o símbolo de alta ou de baixa.
+
+8
+00:00:41.347 --> 00:00:48.650
+Na f-string, vírgula ponto dois f coloca separador de milhar, e mais ponto dois f mostra sempre o sinal da variação.
+
+9
+00:00:49.100 --> 00:00:51.921
+E max com key encontra a moeda que mais subiu.
+
+10
+00:00:53.271 --> 00:00:58.844
+E o main junta tudo: busca, extrai, gera o relatório e salva com a data no nome.
+
+11
+00:00:59.294 --> 00:01:03.067
+Se a API falhar, registra o erro no log e sai sem quebrar.
+
+12
+00:01:03.517 --> 00:01:07.662
+O if dunder name garante que o main só roda quando o arquivo é executado.
+
+13
+00:01:08.112 --> 00:01:13.209
+Agora agende no Agendador de Tarefas, todo dia às nove, e você tem um robô de verdade.
+
+14
+00:01:13.659 --> 00:01:18.767
+Construa etapa por etapa na aba Pratique, com uma resposta real da API já salva.

@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-qual-grafico",
+   "titulo": "Qual gráfico usar",
+   "duracao": 73,
+   "mp4": "01-qual-grafico.mp4",
+   "vtt": "01-qual-grafico.vtt",
+   "poster": "slides/01-qual-grafico-01.png",
+   "slides": [
+    "slides/01-qual-grafico-01.png",
+    "slides/01-qual-grafico-02.png",
+    "slides/01-qual-grafico-03.png"
+   ]
+  },
+  {
+   "id": "02-tipos",
+   "titulo": "Os gráficos principais",
+   "duracao": 67,
+   "mp4": "02-tipos.mp4",
+   "vtt": "02-tipos.vtt",
+   "poster": "slides/02-tipos-01.png",
+   "slides": [
+    "slides/02-tipos-01.png",
+    "slides/02-tipos-02.png",
+    "slides/02-tipos-03.png"
+   ]
+  },
+  {
+   "id": "03-seaborn",
+   "titulo": "seaborn",
+   "duracao": 84,
+   "mp4": "03-seaborn.mp4",
+   "vtt": "03-seaborn.vtt",
+   "poster": "slides/03-seaborn-01.png",
+   "slides": [
+    "slides/03-seaborn-01.png",
+    "slides/03-seaborn-02.png",
+    "slides/03-seaborn-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-destaque",
+   "titulo": "Exercício resolvido: destacando o que importa",
+   "duracao": 19,
+   "mp4": "ex1-destaque.mp4",
+   "vtt": "ex1-destaque.vtt",
+   "poster": "slides/ex1-destaque-01.png",
+   "slides": [
+    "slides/ex1-destaque-01.png"
+   ]
+  }
+ ]
+}

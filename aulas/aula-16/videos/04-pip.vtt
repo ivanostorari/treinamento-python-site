@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.279
+Além da biblioteca padrão, existe o PyPI, o índice de pacotes do Python, com mais de seiscentos mil pacotes gratuitos.
+
+2
+00:00:07.729 --> 00:00:13.883
+Requests para internet, pandas para dados, matplotlib para gráficos, FastAPI para criar APIs.
+
+3
+00:00:14.333 --> 00:00:17.746
+E o pip é a ferramenta que instala esses pacotes.
+
+4
+00:00:19.096 --> 00:00:22.231
+No terminal, pip install e o nome do pacote.
+
+5
+00:00:22.681 --> 00:00:24.573
+Ele baixa e instala.
+
+6
+00:00:25.023 --> 00:00:28.924
+Pip list mostra o que está instalado, e pip uninstall remove.
+
+7
+00:00:29.374 --> 00:00:34.088
+No Windows, se o comando pip não for reconhecido, use python menos m pip.
+
+8
+00:00:34.538 --> 00:00:37.394
+No Mac e no Linux, use pip3.
+
+9
+00:00:38.744 --> 00:00:45.617
+Em projetos de verdade, os pacotes necessários ficam listados num arquivo chamado requirements ponto txt.
+
+10
+00:00:46.067 --> 00:00:52.092
+O pip freeze gera essa lista, e pip install menos r instala tudo de uma vez em outro computador.
+
+11
+00:00:52.542 --> 00:00:57.825
+Na próxima aula você vai aprender a fazer isso do jeito certo, dentro de um ambiente virtual.
+
+12
+00:00:59.175 --> 00:01:00.313
+Fechando.
+
+13
+00:01:00.763 --> 00:01:02.492
+Três formas de importar.
+
+14
+00:01:02.942 --> 00:01:05.299
+Uma biblioteca padrão riquíssima.
+
+15
+00:01:05.749 --> 00:01:08.756
+Seus próprios módulos, com o truque do dunder main.
+
+16
+00:01:09.206 --> 00:01:12.074
+E o pip para instalar pacotes da comunidade.
+
+17
+00:01:12.524 --> 00:01:14.010
+Até a próxima!

@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.460
+O pytest é a ferramenta de testes mais usada em Python.
+
+2
+00:00:03.910 --> 00:00:13.592
+A regra é simples: crie um arquivo que começa com test sublinhado, e dentro dele funções que também começam com test sublinhado, cada uma com seus asserts.
+
+3
+00:00:14.042 --> 00:00:18.768
+Cada função testa um comportamento, e o nome descreve o que está sendo testado.
+
+4
+00:00:20.118 --> 00:00:25.632
+No terminal, com o ambiente virtual ativo, instale com pip install pytest e rode apenas pytest.
+
+5
+00:00:26.082 --> 00:00:30.761
+Ele encontra sozinho todos os arquivos e funções de teste e roda tudo.
+
+6
+00:00:31.211 --> 00:00:33.823
+Cada ponto verde é um teste que passou.
+
+7
+00:00:34.273 --> 00:00:40.740
+Se algum falhar, aparece um F vermelho e o pytest mostra exatamente qual valor era esperado e qual veio.
+
+8
+00:00:42.090 --> 00:00:45.353
+E para testar que uma função lança um erro quando deveria?
+
+9
+00:00:45.803 --> 00:00:48.624
+Use with pytest raises e o tipo da exceção.
+
+10
+00:00:49.074 --> 00:00:54.089
+O teste passa se o erro acontecer dentro do bloco, e falha se não acontecer.
+
+11
+00:00:54.539 --> 00:00:59.392
+Testar os casos de erro é tão importante quanto testar os casos de sucesso.
+
+12
+00:01:00.742 --> 00:01:05.990
+Quando você quer testar a mesma função com muitos exemplos, use o decorador parametrize.
+
+13
+00:01:06.440 --> 00:01:12.698
+Você passa uma lista de entradas e resultados esperados, e o pytest roda o teste uma vez para cada linha.
+
+14
+00:01:13.148 --> 00:01:17.141
+Fica limpo, e adicionar um caso novo é só acrescentar uma tupla.

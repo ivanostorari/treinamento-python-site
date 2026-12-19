@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:07.497
+Os gráficos da aula passada são imagens paradas, ótimos para relatórios e PDFs.
+
+3
+00:00:07.947 --> 00:00:16.039
+Hoje você vai fazer gráficos interativos: passe o mouse e veja os valores, dê zoom, esconda séries clicando na legenda.
+
+4
+00:00:16.489 --> 00:00:19.938
+Perfeitos para apresentações e para explorar dados.
+
+5
+00:00:21.287 --> 00:00:25.943
+O plotly express, importado como px, faz um gráfico completo em uma linha.
+
+6
+00:00:26.393 --> 00:00:30.828
+Você passa o DataFrame e os nomes das colunas, como no seaborn.
+
+7
+00:00:31.278 --> 00:00:34.900
+Color igual a loja cria uma linha para cada loja, com legenda.
+
+8
+00:00:35.350 --> 00:00:37.905
+E fig show abre o gráfico interativo.
+
+9
+00:00:38.355 --> 00:00:41.803
+Passe o mouse sobre os pontos e veja os valores exatos.
+
+10
+00:00:43.153 --> 00:00:49.120
+Repare no formato dos dados: uma linha por observação, com as colunas mês, loja e valor.
+
+11
+00:00:49.570 --> 00:00:53.959
+É o chamado formato longo, e é o que o plotly e o seaborn preferem.
+
+12
+00:00:54.409 --> 00:01:02.025
+Se os seus dados estiverem no formato largo, com uma coluna por loja, use o melt, que você viu no exercício da aula passada.

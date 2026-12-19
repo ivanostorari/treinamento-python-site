@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.249
+Uma curiosidade: existe uma estratégia perfeita para esse jogo.
+
+2
+00:00:04.699 --> 00:00:07.486
+Chute sempre o meio do intervalo possível.
+
+3
+00:00:07.936 --> 00:00:09.410
+Cinquenta primeiro.
+
+4
+00:00:09.860 --> 00:00:12.089
+Se for menor, vinte e cinco.
+
+5
+00:00:12.539 --> 00:00:14.165
+E assim por diante.
+
+6
+00:00:14.615 --> 00:00:17.749
+Cada dica corta as possibilidades pela metade.
+
+7
+00:00:18.199 --> 00:00:23.656
+Com isso, você acerta qualquer número de um a cem em no máximo sete tentativas.
+
+8
+00:00:24.106 --> 00:00:29.748
+Essa ideia tem nome: busca binária, e é um dos algoritmos mais importantes da computação.
+
+9
+00:00:30.198 --> 00:00:33.078
+Você vai encontrá-la de novo no bloco seis.

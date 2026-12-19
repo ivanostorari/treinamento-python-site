@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.506
+Agora vamos treinar o olho para os erros mais comuns com o print.
+
+2
+00:00:03.956 --> 00:00:07.126
+O primeiro: esquecer a vírgula entre os valores.
+
+3
+00:00:07.576 --> 00:00:14.542
+O Python mostra um SyntaxError e, nas versões novas, ainda dá uma dica: talvez você tenha esquecido uma vírgula.
+
+4
+00:00:14.992 --> 00:00:17.441
+Leia sempre a mensagem até o fim.
+
+5
+00:00:17.891 --> 00:00:20.539
+Muitas vezes a solução está escrita ali.
+
+6
+00:00:21.888 --> 00:00:24.605
+Esse aqui é traiçoeiro, porque nem dá erro.
+
+7
+00:00:25.055 --> 00:00:28.828
+Eu quis mostrar três e meio e escrevi três vírgula cinco.
+
+8
+00:00:29.278 --> 00:00:33.423
+O Python entendeu dois valores separados: o três e o cinco.
+
+9
+00:00:33.873 --> 00:00:36.184
+E mostrou os dois com um espaço.
+
+10
+00:00:36.634 --> 00:00:39.582
+Lembre: em Python, decimal é com ponto.
+
+11
+00:00:40.932 --> 00:00:41.966
+Mais um.
+
+12
+00:00:42.416 --> 00:00:46.526
+Abri o texto com aspas duplas e tentei fechar com aspas simples.
+
+13
+00:00:46.976 --> 00:00:49.541
+Para o Python, o texto nunca fechou.
+
+14
+00:00:49.991 --> 00:00:53.799
+A regra é simples: feche com a mesma aspa que abriu.
+
+15
+00:00:55.149 --> 00:00:58.203
+E o último: o parêntese que abriu e nunca fechou.
+
+16
+00:00:58.653 --> 00:01:01.056
+A mensagem diz exatamente isso.
+
+17
+00:01:01.506 --> 00:01:06.812
+O VS Code ajuda muito aqui, porque ele pinta os parênteses que formam par com a mesma cor.
+
+18
+00:01:07.262 --> 00:01:09.909
+Se sobrar um sem cor, desconfie.
+
+19
+00:01:11.259 --> 00:01:14.579
+Para fechar este vídeo, um método para ler qualquer erro.
+
+20
+00:01:15.029 --> 00:01:20.521
+Primeiro, olhe a última linha da mensagem: ali está o tipo do erro e a explicação.
+
+21
+00:01:20.971 --> 00:01:23.270
+Segundo, veja o número da linha.
+
+22
+00:01:23.720 --> 00:01:29.594
+Terceiro, olhe essa linha e também a linha de cima, porque às vezes o problema começa antes.
+
+23
+00:01:30.044 --> 00:01:33.934
+E quarto: corrija uma coisa de cada vez e rode de novo.

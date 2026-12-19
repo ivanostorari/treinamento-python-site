@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-por-que",
+   "titulo": "Dados precisam de história",
+   "duracao": 72,
+   "mp4": "01-por-que.mp4",
+   "vtt": "01-por-que.vtt",
+   "poster": "slides/01-por-que-01.png",
+   "slides": [
+    "slides/01-por-que-01.png",
+    "slides/01-por-que-02.png",
+    "slides/01-por-que-03.png"
+   ]
+  },
+  {
+   "id": "02-estrutura",
+   "titulo": "A estrutura da história",
+   "duracao": 72,
+   "mp4": "02-estrutura.mp4",
+   "vtt": "02-estrutura.vtt",
+   "poster": "slides/02-estrutura-01.png",
+   "slides": [
+    "slides/02-estrutura-01.png",
+    "slides/02-estrutura-02.png",
+    "slides/02-estrutura-03.png"
+   ]
+  },
+  {
+   "id": "03-armadilhas",
+   "titulo": "Armadilhas e entrega",
+   "duracao": 88,
+   "mp4": "03-armadilhas.mp4",
+   "vtt": "03-armadilhas.vtt",
+   "poster": "slides/03-armadilhas-01.png",
+   "slides": [
+    "slides/03-armadilhas-01.png",
+    "slides/03-armadilhas-02.png",
+    "slides/03-armadilhas-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-reescrever",
+   "titulo": "Exercício resolvido: reescrevendo títulos",
+   "duracao": 22,
+   "mp4": "ex1-reescrever.mp4",
+   "vtt": "ex1-reescrever.vtt",
+   "poster": "slides/ex1-reescrever-01.png",
+   "slides": [
+    "slides/ex1-reescrever-01.png"
+   ]
+  }
+ ]
+}

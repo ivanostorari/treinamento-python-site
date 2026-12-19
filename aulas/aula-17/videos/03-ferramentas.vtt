@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.450
+Você não precisa decorar a PEP 8.
+
+2
+00:00:02.900 --> 00:00:05.837
+Existem ferramentas que fazem isso por você.
+
+3
+00:00:06.287 --> 00:00:08.365
+A mais popular hoje é o ruff.
+
+4
+00:00:08.815 --> 00:00:12.403
+Ruff format reformata o código no padrão automaticamente.
+
+5
+00:00:12.853 --> 00:00:18.135
+E ruff check aponta problemas, como um import que você não usa ou uma variável que nunca foi lida.
+
+6
+00:00:18.585 --> 00:00:23.543
+Instale a extensão Ruff no VS Code e ele corrige o arquivo toda vez que você salva.
+
+7
+00:00:24.893 --> 00:00:29.119
+Outra boa prática moderna são as dicas de tipo, ou type hints.
+
+8
+00:00:29.569 --> 00:00:33.272
+Depois de cada parâmetro, dois-pontos e o tipo esperado.
+
+9
+00:00:33.722 --> 00:00:37.414
+Depois dos parênteses, uma seta e o tipo devolvido.
+
+10
+00:00:37.864 --> 00:00:44.737
+O Python não obriga nada, mas o VS Code passa a avisar quando você usa um tipo errado, e quem lê entende a função na hora.
+
+11
+00:00:45.187 --> 00:00:48.519
+No bloco cinco você vai usar isso junto com testes.

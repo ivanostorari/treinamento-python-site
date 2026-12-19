@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-classificadores",
+   "titulo": "Classificadores",
+   "duracao": 57,
+   "mp4": "01-classificadores.mp4",
+   "vtt": "01-classificadores.vtt",
+   "poster": "slides/01-classificadores-01.png",
+   "slides": [
+    "slides/01-classificadores-01.png",
+    "slides/01-classificadores-02.png",
+    "slides/01-classificadores-03.png"
+   ]
+  },
+  {
+   "id": "02-metricas",
+   "titulo": "A matriz de confusão e as métricas",
+   "duracao": 78,
+   "mp4": "02-metricas.mp4",
+   "vtt": "02-metricas.vtt",
+   "poster": "slides/02-metricas-01.png",
+   "slides": [
+    "slides/02-metricas-01.png",
+    "slides/02-metricas-02.png",
+    "slides/02-metricas-03.png"
+   ]
+  },
+  {
+   "id": "03-limiar",
+   "titulo": "Probabilidades e limiar",
+   "duracao": 61,
+   "mp4": "03-limiar.mp4",
+   "vtt": "03-limiar.vtt",
+   "poster": "slides/03-limiar-01.png",
+   "slides": [
+    "slides/03-limiar-01.png",
+    "slides/03-limiar-02.png",
+    "slides/03-limiar-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-matriz",
+   "titulo": "Exercício resolvido: métricas na mão",
+   "duracao": 27,
+   "mp4": "ex1-matriz.mp4",
+   "vtt": "ex1-matriz.vtt",
+   "poster": "slides/ex1-matriz-01.png",
+   "slides": [
+    "slides/ex1-matriz-01.png"
+   ]
+  }
+ ]
+}

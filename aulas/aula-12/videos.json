@@ -1,0 +1,70 @@
+{
+ "videos": [
+  {
+   "id": "01-ideia",
+   "titulo": "A ideia da compreensão",
+   "duracao": 66,
+   "mp4": "01-ideia.mp4",
+   "vtt": "01-ideia.vtt",
+   "poster": "slides/01-ideia-01.png",
+   "slides": [
+    "slides/01-ideia-01.png",
+    "slides/01-ideia-02.png",
+    "slides/01-ideia-03.png",
+    "slides/01-ideia-04.png"
+   ]
+  },
+  {
+   "id": "02-filtro",
+   "titulo": "Filtrando com if",
+   "duracao": 52,
+   "mp4": "02-filtro.mp4",
+   "vtt": "02-filtro.vtt",
+   "poster": "slides/02-filtro-01.png",
+   "slides": [
+    "slides/02-filtro-01.png",
+    "slides/02-filtro-02.png",
+    "slides/02-filtro-03.png"
+   ]
+  },
+  {
+   "id": "03-dict-set",
+   "titulo": "Compreensões de dicionário e set",
+   "duracao": 79,
+   "mp4": "03-dict-set.mp4",
+   "vtt": "03-dict-set.vtt",
+   "poster": "slides/03-dict-set-01.png",
+   "slides": [
+    "slides/03-dict-set-01.png",
+    "slides/03-dict-set-02.png",
+    "slides/03-dict-set-03.png",
+    "slides/03-dict-set-04.png",
+    "slides/03-dict-set-05.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-celsius",
+   "titulo": "Exercício resolvido: convertendo temperaturas",
+   "duracao": 17,
+   "mp4": "ex1-celsius.mp4",
+   "vtt": "ex1-celsius.vtt",
+   "poster": "slides/ex1-celsius-01.png",
+   "slides": [
+    "slides/ex1-celsius-01.png"
+   ]
+  },
+  {
+   "id": "ex2-precos",
+   "titulo": "Exercício resolvido: aumento de preços",
+   "duracao": 14,
+   "mp4": "ex2-precos.mp4",
+   "vtt": "ex2-precos.vtt",
+   "poster": "slides/ex2-precos-01.png",
+   "slides": [
+    "slides/ex2-precos-01.png"
+   ]
+  }
+ ]
+}

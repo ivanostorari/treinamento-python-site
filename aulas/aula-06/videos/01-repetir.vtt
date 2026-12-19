@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.940
+Olá!
+
+2
+00:00:01.390 --> 00:00:04.746
+Imagine que você precisa mostrar os números de um até mil.
+
+3
+00:00:05.196 --> 00:00:06.868
+Escrever mil print?
+
+4
+00:00:07.318 --> 00:00:08.525
+Nem pensar.
+
+5
+00:00:08.975 --> 00:00:13.573
+Os computadores são ótimos justamente em repetir tarefas sem se cansar.
+
+6
+00:00:14.023 --> 00:00:18.318
+Hoje você vai aprender a primeira forma de repetição do Python: o while.
+
+7
+00:00:19.668 --> 00:00:22.083
+While, em inglês, quer dizer enquanto.
+
+8
+00:00:22.533 --> 00:00:27.235
+A ideia é: enquanto uma condição for verdadeira, repita um bloco de código.
+
+9
+00:00:27.685 --> 00:00:32.689
+Quando a condição ficar falsa, o laço termina e o programa continua normalmente.
+
+10
+00:00:33.139 --> 00:00:37.110
+É como dizer: enquanto houver louça na pia, lave um prato.
+
+11
+00:00:38.459 --> 00:00:40.096
+Veja o primeiro laço.
+
+12
+00:00:40.546 --> 00:00:42.369
+Começo com n valendo um.
+
+13
+00:00:42.819 --> 00:00:46.697
+Enquanto n for menor ou igual a cinco, mostro n e somo um.
+
+14
+00:00:47.147 --> 00:00:51.524
+A estrutura é igual à do if: dois-pontos e bloco recuado.
+
+15
+00:00:51.974 --> 00:00:57.558
+A diferença é que, depois de executar o bloco, o Python volta e testa a condição de novo.
+
+16
+00:00:58.908 --> 00:01:00.325
+Vamos acompanhar.
+
+17
+00:01:00.775 --> 00:01:05.825
+Com n igual a um, a condição é verdadeira: mostra um e n vira dois.
+
+18
+00:01:06.275 --> 00:01:10.443
+Volta ao topo: dois é menor ou igual a cinco, mostra dois.
+
+19
+00:01:10.893 --> 00:01:13.076
+E assim por diante até cinco.
+
+20
+00:01:13.526 --> 00:01:17.682
+Quando n vira seis, a condição fica falsa e o laço termina.
+
+21
+00:01:18.132 --> 00:01:19.792
+Aí aparece Fim.
+
+22
+00:01:20.242 --> 00:01:24.491
+Fazer esse teste de mesa, no papel, é a melhor forma de entender um laço.

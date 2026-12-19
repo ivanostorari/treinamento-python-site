@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.442
+Começo explorando: as vagas têm alguns nulos, e a mediana do preço muda bastante por bairro, então o bairro vai ser importante.
+
+2
+00:00:07.892 --> 00:00:14.382
+Depois, o baseline: o DummyRegressor chuta a média, e o MAE dele é a régua que o modelo precisa vencer.
+
+3
+00:00:15.732 --> 00:00:21.583
+O preparo da aula passada: mediana e padronização nas numéricas, one-hot no bairro.
+
+4
+00:00:22.033 --> 00:00:28.616
+E comparo a regressão linear com uma floresta de trezentas árvores, os dois com o mesmo preparo e o mesmo teste.
+
+5
+00:00:29.066 --> 00:00:31.528
+Os dois vencem o baseline com folga.
+
+6
+00:00:31.978 --> 00:00:35.902
+Escolho o melhor, considerando também a facilidade de explicar.
+
+7
+00:00:37.252 --> 00:00:43.951
+Com o modelo escolhido, treino de novo com todos os dados, porque mais dados geralmente ajudam, e salvo com joblib.
+
+8
+00:00:44.401 --> 00:00:46.734
+E prevejo dois imóveis novos.
+
+9
+00:00:47.184 --> 00:00:50.226
+Pronto: um modelo de verdade, de ponta a ponta.
+
+10
+00:00:50.676 --> 00:00:55.355
+Construa o seu na aba Pratique, e depois publique o notebook no seu GitHub.

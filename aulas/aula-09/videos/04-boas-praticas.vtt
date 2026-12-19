@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.425
+Uma boa prática: documentar a função com uma docstring.
+
+2
+00:00:03.875 --> 00:00:09.459
+É um texto entre três aspas, logo abaixo da linha do def, explicando o que a função faz.
+
+3
+00:00:09.909 --> 00:00:14.321
+O VS Code mostra esse texto quando você passa o mouse sobre a função.
+
+4
+00:00:14.771 --> 00:00:16.408
+Profissional, não é?
+
+5
+00:00:17.758 --> 00:00:19.465
+Algumas dicas de ouro.
+
+6
+00:00:19.915 --> 00:00:25.615
+Dê nomes com verbo, que dizem o que a função faz: calcular média, validar CPF.
+
+7
+00:00:26.065 --> 00:00:28.596
+Cada função deve fazer uma tarefa só.
+
+8
+00:00:29.046 --> 00:00:32.367
+Funções pequenas são fáceis de entender e de testar.
+
+9
+00:00:32.817 --> 00:00:37.693
+E lembre: a função precisa ser definida antes de ser chamada, senão dá NameError.
+
+10
+00:00:39.043 --> 00:00:41.748
+Veja como as funções organizam um programa.
+
+11
+00:00:42.198 --> 00:00:46.575
+A função ler nota pede uma nota e valida, repetindo até ser válida.
+
+12
+00:00:47.025 --> 00:00:50.113
+Escrevi a validação uma vez e usei duas.
+
+13
+00:00:50.563 --> 00:00:53.733
+Se amanhã a regra mudar, eu altero num lugar só.
+
+14
+00:00:54.183 --> 00:00:56.737
+Esse é o verdadeiro poder das funções.
+
+15
+00:00:58.087 --> 00:00:59.271
+Fechando.
+
+16
+00:00:59.721 --> 00:01:01.265
+Def cria a função.
+
+17
+00:01:01.715 --> 00:01:04.188
+Para executar, chame com parênteses.
+
+18
+00:01:04.638 --> 00:01:09.665
+Parâmetros recebem informações, return devolve resultados e encerra a função.
+
+19
+00:01:10.115 --> 00:01:12.960
+E valores padrão deixam a função flexível.
+
+20
+00:01:13.410 --> 00:01:15.267
+Até a próxima aula!

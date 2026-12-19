@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.437
+Modelos precisam de números e não aceitam nulos.
+
+2
+00:00:03.887 --> 00:00:09.250
+O bairro, que é texto, precisa virar colunas de zeros e uns, o chamado one-hot.
+
+3
+00:00:09.700 --> 00:00:13.903
+Variáveis com escalas muito diferentes precisam ser padronizadas.
+
+4
+00:00:14.353 --> 00:00:21.191
+E um ponto crucial: a mediana para preencher nulos e as médias da padronização devem ser aprendidas só no treino.
+
+5
+00:00:21.641 --> 00:00:29.374
+Se você usar os dados de teste nessa preparação, as informações do teste vazam para o modelo, e a nota fica otimista demais.
+
+6
+00:00:29.824 --> 00:00:32.041
+O pipeline resolve tudo isso.
+
+7
+00:00:33.391 --> 00:00:37.605
+O ColumnTransformer aplica um preparo diferente para cada tipo de coluna.
+
+8
+00:00:38.055 --> 00:00:41.713
+Nas numéricas, preenche nulos com a mediana e padroniza.
+
+9
+00:00:42.163 --> 00:00:47.306
+Na categórica, faz o one-hot, ignorando bairros novos que aparecerem no futuro.
+
+10
+00:00:47.756 --> 00:00:51.506
+E o Pipeline encadeia o preparo e o modelo num objeto só.
+
+11
+00:00:51.956 --> 00:00:58.574
+Agora pipe ponto fit faz tudo na ordem certa, e pipe ponto predict aplica o mesmo preparo nos dados novos.

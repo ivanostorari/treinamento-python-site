@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.940
+Olá!
+
+2
+00:00:01.390 --> 00:00:06.812
+Hoje você conhece a ferramenta mais importante da análise de dados em Python: o pandas.
+
+3
+00:00:07.262 --> 00:00:10.292
+Pense nele como um Excel que você controla com código.
+
+4
+00:00:10.742 --> 00:00:19.566
+Tudo o que você faz numa planilha, filtrar, somar, agrupar, cruzar tabelas, o pandas faz, só que com milhões de linhas e sem cliques repetidos.
+
+5
+00:00:20.916 --> 00:00:23.749
+Por convenção, importamos o pandas como pd.
+
+6
+00:00:24.199 --> 00:00:29.330
+A primeira estrutura é a Series: uma coluna de dados com rótulos, chamados de índice.
+
+7
+00:00:29.780 --> 00:00:34.343
+É como um array do NumPy, mas em vez de só posições, cada valor tem um nome.
+
+8
+00:00:34.793 --> 00:00:38.984
+Você acessa pelo rótulo e tem as mesmas estatísticas do NumPy.
+
+9
+00:00:40.334 --> 00:00:45.907
+E o DataFrame é uma tabela: várias Series lado a lado, cada uma é uma coluna.
+
+10
+00:00:46.357 --> 00:00:52.592
+Um jeito de criar é com um dicionário, em que cada chave é o nome da coluna e cada valor é a lista de dados.
+
+11
+00:00:53.042 --> 00:00:58.603
+Shape mostra linhas e colunas, como no NumPy, e columns lista os nomes das colunas.

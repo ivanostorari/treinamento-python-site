@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.975
+Olá!
+
+2
+00:00:01.425 --> 00:00:04.839
+Listas são ótimas, mas às vezes a posição não diz nada.
+
+3
+00:00:05.289 --> 00:00:07.216
+Qual é o telefone da Ana?
+
+4
+00:00:07.666 --> 00:00:09.431
+Em qual índice ele está?
+
+5
+00:00:09.881 --> 00:00:14.652
+Hoje você vai conhecer o dicionário, onde cada valor tem um nome, chamado chave.
+
+6
+00:00:15.102 --> 00:00:18.725
+Ele é a base de quase todo dado que circula na internet.
+
+7
+00:00:20.074 --> 00:00:24.753
+Um dicionário é criado com chaves, aquele símbolo parecido com um bigode.
+
+8
+00:00:25.203 --> 00:00:29.035
+Dentro, pares de chave e valor, separados por dois-pontos.
+
+9
+00:00:29.485 --> 00:00:31.632
+A chave nome tem o valor Ana.
+
+10
+00:00:32.082 --> 00:00:35.914
+Para acessar, use colchetes com a chave, em vez de um índice.
+
+11
+00:00:36.364 --> 00:00:38.465
+Aluno de nome devolve Ana.
+
+12
+00:00:38.915 --> 00:00:43.849
+É como um dicionário de verdade: você procura a palavra e encontra o significado.
+
+13
+00:00:45.199 --> 00:00:47.266
+Dicionários são mutáveis.
+
+14
+00:00:47.716 --> 00:00:50.909
+Atribuir numa chave que já existe altera o valor.
+
+15
+00:00:51.359 --> 00:00:53.948
+Atribuir numa chave nova cria o item.
+
+16
+00:00:54.398 --> 00:00:55.756
+E del remove.
+
+17
+00:00:56.206 --> 00:01:01.233
+Cada chave aparece uma vez só: não existem duas chaves iguais no mesmo dicionário.
+
+18
+00:01:02.583 --> 00:01:06.182
+Se você acessar uma chave que não existe, dá KeyError.
+
+19
+00:01:06.632 --> 00:01:09.093
+Para evitar, use o método get.
+
+20
+00:01:09.543 --> 00:01:14.002
+Ele devolve None se a chave não existir, ou um valor padrão que você escolhe.
+
+21
+00:01:14.452 --> 00:01:19.955
+E para só verificar, use o operador in: telefone in aluno devolve verdadeiro ou falso.

@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.194
+Etapa um: as entradas.
+
+2
+00:00:02.644 --> 00:00:07.010
+A conta e a porcentagem podem ter decimais, então uso float.
+
+3
+00:00:07.460 --> 00:00:10.316
+O número de pessoas é inteiro, então uso int.
+
+4
+00:00:10.766 --> 00:00:15.619
+Repare nos nomes: gorjeta sublinhado pct deixa claro que é uma porcentagem.
+
+5
+00:00:16.969 --> 00:00:19.209
+Etapa dois: os cálculos.
+
+6
+00:00:19.659 --> 00:00:23.316
+A gorjeta é a conta vezes a porcentagem dividida por cem.
+
+7
+00:00:23.766 --> 00:00:26.205
+O total é a conta mais a gorjeta.
+
+8
+00:00:26.655 --> 00:00:30.788
+E o valor por pessoa é o total dividido pelo número de pessoas.
+
+9
+00:00:31.238 --> 00:00:35.162
+Uma variável para cada resultado deixa tudo fácil de conferir.
+
+10
+00:00:36.512 --> 00:00:38.532
+Etapa três: o resumo.
+
+11
+00:00:38.982 --> 00:00:46.250
+Uma borda com o tracinho vezes trinta, as quatro linhas com f-strings e duas casas decimais, e outra borda.
+
+12
+00:00:46.700 --> 00:00:50.055
+Os espaços depois dos rótulos alinham os valores.
+
+13
+00:00:50.505 --> 00:00:52.827
+Pronto, o programa está completo.
+
+14
+00:00:54.177 --> 00:00:55.709
+Agora, o teste.
+
+15
+00:00:56.159 --> 00:01:00.211
+Use números fáceis, cuja resposta você sabe de cabeça.
+
+16
+00:01:00.661 --> 00:01:04.121
+Conta de cem, dez por cento, duas pessoas.
+
+17
+00:01:04.571 --> 00:01:10.457
+A gorjeta tem que dar dez, o total cento e dez, e cada um paga cinquenta e cinco.
+
+18
+00:01:10.907 --> 00:01:13.473
+Se bater, o programa está certo.
+
+19
+00:01:13.923 --> 00:01:20.994
+Agora é sua vez: na aba Pratique, você vai construir o projeto em etapas, e cada etapa tem os seus testes.

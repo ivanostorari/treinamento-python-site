@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.964
+Olá!
+
+2
+00:00:01.414 --> 00:00:03.689
+Hoje vamos prever categorias.
+
+3
+00:00:04.139 --> 00:00:12.371
+O exemplo: uma empresa de assinatura quer saber quais clientes vão cancelar, o famoso churn, para oferecer um desconto antes que eles saiam.
+
+4
+00:00:12.821 --> 00:00:16.582
+É um dos problemas mais comuns de machine learning nas empresas.
+
+5
+00:00:17.932 --> 00:00:21.729
+Apesar do nome, a regressão logística é um classificador.
+
+6
+00:00:22.179 --> 00:00:30.596
+Ela calcula a probabilidade de cada cliente cancelar, um número entre zero e um, e classifica como um se a chance passar de cinquenta por cento.
+
+7
+00:00:31.046 --> 00:00:33.774
+O predict devolve a classe, zero ou um.
+
+8
+00:00:34.224 --> 00:00:39.634
+E o predict proba devolve as probabilidades, que muitas vezes são mais úteis do que a classe.
+
+9
+00:00:40.984 --> 00:00:44.700
+Em classificação, use stratify igual a y na divisão.
+
+10
+00:00:45.150 --> 00:00:50.467
+Isso garante que a proporção de clientes que cancelam seja a mesma no treino e no teste.
+
+11
+00:00:50.917 --> 00:00:55.956
+Quando uma das classes é rara, sem isso o teste pode ficar quase sem exemplos dela.

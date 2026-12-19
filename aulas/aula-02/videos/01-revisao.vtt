@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:03.120
+Que bom te ver de volta.
+
+3
+00:00:03.570 --> 00:00:07.994
+Na aula passada você instalou o Python e escreveu o seu primeiro programa.
+
+4
+00:00:08.444 --> 00:00:12.496
+Hoje a gente vai conhecer melhor a função que você já usou: o print.
+
+5
+00:00:12.946 --> 00:00:16.127
+Parece simples, mas ela tem truques muito úteis.
+
+6
+00:00:17.477 --> 00:00:19.218
+Vamos relembrar rapidinho.
+
+7
+00:00:19.668 --> 00:00:22.257
+Um programa é uma lista de instruções.
+
+8
+00:00:22.707 --> 00:00:27.432
+O Python executa essas instruções de cima para baixo, uma de cada vez.
+
+9
+00:00:27.882 --> 00:00:30.785
+E a função print mostra alguma coisa na tela.
+
+10
+00:00:31.235 --> 00:00:34.520
+O texto vai entre aspas, dentro dos parênteses.
+
+11
+00:00:35.870 --> 00:00:38.332
+Hoje você vai entender o que é uma função.
+
+12
+00:00:38.782 --> 00:00:41.870
+Vai aprender a mostrar vários valores num print só.
+
+13
+00:00:42.320 --> 00:00:45.489
+Vai controlar os espaços e as quebras de linha.
+
+14
+00:00:45.939 --> 00:00:49.376
+E vai aprender a escrever comentários que ajudam de verdade.

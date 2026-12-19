@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.984
+Vamos somar a área de várias formas diferentes.
+
+2
+00:00:03.434 --> 00:00:07.985
+Crio o Círculo herdando de Forma e implementando área com pi r ao quadrado.
+
+3
+00:00:08.435 --> 00:00:14.135
+Depois, numa lista misturada de quadrados e círculos, somo f ponto área de cada uma.
+
+4
+00:00:14.585 --> 00:00:19.241
+O código da soma não sabe, e nem precisa saber, qual forma é cada uma.
+
+5
+00:00:19.691 --> 00:00:21.827
+Isso é polimorfismo na prática.

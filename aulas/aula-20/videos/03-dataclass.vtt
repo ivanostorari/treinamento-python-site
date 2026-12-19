@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.123
+Muitas classes servem só para guardar dados.
+
+2
+00:00:03.573 --> 00:00:12.048
+E para elas, a gente acaba escrevendo sempre o mesmo código: init, repr, e o eq, que é o método que diz quando dois objetos são iguais.
+
+3
+00:00:12.498 --> 00:00:14.414
+É muito código repetido.
+
+4
+00:00:15.764 --> 00:00:23.705
+Com o decorador arroba dataclass, você só lista os campos com seus tipos, e o Python gera o init, o repr e o eq automaticamente.
+
+5
+00:00:24.155 --> 00:00:27.545
+Dá para ter valores padrão, como y igual a zero.
+
+6
+00:00:27.995 --> 00:00:30.445
+É parecido com os records do C sharp.
+
+7
+00:00:30.895 --> 00:00:33.368
+Para dados, use dataclass sempre.
+
+8
+00:00:34.718 --> 00:00:36.552
+Dois detalhes úteis.
+
+9
+00:00:37.002 --> 00:00:42.215
+Frozen igual a True deixa o objeto imutável: depois de criado, não muda mais.
+
+10
+00:00:42.665 --> 00:00:52.301
+E para um campo que é uma lista, nunca escreva igual a colchetes vazios: use field com default factory igual a list, para que cada objeto ganhe a sua própria lista.

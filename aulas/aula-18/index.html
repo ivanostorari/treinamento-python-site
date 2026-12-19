@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 18: Classes, objetos e __init__</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 5. Orientação a objetos · Aula 18</p>
+<h1>Classes, objetos e __init__</h1>
+<p class="sub">4 vídeos · cerca de 4 minutos · 6 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Entender o que são classes e objetos</li><li>Criar classes com __init__ e atributos</li><li>Escrever métodos e usar self</li><li>Representar objetos com __str__ e __repr__</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-18-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-18-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Classe é o molde; objeto (instância) é criado chamando a classe: Cachorro(&#x27;Rex&#x27;, 3).</li><li>__init__(self, ...) prepara o objeto; self é o próprio objeto (o this do C#).</li><li>Atributos: self.nome; métodos: funções da classe que recebem self.</li><li>Atributo de classe é compartilhado; atributos com self são de cada objeto.</li><li>__str__ (para pessoas, usado no print) e __repr__ (técnico).</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>TypeError: takes 1 positional argument but 2 were given</code></td><td>Faltou o self na definição do método.</td></tr><tr><td><code>NameError: name &#x27;saldo&#x27; is not defined dentro do método</code></td><td>Use self.saldo, não saldo.</td></tr><tr><td><code>Todos os objetos dividem a mesma lista</code></td><td>Crie a lista no __init__ com self.itens = [].</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/pythonprobr/pythonbirds" target="_blank" rel="noopener">Python Birds</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 18, "videos": [{"id": "01-ideia", "titulo": "A ideia de classes e objetos", "duracao": 80, "mp4": "videos/01-ideia.mp4", "vtt": "videos/01-ideia.vtt", "poster": "videos/slides/01-ideia-01.png", "slides": ["videos/slides/01-ideia-01.png", "videos/slides/01-ideia-02.png", "videos/slides/01-ideia-03.png", "videos/slides/01-ideia-04.png"]}, {"id": "02-primeira-classe", "titulo": "Sua primeira classe", "duracao": 64, "mp4": "videos/02-primeira-classe.mp4", "vtt": "videos/02-primeira-classe.vtt", "poster": "videos/slides/02-primeira-classe-01.png", "slides": ["videos/slides/02-primeira-classe-01.png", "videos/slides/02-primeira-classe-02.png", "videos/slides/02-primeira-classe-03.png"]}, {"id": "03-metodos", "titulo": "Métodos", "duracao": 56, "mp4": "videos/03-metodos.mp4", "vtt": "videos/03-metodos.vtt", "poster": "videos/slides/03-metodos-01.png", "slides": ["videos/slides/03-metodos-01.png", "videos/slides/03-metodos-02.png", "videos/slides/03-metodos-03.png"]}, {"id": "04-str-repr", "titulo": "Mostrando objetos: __str__ e __repr__", "duracao": 60, "mp4": "videos/04-str-repr.mp4", "vtt": "videos/04-str-repr.vtt", "poster": "videos/slides/04-str-repr-01.png", "slides": ["videos/slides/04-str-repr-01.png", "videos/slides/04-str-repr-02.png", "videos/slides/04-str-repr-03.png"]}], "videos_exercicios": [{"id": "ex1-retangulo", "titulo": "Exercício resolvido: retângulo", "duracao": 21, "mp4": "videos/ex1-retangulo.mp4", "vtt": "videos/ex1-retangulo.vtt", "poster": "videos/slides/ex1-retangulo-01.png", "slides": ["videos/slides/ex1-retangulo-01.png"]}, {"id": "ex2-carrinho", "titulo": "Exercício resolvido: carrinho de compras", "duracao": 20, "mp4": "videos/ex2-carrinho.mp4", "vtt": "videos/ex2-carrinho.vtt", "poster": "videos/slides/ex2-carrinho-01.png", "slides": ["videos/slides/ex2-carrinho-01.png"]}], "exercicios": [{"id": "pessoa", "titulo": "Classe Pessoa", "enunciado": "Crie a classe <code>Pessoa<\/code> com <code>__init__(self, nome, idade)<\/code> guardando os dois atributos.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Cria e guarda", "verificacao": "ns['Pessoa']('Ana', 30).nome == 'Ana' and ns['Pessoa']('Ana', 30).idade == 30"}], "dicas": ["class Pessoa:", "def __init__(self, nome, idade):", "self.nome = nome e self.idade = idade"], "solucao": "class Pessoa:\n    def __init__(self, nome, idade):\n        self.nome = nome\n        self.idade = idade\n"}, {"id": "metodo", "titulo": "Um método", "enunciado": "Adicione à <code>Pessoa<\/code> o método <code>apresentar()<\/code> que devolve <code>Olá, eu sou Ana e tenho 30 anos.<\/code>", "codigo_inicial": "class Pessoa:\n    def __init__(self, nome, idade):\n        self.nome = nome\n        self.idade = idade\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Frase certa", "verificacao": "ns['Pessoa']('Ana', 30).apresentar() == 'Olá, eu sou Ana e tenho 30 anos.'"}], "dicas": ["def apresentar(self):", "Use self.nome e self.idade.", "return f\"Olá, eu sou {self.nome} e tenho {self.idade} anos.\""], "solucao": "class Pessoa:\n    def __init__(self, nome, idade):\n        self.nome = nome\n        self.idade = idade\n\n    def apresentar(self):\n        return f\"Olá, eu sou {self.nome} e tenho {self.idade} anos.\"\n"}, {"id": "retangulo", "titulo": "Retângulo", "enunciado": "Crie <code>Retangulo(largura, altura)<\/code> com os métodos <code>area()<\/code> e <code>perimetro()<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Área 3x4", "verificacao": "ns['Retangulo'](3, 4).area() == 12"}, {"descricao": "Perímetro 3x4", "verificacao": "ns['Retangulo'](3, 4).perimetro() == 14"}], "dicas": ["Guarde largura e altura no __init__.", "area: self.largura * self.altura", "perimetro: 2 * (self.largura + self.altura)"], "solucao": "class Retangulo:\n    def __init__(self, largura, altura):\n        self.largura = largura\n        self.altura = altura\n\n    def area(self):\n        return self.largura * self.altura\n\n    def perimetro(self):\n        return 2 * (self.largura + self.altura)\n"}, {"id": "conta", "titulo": "Conta bancária", "enunciado": "Crie <code>Conta(titular, saldo=0)<\/code> com <code>depositar(valor)<\/code> e <code>sacar(valor)<\/code>. Sacar devolve <code>False<\/code> sem alterar o saldo se não houver dinheiro; senão desconta e devolve <code>True<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Depósito e saque", "verificacao": "(lambda c: (c.depositar(100), c.sacar(30), c.saldo)[1:] == (True, 70))(ns['Conta']('Ana'))"}, {"descricao": "Saque sem saldo", "verificacao": "(lambda c: (c.sacar(50), c.saldo) == (False, 10))(ns['Conta']('Ana', 10))"}], "dicas": ["saldo=0 como valor padrão.", "Em sacar, teste if valor > self.saldo: return False", "self.saldo -= valor; return True"], "solucao": "class Conta:\n    def __init__(self, titular, saldo=0):\n        self.titular = titular\n        self.saldo = saldo\n\n    def depositar(self, valor):\n        self.saldo += valor\n\n    def sacar(self, valor):\n        if valor > self.saldo:\n            return False\n        self.saldo -= valor\n        return True\n"}, {"id": "str", "titulo": "__str__", "enunciado": "Na classe <code>Produto(nome, preco)<\/code>, implemente <code>__str__<\/code> para que <code>print<\/code> mostre <code>Café - R$ 12.50<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "str certo", "verificacao": "str(ns['Produto']('Café', 12.5)) == 'Café - R$ 12.50'"}], "dicas": ["def __str__(self):", "Devolva uma f-string.", "return f\"{self.nome} - R$ {self.preco:.2f}\""], "solucao": "class Produto:\n    def __init__(self, nome, preco):\n        self.nome = nome\n        self.preco = preco\n\n    def __str__(self):\n        return f\"{self.nome} - R$ {self.preco:.2f}\"\n"}, {"id": "carrinho", "titulo": "Desafio: carrinho", "enunciado": "Crie <code>Carrinho()<\/code> com <code>adicionar(nome, preco)<\/code>, <code>total()<\/code> e <code>quantidade()<\/code>. Dois carrinhos não podem dividir os itens.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Total e quantidade", "verificacao": "(lambda c: (c.adicionar('a', 10), c.adicionar('b', 5.5), c.total(), c.quantidade())[2:] == (15.5, 2))(ns['Carrinho']())"}, {"descricao": "Carrinhos independentes", "verificacao": "(lambda a, b: (a.adicionar('x', 1), b.quantidade())[1] == 0)(ns['Carrinho'](), ns['Carrinho']())", "falha": "Crie a lista dentro do __init__ (self.itens = [])."}], "dicas": ["self.itens = [] dentro do __init__", "total: sum(preco for _, preco in self.itens)", "quantidade: len(self.itens)"], "solucao": "class Carrinho:\n    def __init__(self):\n        self.itens = []\n\n    def adicionar(self, nome, preco):\n        self.itens.append((nome, preco))\n\n    def total(self):\n        return sum(preco for _, preco in self.itens)\n\n    def quantidade(self):\n        return len(self.itens)\n"}], "resumo": {"pontos": ["Classe é o molde; objeto (instância) é criado chamando a classe: Cachorro('Rex', 3).", "__init__(self, ...) prepara o objeto; self é o próprio objeto (o this do C#).", "Atributos: self.nome; métodos: funções da classe que recebem self.", "Atributo de classe é compartilhado; atributos com self são de cada objeto.", "__str__ (para pessoas, usado no print) e __repr__ (técnico)."], "erros_comuns": [["TypeError: takes 1 positional argument but 2 were given", "Faltou o self na definição do método."], ["NameError: name 'saldo' is not defined dentro do método", "Use self.saldo, não saldo."], ["Todos os objetos dividem a mesma lista", "Crie a lista no __init__ com self.itens = []."]], "quiz": [{"pergunta": "O que é self?", "opcoes": ["A classe", "O próprio objeto", "Uma palavra reservada obrigatória do Python"], "correta": 1}, {"pergunta": "Quando __init__ é chamado?", "opcoes": ["Ao criar o objeto", "Ao dar print", "Nunca, você chama manualmente"], "correta": 0}, {"pergunta": "Qual método o print usa?", "opcoes": ["__repr__ sempre", "__str__", "__init__"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

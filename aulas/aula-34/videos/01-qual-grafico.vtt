@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.906
+Olá!
+
+2
+00:00:01.356 --> 00:00:04.421
+Um bom gráfico vale mais que mil tabelas.
+
+3
+00:00:04.871 --> 00:00:14.182
+Hoje você vai aprender a desenhar os gráficos mais usados em análise de dados, e, mais importante, a escolher o gráfico certo para cada pergunta.
+
+4
+00:00:15.532 --> 00:00:18.655
+A regra de ouro: a pergunta escolhe o gráfico.
+
+5
+00:00:19.105 --> 00:00:20.974
+Quer ver a evolução no tempo?
+
+6
+00:00:21.424 --> 00:00:22.852
+Gráfico de linha.
+
+7
+00:00:23.302 --> 00:00:25.113
+Comparar categorias?
+
+8
+00:00:25.563 --> 00:00:26.631
+Barras.
+
+9
+00:00:27.081 --> 00:00:29.322
+Ver como uma variável se distribui?
+
+10
+00:00:29.772 --> 00:00:31.711
+Histograma ou boxplot.
+
+11
+00:00:32.161 --> 00:00:34.587
+A relação entre duas variáveis?
+
+12
+00:00:35.037 --> 00:00:36.222
+Dispersão.
+
+13
+00:00:36.672 --> 00:00:44.555
+E para partes de um todo, barras empilhadas costumam funcionar melhor que pizza, porque o olho compara comprimentos muito melhor que ângulos.
+
+14
+00:00:45.905 --> 00:00:51.919
+O matplotlib é a biblioteca de gráficos mais tradicional do Python, e base de várias outras.
+
+15
+00:00:52.369 --> 00:00:54.737
+Importamos o pyplot como plt.
+
+16
+00:00:55.187 --> 00:01:02.826
+A forma recomendada é criar a figura e os eixos com subplots: fig é a moldura, e ax é a área onde o gráfico é desenhado.
+
+17
+00:01:03.276 --> 00:01:08.605
+Depois, você chama métodos do ax, como plot para linhas, e set title para o título.
+
+18
+00:01:09.055 --> 00:01:11.250
+Plt show mostra o gráfico.

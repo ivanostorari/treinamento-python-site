@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.156
+Para escrever código, a gente poderia usar até o bloco de notas.
+
+2
+00:00:04.606 --> 00:00:08.240
+Mas existe uma ferramenta muito melhor: o VS Code.
+
+3
+00:00:08.690 --> 00:00:11.012
+Ele é um editor de código gratuito.
+
+4
+00:00:11.462 --> 00:00:19.113
+Ele colore o código, para ficar mais fácil de ler, avisa quando você digita algo errado, e deixa você rodar o programa com um clique.
+
+5
+00:00:20.463 --> 00:00:24.585
+Para instalar, entre no site code ponto visualstudio ponto com.
+
+6
+00:00:25.035 --> 00:00:27.693
+O site já reconhece o seu sistema.
+
+7
+00:00:28.143 --> 00:00:29.920
+É só clicar em baixar.
+
+8
+00:00:30.370 --> 00:00:35.548
+Depois, abra o instalador e vá clicando em próximo, deixando as opções padrão.
+
+9
+00:00:36.898 --> 00:00:41.019
+Com o VS Code aberto, falta um detalhe: a extensão do Python.
+
+10
+00:00:41.469 --> 00:00:45.660
+Na barra da esquerda, tem um ícone que parece quatro quadradinhos.
+
+11
+00:00:46.110 --> 00:00:48.003
+Essas são as extensões.
+
+12
+00:00:48.453 --> 00:00:49.753
+Clique nele.
+
+13
+00:00:50.203 --> 00:00:52.235
+Na busca, digite Python.
+
+14
+00:00:52.685 --> 00:00:56.168
+A primeira opção, da Microsoft, é a que a gente quer.
+
+15
+00:00:56.618 --> 00:00:58.034
+Clique em Install.
+
+16
+00:00:58.484 --> 00:01:01.224
+Pronto, o VS Code agora entende Python.
+
+17
+00:01:02.574 --> 00:01:05.709
+Antes de escrever código, vamos nos organizar.
+
+18
+00:01:06.159 --> 00:01:09.932
+Crie uma pasta no seu computador chamada curso traço python.
+
+19
+00:01:10.382 --> 00:01:15.467
+No VS Code, vá em File, depois Open Folder, e escolha essa pasta.
+
+20
+00:01:15.917 --> 00:01:19.156
+Agora crie um arquivo novo chamado ola ponto py.
+
+21
+00:01:19.606 --> 00:01:22.927
+Esse ponto py no final avisa que é um arquivo de Python.
+
+22
+00:01:23.377 --> 00:01:26.558
+É ali que a gente vai escrever o nosso primeiro programa.

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.184
+Quer ir além?
+
+2
+00:00:01.634 --> 00:00:06.557
+Salve o acervo em JSON, como no projeto anterior, para não perder os dados.
+
+3
+00:00:07.007 --> 00:00:11.697
+Registre a data do empréstimo e calcule multa por atraso, com datetime.
+
+4
+00:00:12.147 --> 00:00:13.993
+Crie uma busca por autor.
+
+5
+00:00:14.443 --> 00:00:18.054
+Ou uma fila de reservas para livros que estão emprestados.
+
+6
+00:00:18.504 --> 00:00:22.208
+Cada ideia é um ótimo exercício de orientação a objetos.

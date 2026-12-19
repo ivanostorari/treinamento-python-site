@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.049
+Para percorrer um dicionário, o jeito mais útil é o items, que entrega a chave e o valor a cada volta.
+
+2
+00:00:06.499 --> 00:00:10.829
+Também existem keys, só as chaves, e values, só os valores.
+
+3
+00:00:11.279 --> 00:00:15.122
+Por exemplo, sum de precos ponto values soma todos os preços.
+
+4
+00:00:16.472 --> 00:00:22.231
+Este é um dos padrões mais úteis da programação: contar quantas vezes cada coisa aparece.
+
+5
+00:00:22.681 --> 00:00:28.648
+Para cada letra, pego a contagem atual com get, usando zero se ainda não existir, e somo um.
+
+6
+00:00:29.098 --> 00:00:33.696
+No final, o dicionário diz que banana tem um b, três a e dois n.
+
+7
+00:00:34.146 --> 00:00:39.533
+Esse mesmo padrão conta palavras, vendas por produto, votos, o que você imaginar.
+
+8
+00:00:40.883 --> 00:00:44.424
+E o mais comum no mundo real: uma lista de dicionários.
+
+9
+00:00:44.874 --> 00:00:48.183
+Cada dicionário é um registro, como uma linha de planilha.
+
+10
+00:00:48.633 --> 00:00:53.811
+Os dados que vêm de APIs na internet, no formato JSON, têm exatamente essa cara.
+
+11
+00:00:54.261 --> 00:00:59.288
+No bloco de dados, o pandas transforma isso numa tabela com uma linha de código.

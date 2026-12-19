@@ -1,0 +1,84 @@
+{
+ "videos": [
+  {
+   "id": "01-indices",
+   "titulo": "Índices: cada letra tem uma posição",
+   "duracao": 75,
+   "mp4": "01-indices.mp4",
+   "vtt": "01-indices.vtt",
+   "poster": "slides/01-indices-01.png",
+   "slides": [
+    "slides/01-indices-01.png",
+    "slides/01-indices-02.png",
+    "slides/01-indices-03.png",
+    "slides/01-indices-04.png"
+   ]
+  },
+  {
+   "id": "02-fatiamento",
+   "titulo": "Fatiamento",
+   "duracao": 69,
+   "mp4": "02-fatiamento.mp4",
+   "vtt": "02-fatiamento.vtt",
+   "poster": "slides/02-fatiamento-01.png",
+   "slides": [
+    "slides/02-fatiamento-01.png",
+    "slides/02-fatiamento-02.png",
+    "slides/02-fatiamento-03.png",
+    "slides/02-fatiamento-04.png"
+   ]
+  },
+  {
+   "id": "03-metodos",
+   "titulo": "Métodos de string",
+   "duracao": 70,
+   "mp4": "03-metodos.mp4",
+   "vtt": "03-metodos.vtt",
+   "poster": "slides/03-metodos-01.png",
+   "slides": [
+    "slides/03-metodos-01.png",
+    "slides/03-metodos-02.png",
+    "slides/03-metodos-03.png",
+    "slides/03-metodos-04.png"
+   ]
+  },
+  {
+   "id": "04-split-join",
+   "titulo": "split, join e imutabilidade",
+   "duracao": 81,
+   "mp4": "04-split-join.mp4",
+   "vtt": "04-split-join.vtt",
+   "poster": "slides/04-split-join-01.png",
+   "slides": [
+    "slides/04-split-join-01.png",
+    "slides/04-split-join-02.png",
+    "slides/04-split-join-03.png",
+    "slides/04-split-join-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-iniciais",
+   "titulo": "Exercício resolvido: iniciais do nome",
+   "duracao": 19,
+   "mp4": "ex1-iniciais.mp4",
+   "vtt": "ex1-iniciais.vtt",
+   "poster": "slides/ex1-iniciais-01.png",
+   "slides": [
+    "slides/ex1-iniciais-01.png"
+   ]
+  },
+  {
+   "id": "ex2-cpf",
+   "titulo": "Exercício resolvido: limpando um CPF",
+   "duracao": 19,
+   "mp4": "ex2-cpf.mp4",
+   "vtt": "ex2-cpf.vtt",
+   "poster": "slides/ex2-cpf-01.png",
+   "slides": [
+    "slides/ex2-cpf-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "videos": [
+  {
+   "id": "01-apresentacao",
+   "titulo": "O projeto: o naufrágio do Titanic",
+   "duracao": 66,
+   "mp4": "01-apresentacao.mp4",
+   "vtt": "01-apresentacao.vtt",
+   "poster": "slides/01-apresentacao-01.png",
+   "slides": [
+    "slides/01-apresentacao-01.png",
+    "slides/01-apresentacao-02.png",
+    "slides/01-apresentacao-03.png"
+   ]
+  },
+  {
+   "id": "02-analise",
+   "titulo": "Fazendo a análise",
+   "duracao": 63,
+   "mp4": "02-analise.mp4",
+   "vtt": "02-analise.vtt",
+   "poster": "slides/02-analise-01.png",
+   "slides": [
+    "slides/02-analise-01.png",
+    "slides/02-analise-02.png",
+    "slides/02-analise-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-ideias",
+   "titulo": "Indo além",
+   "duracao": 24,
+   "mp4": "ex1-ideias.mp4",
+   "vtt": "ex1-ideias.vtt",
+   "poster": "slides/ex1-ideias-01.png",
+   "slides": [
+    "slides/ex1-ideias-01.png"
+   ]
+  }
+ ]
+}

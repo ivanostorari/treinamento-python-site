@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-por-que",
+   "titulo": "Por que NumPy",
+   "duracao": 64,
+   "mp4": "01-por-que.mp4",
+   "vtt": "01-por-que.vtt",
+   "poster": "slides/01-por-que-01.png",
+   "slides": [
+    "slides/01-por-que-01.png",
+    "slides/01-por-que-02.png",
+    "slides/01-por-que-03.png"
+   ]
+  },
+  {
+   "id": "02-criando",
+   "titulo": "Criando e moldando arrays",
+   "duracao": 79,
+   "mp4": "02-criando.mp4",
+   "vtt": "02-criando.vtt",
+   "poster": "slides/02-criando-01.png",
+   "slides": [
+    "slides/02-criando-01.png",
+    "slides/02-criando-02.png",
+    "slides/02-criando-03.png"
+   ]
+  },
+  {
+   "id": "03-mascaras",
+   "titulo": "Máscaras e estatísticas",
+   "duracao": 74,
+   "mp4": "03-mascaras.mp4",
+   "vtt": "03-mascaras.vtt",
+   "poster": "slides/03-mascaras-01.png",
+   "slides": [
+    "slides/03-mascaras-01.png",
+    "slides/03-mascaras-02.png",
+    "slides/03-mascaras-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-normalizar",
+   "titulo": "Exercício resolvido: normalizar dados",
+   "duracao": 20,
+   "mp4": "ex1-normalizar.mp4",
+   "vtt": "ex1-normalizar.vtt",
+   "poster": "slides/ex1-normalizar-01.png",
+   "slides": [
+    "slides/ex1-normalizar-01.png"
+   ]
+  }
+ ]
+}

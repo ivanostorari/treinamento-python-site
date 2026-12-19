@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.332
+Agora o perigo número um dos laços: o laço infinito.
+
+2
+00:00:03.782 --> 00:00:07.567
+Se eu esquecer de somar um no n, ele vale um para sempre.
+
+3
+00:00:08.017 --> 00:00:13.172
+A condição é sempre verdadeira, e o programa mostra um, um, um, sem parar nunca.
+
+4
+00:00:14.522 --> 00:00:18.492
+Se isso acontecer no terminal, aperte Control e C para interromper.
+
+5
+00:00:18.942 --> 00:00:22.925
+Aqui no site, o próprio sistema interrompe depois de alguns segundos.
+
+6
+00:00:23.375 --> 00:00:29.760
+A dica para evitar é sempre se perguntar: o que, dentro desse laço, vai fazer a condição ficar falsa?
+
+7
+00:00:30.210 --> 00:00:33.542
+Se a resposta for nada, você tem um laço infinito.
+
+8
+00:00:34.892 --> 00:00:37.168
+Laços também contam para trás.
+
+9
+00:00:37.618 --> 00:00:41.913
+Começo em dez, e enquanto n for maior que zero, mostro e diminuo um.
+
+10
+00:00:42.363 --> 00:00:44.360
+No final, feliz ano novo.
+
+11
+00:00:44.810 --> 00:00:49.234
+Aqui é o menos igual que garante que a condição vai ficar falsa um dia.

@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.180
+Vamos juntar tudo num programa completo: um conversor de temperatura.
+
+2
+00:00:04.630 --> 00:00:12.571
+Ele pergunta a temperatura em graus Celsius, converte para Fahrenheit com a fórmula: Celsius vezes nove quintos, mais trinta e dois.
+
+3
+00:00:13.021 --> 00:00:15.772
+E mostra o resultado com uma casa decimal.
+
+4
+00:00:17.122 --> 00:00:22.405
+Primeira linha: leio a temperatura e converto com float, porque pode ter decimais.
+
+5
+00:00:22.855 --> 00:00:25.188
+Segunda linha: aplico a fórmula.
+
+6
+00:00:25.638 --> 00:00:29.342
+Terceira linha: mostro os dois valores com uma casa decimal.
+
+7
+00:00:29.792 --> 00:00:33.321
+Repare no padrão: entrada, processamento e saída.
+
+8
+00:00:33.771 --> 00:00:36.163
+Quase todo programa segue esse caminho.
+
+9
+00:00:37.513 --> 00:00:43.028
+Testando com vinte e cinco graus, o resultado é setenta e sete graus Fahrenheit.
+
+10
+00:00:43.478 --> 00:00:48.934
+Uma dica de ouro para testar programas: use valores cuja resposta você já conhece.
+
+11
+00:00:49.384 --> 00:00:55.561
+Por exemplo, zero grau Celsius tem que dar trinta e dois Fahrenheit, e cem tem que dar duzentos e doze.
+
+12
+00:00:56.911 --> 00:00:58.362
+Fechando a aula.
+
+13
+00:00:58.812 --> 00:01:02.353
+O input lê o que o usuário digita, sempre como texto.
+
+14
+00:01:02.803 --> 00:01:05.032
+Int e float convertem para número.
+
+15
+00:01:05.482 --> 00:01:10.637
+Duas barras é divisão inteira, porcentagem é resto e dois asteriscos é potência.
+
+16
+00:01:11.087 --> 00:01:13.165
+E na dúvida, parênteses.
+
+17
+00:01:13.615 --> 00:01:16.936
+Depois dos exercícios, tem o projetinho do bloco um.
+
+18
+00:01:17.386 --> 00:01:19.615
+Você já tem tudo o que precisa.
+
+19
+00:01:20.065 --> 00:01:21.226
+Até lá!

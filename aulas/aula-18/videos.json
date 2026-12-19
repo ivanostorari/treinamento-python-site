@@ -1,0 +1,81 @@
+{
+ "videos": [
+  {
+   "id": "01-ideia",
+   "titulo": "A ideia de classes e objetos",
+   "duracao": 80,
+   "mp4": "01-ideia.mp4",
+   "vtt": "01-ideia.vtt",
+   "poster": "slides/01-ideia-01.png",
+   "slides": [
+    "slides/01-ideia-01.png",
+    "slides/01-ideia-02.png",
+    "slides/01-ideia-03.png",
+    "slides/01-ideia-04.png"
+   ]
+  },
+  {
+   "id": "02-primeira-classe",
+   "titulo": "Sua primeira classe",
+   "duracao": 64,
+   "mp4": "02-primeira-classe.mp4",
+   "vtt": "02-primeira-classe.vtt",
+   "poster": "slides/02-primeira-classe-01.png",
+   "slides": [
+    "slides/02-primeira-classe-01.png",
+    "slides/02-primeira-classe-02.png",
+    "slides/02-primeira-classe-03.png"
+   ]
+  },
+  {
+   "id": "03-metodos",
+   "titulo": "Métodos",
+   "duracao": 56,
+   "mp4": "03-metodos.mp4",
+   "vtt": "03-metodos.vtt",
+   "poster": "slides/03-metodos-01.png",
+   "slides": [
+    "slides/03-metodos-01.png",
+    "slides/03-metodos-02.png",
+    "slides/03-metodos-03.png"
+   ]
+  },
+  {
+   "id": "04-str-repr",
+   "titulo": "Mostrando objetos: __str__ e __repr__",
+   "duracao": 60,
+   "mp4": "04-str-repr.mp4",
+   "vtt": "04-str-repr.vtt",
+   "poster": "slides/04-str-repr-01.png",
+   "slides": [
+    "slides/04-str-repr-01.png",
+    "slides/04-str-repr-02.png",
+    "slides/04-str-repr-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-retangulo",
+   "titulo": "Exercício resolvido: retângulo",
+   "duracao": 21,
+   "mp4": "ex1-retangulo.mp4",
+   "vtt": "ex1-retangulo.vtt",
+   "poster": "slides/ex1-retangulo-01.png",
+   "slides": [
+    "slides/ex1-retangulo-01.png"
+   ]
+  },
+  {
+   "id": "ex2-carrinho",
+   "titulo": "Exercício resolvido: carrinho de compras",
+   "duracao": 20,
+   "mp4": "ex2-carrinho.mp4",
+   "vtt": "ex2-carrinho.vtt",
+   "poster": "slides/ex2-carrinho-01.png",
+   "slides": [
+    "slides/ex2-carrinho-01.png"
+   ]
+  }
+ ]
+}

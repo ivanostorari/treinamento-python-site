@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-px",
+   "titulo": "plotly express",
+   "duracao": 63,
+   "mp4": "01-px.mp4",
+   "vtt": "01-px.vtt",
+   "poster": "slides/01-px-01.png",
+   "slides": [
+    "slides/01-px-01.png",
+    "slides/01-px-02.png",
+    "slides/01-px-03.png"
+   ]
+  },
+  {
+   "id": "02-dimensoes",
+   "titulo": "Mais dimensões",
+   "duracao": 67,
+   "mp4": "02-dimensoes.mp4",
+   "vtt": "02-dimensoes.vtt",
+   "poster": "slides/02-dimensoes-01.png",
+   "slides": [
+    "slides/02-dimensoes-01.png",
+    "slides/02-dimensoes-02.png",
+    "slides/02-dimensoes-03.png"
+   ]
+  },
+  {
+   "id": "03-compartilhar",
+   "titulo": "Personalizar e compartilhar",
+   "duracao": 79,
+   "mp4": "03-compartilhar.mp4",
+   "vtt": "03-compartilhar.vtt",
+   "poster": "slides/03-compartilhar-01.png",
+   "slides": [
+    "slides/03-compartilhar-01.png",
+    "slides/03-compartilhar-02.png",
+    "slides/03-compartilhar-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-comparar",
+   "titulo": "Exercício resolvido: comparar lojas",
+   "duracao": 17,
+   "mp4": "ex1-comparar.mp4",
+   "vtt": "ex1-comparar.vtt",
+   "poster": "slides/ex1-comparar-01.png",
+   "slides": [
+    "slides/ex1-comparar-01.png"
+   ]
+  }
+ ]
+}

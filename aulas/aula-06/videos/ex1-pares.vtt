@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.740
+Mostre os números pares de dois até vinte.
+
+2
+00:00:03.190 --> 00:00:10.771
+Dá para testar cada número com o resto da divisão, mas existe um jeito mais esperto: começar em dois e somar dois a cada volta.
+
+3
+00:00:11.221 --> 00:00:13.404
+Assim só passo pelos pares.
+
+4
+00:00:13.854 --> 00:00:16.931
+Sempre que der, pense no caminho mais simples.

@@ -1,0 +1,128 @@
+{
+ "videos": [
+  {
+   "id": "01-revisao",
+   "titulo": "Revisão e o que vem hoje",
+   "duracao": 51,
+   "mp4": "01-revisao.mp4",
+   "vtt": "01-revisao.vtt",
+   "poster": "slides/01-revisao-01.png",
+   "slides": [
+    "slides/01-revisao-01.png",
+    "slides/01-revisao-02.png",
+    "slides/01-revisao-03.png"
+   ]
+  },
+  {
+   "id": "02-funcoes",
+   "titulo": "O que é uma função",
+   "duracao": 82,
+   "mp4": "02-funcoes.mp4",
+   "vtt": "02-funcoes.vtt",
+   "poster": "slides/02-funcoes-01.png",
+   "slides": [
+    "slides/02-funcoes-01.png",
+    "slides/02-funcoes-02.png",
+    "slides/02-funcoes-03.png",
+    "slides/02-funcoes-04.png"
+   ]
+  },
+  {
+   "id": "03-varios-valores",
+   "titulo": "Vários valores no mesmo print",
+   "duracao": 66,
+   "mp4": "03-varios-valores.mp4",
+   "vtt": "03-varios-valores.vtt",
+   "poster": "slides/03-varios-valores-01.png",
+   "slides": [
+    "slides/03-varios-valores-01.png",
+    "slides/03-varios-valores-02.png",
+    "slides/03-varios-valores-03.png",
+    "slides/03-varios-valores-04.png"
+   ]
+  },
+  {
+   "id": "04-aspas-especiais",
+   "titulo": "Aspas e caracteres especiais",
+   "duracao": 68,
+   "mp4": "04-aspas-especiais.mp4",
+   "vtt": "04-aspas-especiais.vtt",
+   "poster": "slides/04-aspas-especiais-01.png",
+   "slides": [
+    "slides/04-aspas-especiais-01.png",
+    "slides/04-aspas-especiais-02.png",
+    "slides/04-aspas-especiais-03.png",
+    "slides/04-aspas-especiais-04.png"
+   ]
+  },
+  {
+   "id": "05-comentarios",
+   "titulo": "Comentários que ajudam",
+   "duracao": 53,
+   "mp4": "05-comentarios.mp4",
+   "vtt": "05-comentarios.vtt",
+   "poster": "slides/05-comentarios-01.png",
+   "slides": [
+    "slides/05-comentarios-01.png",
+    "slides/05-comentarios-02.png",
+    "slides/05-comentarios-03.png"
+   ]
+  },
+  {
+   "id": "06-erros-print",
+   "titulo": "Erros comuns com print",
+   "duracao": 95,
+   "mp4": "06-erros-print.mp4",
+   "vtt": "06-erros-print.vtt",
+   "poster": "slides/06-erros-print-01.png",
+   "slides": [
+    "slides/06-erros-print-01.png",
+    "slides/06-erros-print-02.png",
+    "slides/06-erros-print-03.png",
+    "slides/06-erros-print-04.png",
+    "slides/06-erros-print-05.png"
+   ]
+  },
+  {
+   "id": "07-ficha",
+   "titulo": "Programa completo: ficha de cadastro",
+   "duracao": 85,
+   "mp4": "07-ficha.mp4",
+   "vtt": "07-ficha.vtt",
+   "poster": "slides/07-ficha-01.png",
+   "slides": [
+    "slides/07-ficha-01.png",
+    "slides/07-ficha-02.png",
+    "slides/07-ficha-03.png",
+    "slides/07-ficha-04.png",
+    "slides/07-ficha-05.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-cartao",
+   "titulo": "Exercício resolvido: cartão de visita",
+   "duracao": 31,
+   "mp4": "ex1-cartao.mp4",
+   "vtt": "ex1-cartao.vtt",
+   "poster": "slides/ex1-cartao-01.png",
+   "slides": [
+    "slides/ex1-cartao-01.png",
+    "slides/ex1-cartao-02.png"
+   ]
+  },
+  {
+   "id": "ex2-tabela",
+   "titulo": "Exercício resolvido: tabela com \\t",
+   "duracao": 35,
+   "mp4": "ex2-tabela.mp4",
+   "vtt": "ex2-tabela.vtt",
+   "poster": "slides/ex2-tabela-01.png",
+   "slides": [
+    "slides/ex2-tabela-01.png",
+    "slides/ex2-tabela-02.png"
+   ]
+  }
+ ]
+}

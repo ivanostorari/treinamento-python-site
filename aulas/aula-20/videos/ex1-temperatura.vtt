@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.042
+Uma temperatura guarda só os graus Celsius.
+
+2
+00:00:03.492 --> 00:00:07.068
+A propriedade Fahrenheit calcula a conversão na leitura.
+
+3
+00:00:07.518 --> 00:00:16.109
+E o setter faz o caminho inverso: se alguém escrever t ponto Fahrenheit igual a duzentos e doze, ele converte e guarda cem graus Celsius.
+
+4
+00:00:16.559 --> 00:00:19.241
+Um único dado, duas formas de ver.

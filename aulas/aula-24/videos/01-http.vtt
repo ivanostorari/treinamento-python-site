@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:04.281
+Hoje o seu código vai conversar com a internet.
+
+3
+00:00:04.731 --> 00:00:13.694
+Cotação do dólar, previsão do tempo, endereço a partir do CEP: tudo isso está disponível em APIs, e com poucas linhas de Python você busca esses dados.
+
+4
+00:00:15.044 --> 00:00:19.166
+Uma API é como um cardápio que um sistema oferece para outros programas.
+
+5
+00:00:19.616 --> 00:00:23.482
+Você faz um pedido, que se chama requisição, para um endereço.
+
+6
+00:00:23.932 --> 00:00:31.014
+E o servidor devolve uma resposta, quase sempre em JSON, aquele formato que você já conhece da aula de arquivos.
+
+7
+00:00:31.464 --> 00:00:34.215
+É assim que aplicativos conversam entre si.
+
+8
+00:00:35.565 --> 00:00:38.363
+Essa conversa usa o protocolo HTTP.
+
+9
+00:00:38.813 --> 00:00:46.174
+Cada pedido tem um método: GET para buscar dados, POST para enviar, PUT ou PATCH para alterar, e DELETE para apagar.
+
+10
+00:00:46.624 --> 00:00:49.515
+E cada resposta tem um código de status.
+
+11
+00:00:49.965 --> 00:00:51.881
+Duzentos quer dizer ok.
+
+12
+00:00:52.331 --> 00:00:57.613
+Os quatrocentos são erro de quem pediu: quatrocentos e quatro é o famoso não encontrado.
+
+13
+00:00:58.063 --> 00:01:00.385
+E os quinhentos são erro do servidor.

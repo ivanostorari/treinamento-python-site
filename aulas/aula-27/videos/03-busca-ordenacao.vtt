@@ -1,0 +1,117 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.982
+A busca binária é como procurar uma palavra no dicionário de papel.
+
+2
+00:00:04.432 --> 00:00:06.058
+Você abre no meio.
+
+3
+00:00:06.508 --> 00:00:10.142
+Se a palavra vem depois, descarta a primeira metade.
+
+4
+00:00:10.592 --> 00:00:13.146
+Se vem antes, descarta a segunda.
+
+5
+00:00:13.596 --> 00:00:14.861
+E repete.
+
+6
+00:00:15.311 --> 00:00:18.249
+A cada passo, metade do problema some.
+
+7
+00:00:18.699 --> 00:00:22.716
+Numa lista de um milhão de itens ordenados, bastam vinte passos.
+
+8
+00:00:23.166 --> 00:00:27.090
+Mas atenção: só funciona se a lista estiver ordenada.
+
+9
+00:00:27.540 --> 00:00:31.069
+No dia a dia, o módulo bisect já faz isso por você.
+
+10
+00:00:32.419 --> 00:00:33.801
+E ordenação.
+
+11
+00:00:34.251 --> 00:00:38.709
+O bubble sort compara vizinhos e troca de lugar, repetindo até ordenar.
+
+12
+00:00:39.159 --> 00:00:43.965
+É simples de entender, mas é O de n ao quadrado, lento para muitos dados.
+
+13
+00:00:44.415 --> 00:00:49.965
+O merge sort divide a lista ao meio, ordena cada metade e junta, em O de n log n.
+
+14
+00:00:50.415 --> 00:00:55.872
+E o sorted do Python usa o Timsort, um algoritmo inventado para o Python e muito eficiente.
+
+15
+00:00:56.322 --> 00:00:59.642
+No dia a dia, use sempre sorted com key.
+
+16
+00:01:00.092 --> 00:01:02.472
+Implemente os outros só para aprender.
+
+17
+00:01:03.822 --> 00:01:07.711
+Recursão é uma função que chama a si mesma, com um problema menor.
+
+18
+00:01:08.161 --> 00:01:15.290
+Fatorial de cinco é cinco vezes fatorial de quatro, que é quatro vezes fatorial de três, e assim por diante.
+
+19
+00:01:15.740 --> 00:01:21.046
+Toda recursão precisa de um caso base, que para a repetição: aqui, quando n chega a um.
+
+20
+00:01:21.496 --> 00:01:26.859
+Sem caso base, a função chamaria a si mesma para sempre, até dar RecursionError.
+
+21
+00:01:28.209 --> 00:01:31.286
+Fechando a aula e todo o conteúdo da trilha Python.
+
+22
+00:01:31.736 --> 00:01:33.953
+Big O mede como o tempo cresce.
+
+23
+00:01:34.403 --> 00:01:37.039
+Set para buscas, deque para filas.
+
+24
+00:01:37.489 --> 00:01:39.962
+Busca binária em listas ordenadas.
+
+25
+00:01:40.412 --> 00:01:42.200
+Sorted no dia a dia.
+
+26
+00:01:42.650 --> 00:01:44.623
+E recursão com caso base.
+
+27
+00:01:45.073 --> 00:01:50.971
+Falta só o projeto final do bloco seis: um robô que consulta uma API e gera um relatório.
+
+28
+00:01:51.421 --> 00:01:54.034
+Depois, começa a trilha de dados.
+
+29
+00:01:54.484 --> 00:01:56.782
+Parabéns pela jornada até aqui!

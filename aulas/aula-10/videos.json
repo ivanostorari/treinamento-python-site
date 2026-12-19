@@ -1,0 +1,83 @@
+{
+ "videos": [
+  {
+   "id": "01-listas",
+   "titulo": "Listas: vários valores numa variável",
+   "duracao": 71,
+   "mp4": "01-listas.mp4",
+   "vtt": "01-listas.vtt",
+   "poster": "slides/01-listas-01.png",
+   "slides": [
+    "slides/01-listas-01.png",
+    "slides/01-listas-02.png",
+    "slides/01-listas-03.png",
+    "slides/01-listas-04.png"
+   ]
+  },
+  {
+   "id": "02-metodos",
+   "titulo": "Adicionando e removendo",
+   "duracao": 49,
+   "mp4": "02-metodos.mp4",
+   "vtt": "02-metodos.vtt",
+   "poster": "slides/02-metodos-01.png",
+   "slides": [
+    "slides/02-metodos-01.png",
+    "slides/02-metodos-02.png",
+    "slides/02-metodos-03.png"
+   ]
+  },
+  {
+   "id": "03-percorrendo",
+   "titulo": "Percorrendo e resumindo listas",
+   "duracao": 66,
+   "mp4": "03-percorrendo.mp4",
+   "vtt": "03-percorrendo.vtt",
+   "poster": "slides/03-percorrendo-01.png",
+   "slides": [
+    "slides/03-percorrendo-01.png",
+    "slides/03-percorrendo-02.png",
+    "slides/03-percorrendo-03.png",
+    "slides/03-percorrendo-04.png"
+   ]
+  },
+  {
+   "id": "04-tuplas",
+   "titulo": "Tuplas e cuidados com listas",
+   "duracao": 79,
+   "mp4": "04-tuplas.mp4",
+   "vtt": "04-tuplas.vtt",
+   "poster": "slides/04-tuplas-01.png",
+   "slides": [
+    "slides/04-tuplas-01.png",
+    "slides/04-tuplas-02.png",
+    "slides/04-tuplas-03.png",
+    "slides/04-tuplas-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-aprovados",
+   "titulo": "Exercício resolvido: filtrando aprovados",
+   "duracao": 19,
+   "mp4": "ex1-aprovados.mp4",
+   "vtt": "ex1-aprovados.vtt",
+   "poster": "slides/ex1-aprovados-01.png",
+   "slides": [
+    "slides/ex1-aprovados-01.png"
+   ]
+  },
+  {
+   "id": "ex2-segundo-maior",
+   "titulo": "Exercício resolvido: o segundo maior",
+   "duracao": 18,
+   "mp4": "ex2-segundo-maior.mp4",
+   "vtt": "ex2-segundo-maior.vtt",
+   "poster": "slides/ex2-segundo-maior-01.png",
+   "slides": [
+    "slides/ex2-segundo-maior-01.png"
+   ]
+  }
+ ]
+}

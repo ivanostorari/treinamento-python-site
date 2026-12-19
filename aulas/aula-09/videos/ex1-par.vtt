@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.635
+Crie uma função que diz se um número é par.
+
+2
+00:00:03.085 --> 00:00:06.673
+Muita gente escreve um if com return True e return False.
+
+3
+00:00:07.123 --> 00:00:12.487
+Mas a comparação n resto dois igual a zero já é um valor verdadeiro ou falso.
+
+4
+00:00:12.937 --> 00:00:14.969
+Então posso devolver direto.
+
+5
+00:00:15.419 --> 00:00:17.648
+Mais curto e mais elegante.

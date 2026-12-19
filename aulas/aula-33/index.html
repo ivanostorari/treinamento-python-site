@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 33: Estatística descritiva com pandas</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 8. Análise e visualização · Aula 33</p>
+<h1>Estatística descritiva com pandas</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 5 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Resumir dados com medidas de centro e de dispersão</li><li>Entender média × mediana e por que outliers importam</li><li>Detectar outliers com o IQR</li><li>Medir relações com correlação</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-33-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-33-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Centro: média (sensível a extremos), mediana (robusta), moda (mode()).</li><li>Dispersão: std, quartis (quantile), amplitude; describe() resume tudo.</li><li>Outliers: fora de [Q1 − 1,5·IQR, Q3 + 1,5·IQR]. Investigue antes de remover.</li><li>groupby + agg compara grupos.</li><li>Correlação (corr) de −1 a 1. Correlação não é causalidade.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>Média muito maior que a mediana</code></td><td>Há valores extremos puxando para cima: investigue.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/microsoft/Data-Science-For-Beginners" target="_blank" rel="noopener">Data Science for Beginners</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 33, "videos": [{"id": "01-centro", "titulo": "Medidas de centro", "duracao": 64, "mp4": "videos/01-centro.mp4", "vtt": "videos/01-centro.vtt", "poster": "videos/slides/01-centro-01.png", "slides": ["videos/slides/01-centro-01.png", "videos/slides/01-centro-02.png", "videos/slides/01-centro-03.png"]}, {"id": "02-dispersao", "titulo": "Dispersão e outliers", "duracao": 82, "mp4": "videos/02-dispersao.mp4", "vtt": "videos/02-dispersao.vtt", "poster": "videos/slides/02-dispersao-01.png", "slides": ["videos/slides/02-dispersao-01.png", "videos/slides/02-dispersao-02.png", "videos/slides/02-dispersao-03.png"]}, {"id": "03-relacoes", "titulo": "Grupos e correlação", "duracao": 71, "mp4": "videos/03-relacoes.mp4", "vtt": "videos/03-relacoes.vtt", "poster": "videos/slides/03-relacoes-01.png", "slides": ["videos/slides/03-relacoes-01.png", "videos/slides/03-relacoes-02.png", "videos/slides/03-relacoes-03.png"]}], "videos_exercicios": [{"id": "ex1-resumo", "titulo": "Exercício resolvido: resumo robusto", "duracao": 18, "mp4": "videos/ex1-resumo.mp4", "vtt": "videos/ex1-resumo.vtt", "poster": "videos/slides/ex1-resumo-01.png", "slides": ["videos/slides/ex1-resumo-01.png"]}], "exercicios": [{"id": "media-mediana", "titulo": "Média × mediana", "enunciado": "Crie <code>centro(valores)<\/code> que devolve a tupla <code>(média, mediana)<\/code> de uma lista, usando uma Series.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Exemplo", "verificacao": "ns['centro']([3000, 3500, 4000, 4200, 5000]) == (3940.0, 4000.0)"}, {"descricao": "Com bilionário", "verificacao": "ns['centro']([3000, 3500, 4000, 4200, 5000, 50_000_000])[1] == 4100.0"}], "dicas": ["s = pd.Series(valores)", "s.mean() e s.median()", "return s.mean(), s.median()"], "solucao": "import pandas as pd\n\n\ndef centro(valores):\n    s = pd.Series(valores)\n    return s.mean(), s.median()\n"}, {"id": "quartis", "titulo": "Quartis e IQR", "enunciado": "Com o <code>df<\/code> de imóveis carregado, crie <code>q1<\/code>, <code>q3<\/code> e <code>iqr<\/code> da coluna <code>preco<\/code>.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "IQR", "verificacao": "ns['iqr'] == ns['df']['preco'].quantile(0.75) - ns['df']['preco'].quantile(0.25)"}, {"descricao": "q1 < q3", "verificacao": "ns['q1'] < ns['q3']"}], "dicas": ["df[\"preco\"].quantile([0.25, 0.75]) devolve os dois.", "q1, q3 = ... desempacota.", "iqr = q3 - q1"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\nq1, q3 = df[\"preco\"].quantile([0.25, 0.75])\niqr = q3 - q1\n"}, {"id": "outliers", "titulo": "Encontrando outliers", "enunciado": "Crie <code>outliers<\/code>: as linhas com preço fora de <code>[q1 − 1,5·IQR, q3 + 1,5·IQR]<\/code>. O imóvel de 9 milhões precisa estar entre eles.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Pega o de 9 milhões", "verificacao": "5 in ns['outliers'].index"}, {"descricao": "Poucos outliers", "verificacao": "1 <= len(ns['outliers']) <= 10"}], "dicas": ["Calcule q1, q3 e iqr primeiro.", "Duas condições com | (OU), entre parênteses.", "df[(df['preco'] < lim_inf) | (df['preco'] > lim_sup)]"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\nq1, q3 = df[\"preco\"].quantile([0.25, 0.75])\niqr = q3 - q1\noutliers = df[(df[\"preco\"] < q1 - 1.5 * iqr) | (df[\"preco\"] > q3 + 1.5 * iqr)]\n"}, {"id": "grupos", "titulo": "Mediana por bairro", "enunciado": "Crie <code>mediana_bairro<\/code>: Series com a mediana do preço por bairro.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Três bairros", "verificacao": "sorted(ns['mediana_bairro'].index) == ['Centro', 'Jardins', 'Praia']"}, {"descricao": "Valores certos", "verificacao": "ns['mediana_bairro'].equals(ns['df'].groupby('bairro')['preco'].median())"}], "dicas": ["df.groupby(\"bairro\")", "[\"preco\"].median()", "mediana_bairro = df.groupby(\"bairro\")[\"preco\"].median()"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\nmediana_bairro = df.groupby(\"bairro\")[\"preco\"].median()\n"}, {"id": "corr", "titulo": "Desafio: correlação", "enunciado": "Crie <code>r<\/code> com a correlação entre <code>area<\/code> e <code>preco<\/code> <b>sem<\/b> o outlier (use o filtro do IQR). Deve ser forte (> 0,8).", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Forte e positiva", "verificacao": "ns['r'] > 0.8"}, {"descricao": "Sem o outlier", "verificacao": "5 not in ns['limpo'].index if 'limpo' in ns else True"}], "dicas": ["Filtre com between(lim_inf, lim_sup).", "limpo[\"area\"].corr(limpo[\"preco\"])", "O outlier derruba a correlação: compare com e sem."], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(3)\ndf = pd.DataFrame({\n    \"bairro\": rng.choice([\"Centro\", \"Praia\", \"Jardins\"], 300),\n    \"area\": rng.normal(80, 25, 300).round().clip(25, 250),\n})\ndf[\"preco\"] = (df[\"area\"] * 7000 + rng.normal(0, 60000, 300)).round(-3)\ndf.loc[5, \"preco\"] = 9_000_000   # um valor estranho!\nq1, q3 = df[\"preco\"].quantile([0.25, 0.75])\niqr = q3 - q1\nlimpo = df[df[\"preco\"].between(q1 - 1.5 * iqr, q3 + 1.5 * iqr)]\nr = limpo[\"area\"].corr(limpo[\"preco\"])\nprint(round(r, 2))\n"}], "resumo": {"pontos": ["Centro: média (sensível a extremos), mediana (robusta), moda (mode()).", "Dispersão: std, quartis (quantile), amplitude; describe() resume tudo.", "Outliers: fora de [Q1 − 1,5·IQR, Q3 + 1,5·IQR]. Investigue antes de remover.", "groupby + agg compara grupos.", "Correlação (corr) de −1 a 1. Correlação não é causalidade."], "erros_comuns": [["Média muito maior que a mediana", "Há valores extremos puxando para cima: investigue."]], "quiz": [{"pergunta": "Qual medida é menos afetada por outliers?", "opcoes": ["Média", "Mediana", "Amplitude"], "correta": 1}, {"pergunta": "Correlação 0,95 entre A e B prova que A causa B?", "opcoes": ["Sim", "Não", "Só se for positiva"], "correta": 1}, {"pergunta": "IQR é...", "opcoes": ["Q3 − Q1", "Máximo − mínimo", "Média − mediana"], "correta": 0}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

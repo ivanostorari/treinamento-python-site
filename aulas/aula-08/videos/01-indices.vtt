@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.882
+Olá!
+
+2
+00:00:01.332 --> 00:00:06.046
+Textos estão em todo lugar: nomes, e-mails, mensagens, arquivos.
+
+3
+00:00:06.496 --> 00:00:10.200
+Hoje você vai aprender a manipular textos como um profissional.
+
+4
+00:00:10.650 --> 00:00:15.119
+Em Python, texto se chama string, e ele tem muitos recursos prontos.
+
+5
+00:00:16.469 --> 00:00:20.243
+Cada caractere de uma string tem uma posição, chamada índice.
+
+6
+00:00:20.693 --> 00:00:26.289
+E aqui vem uma regra que vale para quase toda a programação: a contagem começa em zero.
+
+7
+00:00:26.739 --> 00:00:29.270
+O P de Python está no índice zero.
+
+8
+00:00:29.720 --> 00:00:31.740
+O y, no índice um.
+
+9
+00:00:32.190 --> 00:00:35.011
+E o n, o último, no índice cinco.
+
+10
+00:00:35.461 --> 00:00:38.178
+Para acessar, use colchetes com o índice.
+
+11
+00:00:39.528 --> 00:00:43.637
+O Python também aceita índices negativos, que contam do final.
+
+12
+00:00:44.087 --> 00:00:46.618
+Menos um é sempre o último caractere.
+
+13
+00:00:47.068 --> 00:00:49.135
+Menos dois, o penúltimo.
+
+14
+00:00:49.585 --> 00:00:54.693
+Isso é muito prático, porque você não precisa saber o tamanho do texto para pegar o final.
+
+15
+00:00:56.043 --> 00:01:00.978
+A função len, de length, comprimento, diz quantos caracteres a string tem.
+
+16
+00:01:01.428 --> 00:01:03.088
+Python tem seis.
+
+17
+00:01:03.538 --> 00:01:08.925
+Repare: o tamanho é seis, mas o último índice é cinco, porque começamos do zero.
+
+18
+00:01:09.375 --> 00:01:13.299
+Se você tentar acessar o índice seis, dá IndexError.

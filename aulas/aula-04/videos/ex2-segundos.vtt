@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.934
+Agora: leia uma quantidade de segundos e mostre em minutos e segundos.
+
+2
+00:00:05.384 --> 00:00:10.272
+Por exemplo, cento e vinte e cinco segundos são dois minutos e cinco segundos.
+
+3
+00:00:10.722 --> 00:00:12.580
+Lembra do exemplo de horas?
+
+4
+00:00:13.030 --> 00:00:14.539
+É a mesma ideia.
+
+5
+00:00:14.989 --> 00:00:16.312
+Pause e tente.
+
+6
+00:00:17.662 --> 00:00:20.635
+Divisão inteira por sessenta dá os minutos.
+
+7
+00:00:21.085 --> 00:00:24.904
+O resto da divisão por sessenta dá os segundos que sobraram.
+
+8
+00:00:25.354 --> 00:00:27.711
+E uma f-string monta a resposta.
+
+9
+00:00:28.161 --> 00:00:33.978
+Essa dupla, divisão inteira e resto, resolve muitos problemas de conversão de unidades.

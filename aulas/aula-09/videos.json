@@ -1,0 +1,83 @@
+{
+ "videos": [
+  {
+   "id": "01-por-que",
+   "titulo": "Por que criar funções?",
+   "duracao": 61,
+   "mp4": "01-por-que.mp4",
+   "vtt": "01-por-que.vtt",
+   "poster": "slides/01-por-que-01.png",
+   "slides": [
+    "slides/01-por-que-01.png",
+    "slides/01-por-que-02.png",
+    "slides/01-por-que-03.png"
+   ]
+  },
+  {
+   "id": "02-parametros",
+   "titulo": "Parâmetros: entregando informações",
+   "duracao": 71,
+   "mp4": "02-parametros.mp4",
+   "vtt": "02-parametros.vtt",
+   "poster": "slides/02-parametros-01.png",
+   "slides": [
+    "slides/02-parametros-01.png",
+    "slides/02-parametros-02.png",
+    "slides/02-parametros-03.png",
+    "slides/02-parametros-04.png"
+   ]
+  },
+  {
+   "id": "03-return",
+   "titulo": "return: devolvendo resultados",
+   "duracao": 83,
+   "mp4": "03-return.mp4",
+   "vtt": "03-return.vtt",
+   "poster": "slides/03-return-01.png",
+   "slides": [
+    "slides/03-return-01.png",
+    "slides/03-return-02.png",
+    "slides/03-return-03.png",
+    "slides/03-return-04.png"
+   ]
+  },
+  {
+   "id": "04-boas-praticas",
+   "titulo": "Boas práticas com funções",
+   "duracao": 77,
+   "mp4": "04-boas-praticas.mp4",
+   "vtt": "04-boas-praticas.vtt",
+   "poster": "slides/04-boas-praticas-01.png",
+   "slides": [
+    "slides/04-boas-praticas-01.png",
+    "slides/04-boas-praticas-02.png",
+    "slides/04-boas-praticas-03.png",
+    "slides/04-boas-praticas-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-par",
+   "titulo": "Exercício resolvido: é par?",
+   "duracao": 19,
+   "mp4": "ex1-par.mp4",
+   "vtt": "ex1-par.vtt",
+   "poster": "slides/ex1-par-01.png",
+   "slides": [
+    "slides/ex1-par-01.png"
+   ]
+  },
+  {
+   "id": "ex2-desconto",
+   "titulo": "Exercício resolvido: preço com desconto",
+   "duracao": 18,
+   "mp4": "ex2-desconto.mp4",
+   "vtt": "ex2-desconto.vtt",
+   "poster": "slides/ex2-desconto-01.png",
+   "slides": [
+    "slides/ex2-desconto-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.334
+Adicionar é um append de um dicionário.
+
+2
+00:00:02.784 --> 00:00:09.007
+Buscar percorre a agenda e compara os nomes em minúsculas, para que ana e Ana sejam a mesma pessoa.
+
+3
+00:00:09.457 --> 00:00:12.255
+Se encontrar, devolve o contato na hora.
+
+4
+00:00:12.705 --> 00:00:15.700
+Se o laço terminar sem achar, devolve None.
+
+5
+00:00:17.050 --> 00:00:22.483
+Listar ordena os contatos pelo nome, com sorted e lambda, e junta as linhas com barra n.
+
+6
+00:00:22.933 --> 00:00:25.488
+Se a agenda estiver vazia, avisa.
+
+7
+00:00:25.938 --> 00:00:32.938
+E remover reaproveita a função buscar: se não achar, devolve falso; se achar, remove e devolve verdadeiro.
+
+8
+00:00:33.388 --> 00:00:37.835
+Funções usando funções: é assim que programas grandes são construídos.
+
+9
+00:00:39.185 --> 00:00:40.799
+Por fim, o menu.
+
+10
+00:00:41.249 --> 00:00:46.067
+Um while True que mostra as opções, lê a escolha e chama a função certa.
+
+11
+00:00:46.517 --> 00:00:48.502
+A opção zero encerra com break.
+
+12
+00:00:48.952 --> 00:00:55.512
+Na aba Pratique, você vai construir cada função separadamente, com testes, e depois juntar tudo no menu.
+
+13
+00:00:55.962 --> 00:00:57.285
+Bom trabalho!

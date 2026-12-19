@@ -1,0 +1,69 @@
+{
+ "videos": [
+  {
+   "id": "01-excecoes",
+   "titulo": "O que é uma exceção",
+   "duracao": 63,
+   "mp4": "01-excecoes.mp4",
+   "vtt": "01-excecoes.vtt",
+   "poster": "slides/01-excecoes-01.png",
+   "slides": [
+    "slides/01-excecoes-01.png",
+    "slides/01-excecoes-02.png",
+    "slides/01-excecoes-03.png"
+   ]
+  },
+  {
+   "id": "02-try-except",
+   "titulo": "try e except",
+   "duracao": 78,
+   "mp4": "02-try-except.mp4",
+   "vtt": "02-try-except.vtt",
+   "poster": "slides/02-try-except-01.png",
+   "slides": [
+    "slides/02-try-except-01.png",
+    "slides/02-try-except-02.png",
+    "slides/02-try-except-03.png",
+    "slides/02-try-except-04.png"
+   ]
+  },
+  {
+   "id": "03-else-finally",
+   "titulo": "else, finally e a mensagem do erro",
+   "duracao": 74,
+   "mp4": "03-else-finally.mp4",
+   "vtt": "03-else-finally.vtt",
+   "poster": "slides/03-else-finally-01.png",
+   "slides": [
+    "slides/03-else-finally-01.png",
+    "slides/03-else-finally-02.png",
+    "slides/03-else-finally-03.png",
+    "slides/03-else-finally-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-ler-int",
+   "titulo": "Exercício resolvido: função ler_inteiro",
+   "duracao": 19,
+   "mp4": "ex1-ler-int.mp4",
+   "vtt": "ex1-ler-int.vtt",
+   "poster": "slides/ex1-ler-int-01.png",
+   "slides": [
+    "slides/ex1-ler-int-01.png"
+   ]
+  },
+  {
+   "id": "ex2-divisao",
+   "titulo": "Exercício resolvido: divisão segura",
+   "duracao": 15,
+   "mp4": "ex2-divisao.mp4",
+   "vtt": "ex2-divisao.vtt",
+   "poster": "slides/ex2-divisao-01.png",
+   "slides": [
+    "slides/ex2-divisao-01.png"
+   ]
+  }
+ ]
+}

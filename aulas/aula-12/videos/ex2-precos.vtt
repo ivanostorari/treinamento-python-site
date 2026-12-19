@@ -1,0 +1,9 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.947
+Aplique dez por cento de aumento em todos os preços de um dicionário.
+
+2
+00:00:04.397 --> 00:00:12.188
+Compreensão de dicionário: a chave continua a mesma, e o valor vira valor vezes um vírgula um, arredondado com round para duas casas.

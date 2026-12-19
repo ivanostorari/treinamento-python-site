@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:04.432
+Esta é uma das aulas mais avançadas do curso.
+
+3
+00:00:04.882 --> 00:00:08.969
+Vamos aprender a fazer o programa trabalhar em várias coisas ao mesmo tempo.
+
+4
+00:00:09.419 --> 00:00:12.333
+Calma, que com uma boa analogia fica tudo claro.
+
+5
+00:00:13.683 --> 00:00:15.889
+Imagine que você está cozinhando.
+
+6
+00:00:16.339 --> 00:00:21.563
+Do jeito sequencial, você coloca a água para ferver e fica parado olhando até ferver.
+
+7
+00:00:22.013 --> 00:00:24.103
+Só depois corta os legumes.
+
+8
+00:00:24.553 --> 00:00:28.814
+Do jeito concorrente, enquanto a água ferve, você corta os legumes.
+
+9
+00:00:29.264 --> 00:00:33.153
+Você continua sendo uma pessoa só, mas aproveita o tempo de espera.
+
+10
+00:00:33.603 --> 00:00:35.240
+Isso é concorrência.
+
+11
+00:00:36.590 --> 00:00:38.959
+Existem dois tipos de tarefa lenta.
+
+12
+00:00:39.409 --> 00:00:47.083
+As de entrada e saída, ou I O, em que o programa fica esperando: baixar uma página, consultar uma API, ler um arquivo.
+
+13
+00:00:47.533 --> 00:00:51.422
+E as de CPU, em que o processador está calculando sem parar.
+
+14
+00:00:51.872 --> 00:00:55.367
+Threads e asyncio ajudam muito nas tarefas de espera.
+
+15
+00:00:55.817 --> 00:01:00.031
+Para cálculo pesado, existe outra ferramenta, que veremos no final.
+
+16
+00:01:01.381 --> 00:01:02.693
+Veja o problema.
+
+17
+00:01:03.143 --> 00:01:07.218
+Uma função simula baixar uma página, que leva um segundo de espera.
+
+18
+00:01:07.668 --> 00:01:15.772
+Baixando cinco páginas uma depois da outra, o programa leva cinco segundos, e passou quase todo esse tempo parado, esperando a rede.

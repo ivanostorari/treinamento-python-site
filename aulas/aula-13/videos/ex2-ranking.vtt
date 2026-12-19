@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.438
+Monte o ranking dos três primeiros.
+
+2
+00:00:02.888 --> 00:00:05.698
+Pego os pares nome e pontos com items.
+
+3
+00:00:06.148 --> 00:00:09.944
+Ordeno pela posição um, os pontos, de forma decrescente.
+
+4
+00:00:10.394 --> 00:00:12.484
+Fatio os três primeiros.
+
+5
+00:00:12.934 --> 00:00:15.279
+E mostro numerado com enumerate.
+
+6
+00:00:15.729 --> 00:00:18.783
+Em uma linha de ordenação, um ranking completo.

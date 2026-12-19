@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.107
+O seaborn é construído sobre o matplotlib e faz gráficos estatísticos com muito menos código.
+
+2
+00:00:06.557 --> 00:00:10.040
+Você passa o DataFrame e os nomes das colunas.
+
+3
+00:00:10.490 --> 00:00:15.633
+Boxplot compara a distribuição do preço por bairro, com os outliers da aula passada.
+
+4
+00:00:16.083 --> 00:00:20.379
+Histplot com hue separa as cores por bairro, e kde desenha a curva suavizada.
+
+5
+00:00:20.829 --> 00:00:23.592
+Scatterplot colore os pontos por grupo.
+
+6
+00:00:24.042 --> 00:00:28.105
+E heatmap desenha a matriz de correlação com os números escritos.
+
+7
+00:00:29.455 --> 00:00:31.533
+E algumas boas práticas.
+
+8
+00:00:31.983 --> 00:00:37.881
+Um título que diz a conclusão, como Loja B passou a A em abril, é muito melhor do que só vendas.
+
+9
+00:00:38.331 --> 00:00:43.672
+Em barras, o eixo começa sempre no zero, senão a diferença parece maior do que é.
+
+10
+00:00:44.122 --> 00:00:50.008
+Use poucas cores, e com significado: destaque o que importa e deixe o resto em cinza.
+
+11
+00:00:50.458 --> 00:00:52.258
+Tire tudo o que não ajuda.
+
+12
+00:00:52.708 --> 00:00:56.075
+E escolha paletas amigáveis para quem tem daltonismo.
+
+13
+00:00:57.424 --> 00:00:58.620
+Fechando.
+
+14
+00:00:59.070 --> 00:01:01.125
+A pergunta escolhe o gráfico.
+
+15
+00:01:01.575 --> 00:01:06.242
+Fig e ax com subplots, e os métodos plot, bar, hist e scatter.
+
+16
+00:01:06.692 --> 00:01:09.177
+Título, rótulos e legenda sempre.
+
+17
+00:01:09.627 --> 00:01:11.322
+Savefig para salvar.
+
+18
+00:01:11.772 --> 00:01:15.081
+E o seaborn para gráficos estatísticos rápidos.
+
+19
+00:01:15.531 --> 00:01:20.744
+Na próxima aula, gráficos interativos, que você pode passar o mouse e dar zoom.
+
+20
+00:01:21.194 --> 00:01:22.332
+Até lá!

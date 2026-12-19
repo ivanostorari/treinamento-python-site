@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.180
+O ranking dos dois clientes que mais compraram, direto em SQL.
+
+2
+00:00:04.630 --> 00:00:11.154
+Junto as tabelas, agrupo por nome, somo os valores, ordeno do maior para o menor, e LIMIT dois corta o resultado.
+
+3
+00:00:11.604 --> 00:00:16.957
+Com read sql, o resultado já chega como DataFrame, pronto para um gráfico.

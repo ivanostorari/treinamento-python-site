@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.200
+Olá, e bem-vindo ao bloco quatro, onde o seu código começa a ficar com cara de código de verdade!
+
+2
+00:00:06.650 --> 00:00:10.760
+Até agora, quando algo dava errado, o programa simplesmente quebrava.
+
+3
+00:00:11.210 --> 00:00:15.378
+Hoje você vai aprender a prever os problemas e reagir a eles com elegância.
+
+4
+00:00:16.728 --> 00:00:18.156
+Olha este programa.
+
+5
+00:00:18.606 --> 00:00:22.576
+Ele pede a idade, mas o usuário digita trinta por extenso.
+
+6
+00:00:23.026 --> 00:00:26.741
+O int não consegue converter, e o programa quebra com um ValueError.
+
+7
+00:00:27.191 --> 00:00:29.525
+Esse relatório se chama traceback.
+
+8
+00:00:29.975 --> 00:00:34.851
+Leia de baixo para cima: a última linha diz o tipo do erro e a mensagem.
+
+9
+00:00:35.301 --> 00:00:38.041
+As linhas de cima mostram onde aconteceu.
+
+10
+00:00:39.391 --> 00:00:44.314
+Em Python, esses erros que acontecem durante a execução se chamam exceções.
+
+11
+00:00:44.764 --> 00:00:51.648
+Você já encontrou várias: ValueError, TypeError, ZeroDivisionError, KeyError e IndexError.
+
+12
+00:00:52.098 --> 00:00:57.764
+E hoje vamos conhecer mais uma, FileNotFoundError, que aparece quando um arquivo não existe.
+
+13
+00:00:58.214 --> 00:01:01.894
+Cada uma tem um nome, e é por esse nome que vamos tratá-las.

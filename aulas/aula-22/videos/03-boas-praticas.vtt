@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.324
+O que testar?
+
+2
+00:00:01.774 --> 00:00:03.747
+Primeiro, o caso comum.
+
+3
+00:00:04.197 --> 00:00:11.279
+Depois, os limites, que é onde moram os bugs: zero, lista vazia, um item só, números negativos.
+
+4
+00:00:11.729 --> 00:00:13.517
+E os erros esperados.
+
+5
+00:00:13.967 --> 00:00:19.052
+E uma boa regra: cada teste confere um comportamento, com um nome que explica qual.
+
+6
+00:00:20.402 --> 00:00:25.174
+Existe uma técnica chamada TDD, desenvolvimento guiado por testes.
+
+7
+00:00:25.624 --> 00:00:28.109
+Você escreve o teste antes do código.
+
+8
+00:00:28.559 --> 00:00:30.683
+Ele falha, fica vermelho.
+
+9
+00:00:31.133 --> 00:00:35.220
+Aí você escreve o mínimo de código para ele passar, fica verde.
+
+10
+00:00:35.670 --> 00:00:40.058
+Depois melhora o código com segurança, porque o teste garante que nada quebrou.
+
+11
+00:00:40.508 --> 00:00:42.958
+Vermelho, verde, refatorar.
+
+12
+00:00:43.408 --> 00:00:47.054
+É exatamente o que você fez na aba Pratique o curso inteiro!

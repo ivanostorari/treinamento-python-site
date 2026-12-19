@@ -1,0 +1,67 @@
+{
+ "videos": [
+  {
+   "id": "01-heranca",
+   "titulo": "Herança",
+   "duracao": 65,
+   "mp4": "01-heranca.mp4",
+   "vtt": "01-heranca.vtt",
+   "poster": "slides/01-heranca-01.png",
+   "slides": [
+    "slides/01-heranca-01.png",
+    "slides/01-heranca-02.png",
+    "slides/01-heranca-03.png"
+   ]
+  },
+  {
+   "id": "02-super",
+   "titulo": "super() e sobrescrita",
+   "duracao": 41,
+   "mp4": "02-super.mp4",
+   "vtt": "02-super.vtt",
+   "poster": "slides/02-super-01.png",
+   "slides": [
+    "slides/02-super-01.png",
+    "slides/02-super-02.png"
+   ]
+  },
+  {
+   "id": "03-polimorfismo",
+   "titulo": "Polimorfismo",
+   "duracao": 59,
+   "mp4": "03-polimorfismo.mp4",
+   "vtt": "03-polimorfismo.vtt",
+   "poster": "slides/03-polimorfismo-01.png",
+   "slides": [
+    "slides/03-polimorfismo-01.png",
+    "slides/03-polimorfismo-02.png",
+    "slides/03-polimorfismo-03.png"
+   ]
+  },
+  {
+   "id": "04-abstratas",
+   "titulo": "Classes abstratas",
+   "duracao": 55,
+   "mp4": "04-abstratas.mp4",
+   "vtt": "04-abstratas.vtt",
+   "poster": "slides/04-abstratas-01.png",
+   "slides": [
+    "slides/04-abstratas-01.png",
+    "slides/04-abstratas-02.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-formas",
+   "titulo": "Exercício resolvido: formas geométricas",
+   "duracao": 23,
+   "mp4": "ex1-formas.mp4",
+   "vtt": "ex1-formas.vtt",
+   "poster": "slides/ex1-formas-01.png",
+   "slides": [
+    "slides/ex1-formas-01.png"
+   ]
+  }
+ ]
+}

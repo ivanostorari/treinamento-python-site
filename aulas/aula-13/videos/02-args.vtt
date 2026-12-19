@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+E se você não sabe quantos argumentos a função vai receber?
+
+2
+00:00:04.130 --> 00:00:06.673
+Coloque um asterisco antes do parâmetro.
+
+3
+00:00:07.123 --> 00:00:10.258
+Todos os argumentos chegam juntos, numa tupla.
+
+4
+00:00:10.708 --> 00:00:15.456
+Assim, somar funciona com dois, quatro, ou quantos números você quiser.
+
+5
+00:00:15.906 --> 00:00:20.585
+O print funciona exatamente assim: você pode passar quantos valores quiser.
+
+6
+00:00:21.935 --> 00:00:28.216
+Com dois asteriscos, a função recebe quantos argumentos nomeados quiser, e eles chegam como um dicionário.
+
+7
+00:00:28.666 --> 00:00:31.359
+Aqui, nome e cidade viram chaves.
+
+8
+00:00:31.809 --> 00:00:38.938
+O nome comum para esses parâmetros é args e kwargs, de keyword arguments, mas o que importa mesmo são os asteriscos.
+
+9
+00:00:40.288 --> 00:00:44.015
+Os asteriscos também funcionam ao contrário, na hora de chamar.
+
+10
+00:00:44.465 --> 00:00:49.062
+Um asterisco antes de uma lista espalha os itens como argumentos separados.
+
+11
+00:00:49.512 --> 00:00:54.377
+Dois asteriscos antes de um dicionário espalham os pares como argumentos nomeados.
+
+12
+00:00:54.827 --> 00:00:57.915
+Muito útil quando os dados já estão numa coleção.

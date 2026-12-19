@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.344
+Métodos são funções definidas dentro da classe.
+
+2
+00:00:03.794 --> 00:00:08.693
+Todo método recebe self primeiro, e através dele acessa os atributos.
+
+3
+00:00:09.143 --> 00:00:11.233
+Depositar soma o valor no saldo.
+
+4
+00:00:11.683 --> 00:00:17.674
+Sacar confere se há saldo suficiente: se não houver, devolve falso e não mexe em nada.
+
+5
+00:00:18.124 --> 00:00:21.073
+Se houver, desconta e devolve verdadeiro.
+
+6
+00:00:22.422 --> 00:00:25.743
+Na hora de usar, você chama c ponto depositar cem.
+
+7
+00:00:26.193 --> 00:00:31.394
+Repare que você não passa o self: o Python passa sozinho o objeto que está antes do ponto.
+
+8
+00:00:31.844 --> 00:00:37.185
+Por isso a definição tem dois parâmetros, self e valor, mas a chamada só tem um.
+
+9
+00:00:38.535 --> 00:00:43.678
+Existe também o atributo de classe, definido direto na classe, fora do init.
+
+10
+00:00:44.128 --> 00:00:46.833
+Ele é compartilhado por todos os objetos.
+
+11
+00:00:47.283 --> 00:00:50.731
+É útil para constantes da classe, como o nome do banco.
+
+12
+00:00:51.181 --> 00:00:54.978
+Já os atributos com self são individuais de cada objeto.

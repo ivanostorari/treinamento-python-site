@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.679
+O decorador arroba property transforma um método em algo que se lê como atributo.
+
+2
+00:00:05.129 --> 00:00:09.517
+Guardo o valor em sublinhado saldo, e a propriedade saldo devolve ele.
+
+3
+00:00:09.967 --> 00:00:15.366
+Quem usa escreve c ponto saldo, sem parênteses, como se fosse um atributo comum.
+
+4
+00:00:15.816 --> 00:00:19.508
+E, como não criei um jeito de alterar, tentar atribuir dá erro.
+
+5
+00:00:19.958 --> 00:00:22.152
+O saldo virou somente leitura.
+
+6
+00:00:23.502 --> 00:00:26.614
+E se eu quiser permitir a alteração, mas com regras?
+
+7
+00:00:27.064 --> 00:00:29.316
+Uso arroba preço ponto setter.
+
+8
+00:00:29.766 --> 00:00:37.429
+Agora, toda vez que alguém escreve produto ponto preço igual a alguma coisa, o Python chama esse método, que valida antes de guardar.
+
+9
+00:00:37.879 --> 00:00:43.231
+Repare no truque: até no init eu escrevo self ponto preço, e não sublinhado preço.
+
+10
+00:00:43.681 --> 00:00:46.908
+Assim a validação vale desde a criação do objeto.
+
+11
+00:00:47.358 --> 00:00:51.457
+Isso é exatamente o get e set das propriedades do C sharp.
+
+12
+00:00:52.807 --> 00:00:55.570
+Uma propriedade também pode ser calculada.
+
+13
+00:00:56.020 --> 00:01:02.219
+A área do retângulo não precisa ser guardada: ela é calculada toda vez que alguém lê r ponto área.
+
+14
+00:01:02.669 --> 00:01:05.909
+Se a largura mudar, a área já vem atualizada.

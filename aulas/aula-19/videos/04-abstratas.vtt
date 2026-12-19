@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.840
+Às vezes a classe mãe é só um contrato: toda forma tem área, mas não existe uma forma genérica.
+
+2
+00:00:06.290 --> 00:00:09.959
+Para isso, o módulo abc tem as classes abstratas.
+
+3
+00:00:10.409 --> 00:00:14.437
+Herde de ABC e marque o método com arroba abstract method.
+
+4
+00:00:14.887 --> 00:00:20.530
+Agora ninguém consegue criar uma Forma diretamente, e toda filha é obrigada a implementar área.
+
+5
+00:00:20.980 --> 00:00:24.904
+É o equivalente a uma classe abstrata ou interface do C sharp.
+
+6
+00:00:26.254 --> 00:00:27.392
+Fechando.
+
+7
+00:00:27.842 --> 00:00:30.732
+Herança deixa a filha aproveitar tudo da mãe.
+
+8
+00:00:31.182 --> 00:00:32.645
+Super chama a mãe.
+
+9
+00:00:33.095 --> 00:00:35.522
+Sobrescrever é redefinir um método.
+
+10
+00:00:35.972 --> 00:00:40.465
+Polimorfismo é a mesma chamada funcionando para objetos diferentes.
+
+11
+00:00:40.915 --> 00:00:43.899
+E classes abstratas definem contratos.
+
+12
+00:00:44.349 --> 00:00:48.528
+Uma dica final: prefira heranças curtas, com um ou dois níveis.
+
+13
+00:00:48.978 --> 00:00:52.148
+Hierarquias muito profundas ficam difíceis de entender.
+
+14
+00:00:52.598 --> 00:00:54.072
+Até a próxima!

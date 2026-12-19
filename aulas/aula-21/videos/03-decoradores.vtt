@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.981
+Para entender decoradores, primeiro uma ideia: em Python, funções são objetos.
+
+2
+00:00:05.431 --> 00:00:12.873
+Você pode guardar uma função numa variável, passar como argumento para outra função, e até devolver uma função de dentro de outra.
+
+3
+00:00:13.323 --> 00:00:17.317
+Você já fez isso quando passou key igual a len para o sorted.
+
+4
+00:00:18.666 --> 00:00:25.644
+Um decorador é uma função que recebe uma função e devolve outra, que embrulha a original com um comportamento extra.
+
+5
+00:00:26.094 --> 00:00:34.511
+Anunciar cria a função embrulho, que imprime uma mensagem, chama a original com os mesmos argumentos, imprime pronto e devolve o resultado.
+
+6
+00:00:34.961 --> 00:00:40.824
+O arroba anunciar em cima do somar é só um atalho para somar igual a anunciar de somar.
+
+7
+00:00:41.274 --> 00:00:45.942
+Você já usou decoradores: arroba property e arroba dataclass!
+
+8
+00:00:47.291 --> 00:00:51.367
+Um exemplo real: um decorador que mede quanto tempo uma função leva.
+
+9
+00:00:51.817 --> 00:00:59.526
+Basta colocar arroba cronometrar em qualquer função, e ela passa a mostrar seu tempo de execução, sem você mexer no código dela.
+
+10
+00:00:59.976 --> 00:01:05.177
+O arroba wraps, do functools, preserva o nome e a documentação da função original.
+
+11
+00:01:05.627 --> 00:01:07.984
+Use sempre nos seus decoradores.
+
+12
+00:01:09.334 --> 00:01:10.448
+Fechando.
+
+13
+00:01:10.898 --> 00:01:13.150
+O for usa iter e next por dentro.
+
+14
+00:01:13.600 --> 00:01:18.477
+Yield cria geradores, que produzem um valor por vez e economizam memória.
+
+15
+00:01:18.927 --> 00:01:22.561
+A expressão geradora é a versão com parênteses da compreensão.
+
+16
+00:01:23.011 --> 00:01:26.865
+E decoradores embrulham funções com comportamentos extras.
+
+17
+00:01:27.315 --> 00:01:32.052
+Na próxima aula, a última de conteúdo do bloco: testes com pytest.
+
+18
+00:01:32.502 --> 00:01:33.640
+Até lá!

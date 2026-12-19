@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.397
+Um clássico de entrevista: conferir se os parênteses, colchetes e chaves de um texto estão balanceados.
+
+2
+00:00:06.847 --> 00:00:09.030
+Cada vez que abre, empilho.
+
+3
+00:00:09.480 --> 00:00:12.951
+Cada vez que fecha, desempilho e confiro se combina.
+
+4
+00:00:13.401 --> 00:00:17.917
+Se a pilha estiver vazia quando fecha, ou o par não combinar, está errado.
+
+5
+00:00:18.367 --> 00:00:21.212
+No final, a pilha precisa estar vazia.
+
+6
+00:00:21.662 --> 00:00:25.714
+É exatamente o que o Python faz para avisar um parêntese que faltou.

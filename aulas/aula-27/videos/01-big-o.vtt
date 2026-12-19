@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.894
+Olá!
+
+2
+00:00:01.344 --> 00:00:04.386
+Esta é a última aula de conteúdo da trilha Python.
+
+3
+00:00:04.836 --> 00:00:11.500
+Vamos falar de algoritmos e estruturas de dados, o assunto que aparece em toda entrevista de emprego para programação.
+
+4
+00:00:11.950 --> 00:00:15.712
+Sem fórmulas complicadas: só a intuição que você precisa.
+
+5
+00:00:17.061 --> 00:00:21.276
+A notação Big O descreve como o tempo cresce quando os dados crescem.
+
+6
+00:00:21.726 --> 00:00:27.740
+O de um é constante: pegar o primeiro item de uma lista leva o mesmo tempo com dez ou com um milhão de itens.
+
+7
+00:00:28.190 --> 00:00:33.670
+O de n é linear: percorrer a lista uma vez, então o dobro de dados dá o dobro de tempo.
+
+8
+00:00:34.120 --> 00:00:39.344
+O de n ao quadrado é um for dentro de outro: o dobro de dados dá quatro vezes o tempo.
+
+9
+00:00:39.794 --> 00:00:44.566
+E o de log n, que é o mais mágico, é dividir o problema ao meio a cada passo.
+
+10
+00:00:45.916 --> 00:00:48.482
+Um exemplo que muda programas reais.
+
+11
+00:00:48.932 --> 00:00:53.970
+Perguntar se um número está numa lista obriga o Python a olhar item por item: é O de n.
+
+12
+00:00:54.420 --> 00:01:01.769
+Num conjunto, o set, a resposta é praticamente imediata, O de um, porque ele usa uma tabela de espalhamento, como o dicionário.
+
+13
+00:01:02.219 --> 00:01:05.853
+Se você faz muitas buscas do tipo in, converta para set.
+
+14
+00:01:06.303 --> 00:01:09.798
+Esse único truque já salvou muitos programas lentos.

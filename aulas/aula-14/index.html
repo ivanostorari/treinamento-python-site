@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 14: Erros e exceções (try/except)</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 4. Código de verdade · Aula 14</p>
+<h1>Erros e exceções (try/except)</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 7 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Ler um traceback e identificar o tipo de erro</li><li>Tratar exceções com try, except, else e finally</li><li>Capturar exceções específicas</li><li>Lançar suas próprias exceções com raise</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-14-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-14-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Exceções são erros durante a execução; leia o traceback de baixo para cima.</li><li>try: código arriscado; except Tipo: o que fazer se aquele erro acontecer.</li><li>Capture exceções específicas; evite except sem tipo.</li><li>except Tipo as e guarda a mensagem; else roda se não houve erro; finally roda sempre.</li><li>raise ValueError(&quot;mensagem&quot;) lança uma exceção para quem chamou tratar.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>except: genérico escondendo um NameError</code></td><td>Capture só os tipos esperados, como ValueError.</td></tr><tr><td><code>Código depois do erro dentro do try não roda</code></td><td>Ao ocorrer a exceção, o resto do try é pulado.</td></tr><tr><td><code>UnboundLocalError depois do try</code></td><td>A variável não foi criada porque deu erro. Use else ou defina antes.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://wiki.python.org.br/ExerciciosArquivos" target="_blank" rel="noopener">Python Brasil: Exercícios com Arquivos</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 14, "videos": [{"id": "01-excecoes", "titulo": "O que é uma exceção", "duracao": 63, "mp4": "videos/01-excecoes.mp4", "vtt": "videos/01-excecoes.vtt", "poster": "videos/slides/01-excecoes-01.png", "slides": ["videos/slides/01-excecoes-01.png", "videos/slides/01-excecoes-02.png", "videos/slides/01-excecoes-03.png"]}, {"id": "02-try-except", "titulo": "try e except", "duracao": 78, "mp4": "videos/02-try-except.mp4", "vtt": "videos/02-try-except.vtt", "poster": "videos/slides/02-try-except-01.png", "slides": ["videos/slides/02-try-except-01.png", "videos/slides/02-try-except-02.png", "videos/slides/02-try-except-03.png", "videos/slides/02-try-except-04.png"]}, {"id": "03-else-finally", "titulo": "else, finally e a mensagem do erro", "duracao": 74, "mp4": "videos/03-else-finally.mp4", "vtt": "videos/03-else-finally.vtt", "poster": "videos/slides/03-else-finally-01.png", "slides": ["videos/slides/03-else-finally-01.png", "videos/slides/03-else-finally-02.png", "videos/slides/03-else-finally-03.png", "videos/slides/03-else-finally-04.png"]}], "videos_exercicios": [{"id": "ex1-ler-int", "titulo": "Exercício resolvido: função ler_inteiro", "duracao": 19, "mp4": "videos/ex1-ler-int.mp4", "vtt": "videos/ex1-ler-int.vtt", "poster": "videos/slides/ex1-ler-int-01.png", "slides": ["videos/slides/ex1-ler-int-01.png"]}, {"id": "ex2-divisao", "titulo": "Exercício resolvido: divisão segura", "duracao": 15, "mp4": "videos/ex2-divisao.mp4", "vtt": "videos/ex2-divisao.vtt", "poster": "videos/slides/ex2-divisao-01.png", "slides": ["videos/slides/ex2-divisao-01.png"]}], "exercicios": [{"id": "idade", "titulo": "Idade com tratamento", "enunciado": "Leia a idade. Se não for um número inteiro, mostre <code>Valor inválido<\/code>; senão, <code>Ano que vem: X<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["30"]}, {"descricao": "30", "verificacao": "linhas[-1] == 'Ano que vem: 31'", "entradas": ["30"]}, {"descricao": "trinta", "verificacao": "linhas[-1] == 'Valor inválido'", "falha": "Use try/except ValueError.", "entradas": ["trinta"]}], "dicas": ["Coloque o int(input()) dentro do try.", "except ValueError:", "except ValueError:\n    print(\"Valor inválido\")"], "solucao": "try:\n    idade = int(input())\n    print(f\"Ano que vem: {idade + 1}\")\nexcept ValueError:\n    print(\"Valor inválido\")\n"}, {"id": "ler-inteiro", "titulo": "Entrada à prova de erros", "enunciado": "Crie <code>ler_inteiro()<\/code> que lê até receber um inteiro válido (mostrando <code>Tente de novo<\/code> a cada erro) e devolve o número. Depois mostre o dobro do valor lido.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["abc", "2.5", "7"]}, {"descricao": "abc, 2.5, 7 → 14", "verificacao": "saida.count('Tente de novo') == 2 and linhas[-1] == '14'", "entradas": ["abc", "2.5", "7"]}, {"descricao": "5 → 10", "verificacao": "linhas[-1] == '10'", "entradas": ["5"]}], "dicas": ["while True com try dentro.", "return int(input()) sai quando dá certo.", "Veja o exercício resolvido em vídeo."], "solucao": "def ler_inteiro():\n    while True:\n        try:\n            return int(input())\n        except ValueError:\n            print(\"Tente de novo\")\n\nprint(ler_inteiro() * 2)\n"}, {"id": "dividir", "titulo": "Divisão segura", "enunciado": "Crie <code>dividir(a, b)<\/code> que devolve a / b, ou <code>None<\/code> se b for zero (use try/except).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "10/2", "verificacao": "ns['dividir'](10, 2) == 5"}, {"descricao": "1/0", "verificacao": "ns['dividir'](1, 0) is None"}, {"descricao": "Usa try", "verificacao": "'try' in codigo and 'ZeroDivisionError' in codigo"}], "dicas": ["try: return a / b", "except ZeroDivisionError: return None", "Veja o exercício resolvido."], "solucao": "def dividir(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return None\n"}, {"id": "dois-erros", "titulo": "Dois tipos de erro", "enunciado": "Leia A e B (inteiros) e mostre A // B. Se não forem inteiros, <code>Digite inteiros<\/code>; se B for 0, <code>B não pode ser zero<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["7", "2"]}, {"descricao": "7, 2", "verificacao": "linhas[-1] == '3'", "entradas": ["7", "2"]}, {"descricao": "x, 2", "verificacao": "linhas[-1] == 'Digite inteiros'", "entradas": ["x", "2"]}, {"descricao": "7, 0", "verificacao": "linhas[-1] == 'B não pode ser zero'", "entradas": ["7", "0"]}], "dicas": ["Dois except, um para cada tipo.", "ValueError e ZeroDivisionError.", "except ZeroDivisionError:\n    print(\"B não pode ser zero\")"], "solucao": "try:\n    a = int(input())\n    b = int(input())\n    print(a // b)\nexcept ValueError:\n    print(\"Digite inteiros\")\nexcept ZeroDivisionError:\n    print(\"B não pode ser zero\")\n"}, {"id": "sacar", "titulo": "Lançando exceções", "enunciado": "Crie <code>sacar(saldo, valor)<\/code> que devolve o novo saldo, ou lança <code>ValueError(\"Saldo insuficiente\")<\/code> se o valor for maior que o saldo, e <code>ValueError(\"Valor inválido\")<\/code> se o valor for ≤ 0.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "100 - 30 = 70", "verificacao": "ns['sacar'](100, 30) == 70"}, {"descricao": "Saldo insuficiente", "verificacao": "_lanca(ns['sacar'], 100, 500) == 'Saldo insuficiente'", "falha": "Use raise ValueError(\"Saldo insuficiente\")."}, {"descricao": "Valor inválido", "verificacao": "_lanca(ns['sacar'], 100, -5) == 'Valor inválido'"}], "dicas": ["Use raise ValueError(\"mensagem\").", "Teste primeiro valor <= 0, depois valor > saldo.", "if valor > saldo:\n        raise ValueError(\"Saldo insuficiente\")"], "solucao": "def sacar(saldo, valor):\n    if valor <= 0:\n        raise ValueError(\"Valor inválido\")\n    if valor > saldo:\n        raise ValueError(\"Saldo insuficiente\")\n    return saldo - valor\n"}, {"id": "finally", "titulo": "else e finally", "enunciado": "Leia um valor decimal. Se for válido, mostre <code>Dobro: X<\/code> (no else); se não, <code>Inválido<\/code>. Em qualquer caso, mostre <code>Fim<\/code> no final (no finally).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["2.5"]}, {"descricao": "2.5", "verificacao": "linhas[-2:] == ['Dobro: 5.0', 'Fim']", "entradas": ["2.5"]}, {"descricao": "abc", "verificacao": "linhas[-2:] == ['Inválido', 'Fim']", "entradas": ["abc"]}, {"descricao": "Usa else e finally", "verificacao": "'else:' in codigo and 'finally:' in codigo"}], "dicas": ["Estrutura: try / except / else / finally.", "O print do dobro fica no else.", "finally:\n    print(\"Fim\")"], "solucao": "try:\n    v = float(input())\nexcept ValueError:\n    print(\"Inválido\")\nelse:\n    print(f\"Dobro: {v * 2}\")\nfinally:\n    print(\"Fim\")\n"}, {"id": "media-segura", "titulo": "Desafio: média de valores válidos", "enunciado": "Crie <code>media_valida(textos)<\/code> que recebe uma lista de textos, ignora os que não são números e devolve a média dos válidos (ou 0 se nenhum for válido).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mistura", "verificacao": "ns['media_valida'](['8', 'abc', '6', '']) == 7"}, {"descricao": "Nenhum válido", "verificacao": "ns['media_valida'](['x', 'y']) == 0"}, {"descricao": "Decimais", "verificacao": "ns['media_valida'](['7.5', '8.5']) == 8"}], "dicas": ["Tente converter cada texto com float dentro de try.", "No except, use pass para ignorar.", "No fim: sum(nums) / len(nums) if nums else 0"], "solucao": "def media_valida(textos):\n    nums = []\n    for t in textos:\n        try:\n            nums.append(float(t))\n        except ValueError:\n            pass\n    return sum(nums) / len(nums) if nums else 0\n"}], "resumo": {"pontos": ["Exceções são erros durante a execução; leia o traceback de baixo para cima.", "try: código arriscado; except Tipo: o que fazer se aquele erro acontecer.", "Capture exceções específicas; evite except sem tipo.", "except Tipo as e guarda a mensagem; else roda se não houve erro; finally roda sempre.", "raise ValueError(\"mensagem\") lança uma exceção para quem chamou tratar."], "erros_comuns": [["except: genérico escondendo um NameError", "Capture só os tipos esperados, como ValueError."], ["Código depois do erro dentro do try não roda", "Ao ocorrer a exceção, o resto do try é pulado."], ["UnboundLocalError depois do try", "A variável não foi criada porque deu erro. Use else ou defina antes."]], "quiz": [{"pergunta": "Que exceção int('abc') lança?", "opcoes": ["TypeError", "ValueError", "KeyError"], "correta": 1}, {"pergunta": "Quando o finally roda?", "opcoes": ["Só sem erro", "Só com erro", "Sempre"], "correta": 2}, {"pergunta": "Para que serve raise?", "opcoes": ["Ignorar erros", "Lançar uma exceção", "Repetir o try"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

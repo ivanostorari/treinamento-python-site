@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.705
+Parabéns por concluir o bloco quatro!
+
+2
+00:00:03.155 --> 00:00:10.945
+Agora você vai construir algo útil de verdade: um controle de gastos que não esquece nada quando o programa fecha, porque salva tudo num arquivo.
+
+3
+00:00:12.295 --> 00:00:18.983
+O menu tem três opções: registrar um gasto, ver um resumo por categoria e exportar uma planilha CSV.
+
+4
+00:00:19.433 --> 00:00:22.776
+Cada gasto tem descrição, categoria e valor.
+
+5
+00:00:23.226 --> 00:00:26.419
+E tudo fica salvo num arquivo gastos ponto json.
+
+6
+00:00:26.869 --> 00:00:29.133
+Fechou o programa e abriu de novo?
+
+7
+00:00:29.583 --> 00:00:31.650
+Os gastos continuam lá.
+
+8
+00:00:33.000 --> 00:00:36.390
+Repare que esse projeto junta tudo do bloco quatro.
+
+9
+00:00:36.840 --> 00:00:38.988
+JSON para salvar e carregar.
+
+10
+00:00:39.438 --> 00:00:44.000
+Try except para tratar um valor digitado errado e o arquivo que ainda não existe.
+
+11
+00:00:44.450 --> 00:00:48.223
+O padrão do dicionário de contagem para somar por categoria.
+
+12
+00:00:48.673 --> 00:00:52.365
+E o módulo csv para exportar uma planilha que abre no Excel.

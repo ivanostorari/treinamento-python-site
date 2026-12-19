@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.448
+As strings têm funções próprias, chamadas métodos.
+
+2
+00:00:03.898 --> 00:00:07.834
+Para usar, coloque um ponto depois do texto e o nome do método.
+
+3
+00:00:08.284 --> 00:00:10.501
+Upper deixa tudo em maiúsculas.
+
+4
+00:00:10.951 --> 00:00:13.146
+Lower, tudo em minúsculas.
+
+5
+00:00:13.596 --> 00:00:17.497
+E title coloca a primeira letra de cada palavra em maiúscula.
+
+6
+00:00:17.947 --> 00:00:20.129
+Ótimo para padronizar nomes.
+
+7
+00:00:21.479 --> 00:00:24.475
+Usuários adoram digitar espaços sem querer.
+
+8
+00:00:24.925 --> 00:00:28.547
+O strip remove os espaços do começo e do fim do texto.
+
+9
+00:00:28.997 --> 00:00:33.304
+É muito comum usar input ponto strip, para limpar a entrada logo de cara.
+
+10
+00:00:34.654 --> 00:00:36.698
+Mais três muito úteis.
+
+11
+00:00:37.148 --> 00:00:40.712
+Replace troca um pedaço por outro: Java vira Python.
+
+12
+00:00:41.162 --> 00:00:43.879
+Count conta quantas vezes algo aparece.
+
+13
+00:00:44.329 --> 00:00:48.752
+E find diz em que posição algo começa, ou menos um se não encontrar.
+
+14
+00:00:50.102 --> 00:00:53.434
+E alguns métodos respondem verdadeiro ou falso.
+
+15
+00:00:53.884 --> 00:00:57.239
+Startswith e endswith verificam o começo e o fim.
+
+16
+00:00:57.689 --> 00:01:00.232
+Isdigit verifica se só tem números.
+
+17
+00:01:00.682 --> 00:01:05.744
+E o operador in, que vimos na aula passada, verifica se algo está dentro do texto.
+
+18
+00:01:06.194 --> 00:01:08.574
+Perfeitos para usar dentro de um if.

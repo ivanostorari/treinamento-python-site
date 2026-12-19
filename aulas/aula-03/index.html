@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 3: Variáveis e tipos (int, float, str, bool)</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 1. Primeiros passos · Aula 3</p>
+<h1>Variáveis e tipos (int, float, str, bool)</h1>
+<p class="sub">6 vídeos · cerca de 8 minutos · 7 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Criar e alterar variáveis</li><li>Escolher bons nomes de variáveis</li><li>Conhecer os tipos int, float, str e bool</li><li>Usar type() e f-strings para mostrar valores</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-03-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-03-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Variável é um nome que guarda um valor. O = quer dizer guarde (atribuição).</li><li>O valor pode mudar; pontos = pontos + 5 e pontos += 5 atualizam a variável.</li><li>Nomes: letras, números e _, sem começar com número; use snake_case e nomes que explicam.</li><li>Tipos básicos: int (inteiro), float (decimal com ponto), str (texto) e bool (True/False).</li><li>type(valor) mostra o tipo.</li><li>f-string: f&quot;{nome} tem {idade} anos&quot;; use {valor:.2f} para duas casas decimais.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>NameError: name &#x27;nome&#x27; is not defined</code></td><td>Usou a variável antes de criar, ou escreveu o nome diferente.</td></tr><tr><td><code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></td><td>Juntou texto com número usando +. Use f-string.</td></tr><tr><td><code>SyntaxError em 2nota = 7</code></td><td>Nome de variável não pode começar com número.</td></tr><tr><td><code>print(&quot;idade&quot;) mostra a palavra idade</code></td><td>Tire as aspas para mostrar o valor da variável.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://wiki.python.org.br/EstruturaSequencial" target="_blank" rel="noopener">Python Brasil: Estrutura Sequencial</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 3, "videos": [{"id": "01-o-que-e-variavel", "titulo": "O que é uma variável", "duracao": 78, "mp4": "videos/01-o-que-e-variavel.mp4", "vtt": "videos/01-o-que-e-variavel.vtt", "poster": "videos/slides/01-o-que-e-variavel-01.png", "slides": ["videos/slides/01-o-que-e-variavel-01.png", "videos/slides/01-o-que-e-variavel-02.png", "videos/slides/01-o-que-e-variavel-03.png", "videos/slides/01-o-que-e-variavel-04.png"]}, {"id": "02-alterando", "titulo": "Alterando o valor de uma variável", "duracao": 75, "mp4": "videos/02-alterando.mp4", "vtt": "videos/02-alterando.vtt", "poster": "videos/slides/02-alterando-01.png", "slides": ["videos/slides/02-alterando-01.png", "videos/slides/02-alterando-02.png", "videos/slides/02-alterando-03.png", "videos/slides/02-alterando-04.png"]}, {"id": "03-nomes", "titulo": "Bons nomes de variáveis", "duracao": 70, "mp4": "videos/03-nomes.mp4", "vtt": "videos/03-nomes.vtt", "poster": "videos/slides/03-nomes-01.png", "slides": ["videos/slides/03-nomes-01.png", "videos/slides/03-nomes-02.png", "videos/slides/03-nomes-03.png"]}, {"id": "04-tipos", "titulo": "Os quatro tipos básicos", "duracao": 90, "mp4": "videos/04-tipos.mp4", "vtt": "videos/04-tipos.vtt", "poster": "videos/slides/04-tipos-01.png", "slides": ["videos/slides/04-tipos-01.png", "videos/slides/04-tipos-02.png", "videos/slides/04-tipos-03.png", "videos/slides/04-tipos-04.png", "videos/slides/04-tipos-05.png"]}, {"id": "05-misturando-tipos", "titulo": "Misturando tipos e f-strings", "duracao": 58, "mp4": "videos/05-misturando-tipos.mp4", "vtt": "videos/05-misturando-tipos.vtt", "poster": "videos/slides/05-misturando-tipos-01.png", "slides": ["videos/slides/05-misturando-tipos-01.png", "videos/slides/05-misturando-tipos-02.png", "videos/slides/05-misturando-tipos-03.png"]}, {"id": "06-imc", "titulo": "Na prática: calculando o IMC", "duracao": 97, "mp4": "videos/06-imc.mp4", "vtt": "videos/06-imc.vtt", "poster": "videos/slides/06-imc-01.png", "slides": ["videos/slides/06-imc-01.png", "videos/slides/06-imc-02.png", "videos/slides/06-imc-03.png", "videos/slides/06-imc-04.png", "videos/slides/06-imc-05.png"]}], "videos_exercicios": [{"id": "ex1-troca", "titulo": "Exercício resolvido: placar", "duracao": 22, "mp4": "videos/ex1-troca.mp4", "vtt": "videos/ex1-troca.vtt", "poster": "videos/slides/ex1-troca-01.png", "slides": ["videos/slides/ex1-troca-01.png"]}, {"id": "ex2-compra", "titulo": "Exercício resolvido: total da compra", "duracao": 32, "mp4": "videos/ex2-compra.mp4", "vtt": "videos/ex2-compra.vtt", "poster": "videos/slides/ex2-compra-01.png", "slides": ["videos/slides/ex2-compra-01.png", "videos/slides/ex2-compra-02.png"]}], "exercicios": [{"id": "primeira-variavel", "titulo": "Sua primeira variável", "enunciado": "Crie uma variável <code>cidade<\/code> com o texto <code>Recife<\/code> e mostre o valor dela com print.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra Recife", "verificacao": "linhas == ['Recife']"}, {"descricao": "Usa a variável cidade", "verificacao": "ns.get('cidade') == 'Recife' and 'print(cidade)' in codigo.replace(' ', '')", "falha": "Crie a variável cidade e use print(cidade), sem aspas."}], "dicas": ["Use: nome = valor", "Texto vai entre aspas na criação, mas não no print.", "cidade = \"Recife\"\nprint(cidade)"], "solucao": "cidade = \"Recife\"\nprint(cidade)\n"}, {"id": "atualizar", "titulo": "Atualizando o valor", "enunciado": "A variável <code>pontos<\/code> começa com 10. Some 15 usando <code>+=<\/code> e mostre o valor final.", "codigo_inicial": "pontos = 10\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra 25", "verificacao": "linhas == ['25']"}, {"descricao": "Usa +=", "verificacao": "'+=' in codigo", "falha": "Use o atalho +=."}], "dicas": ["pontos += 15 soma 15 ao valor atual.", "Depois mostre com print(pontos).", "pontos += 15\nprint(pontos)"], "solucao": "pontos = 10\npontos += 15\nprint(pontos)\n"}, {"id": "tipos", "titulo": "Qual é o tipo?", "enunciado": "Mostre, um por linha, o tipo de <code>7<\/code>, <code>7.0<\/code>, <code>\"7\"<\/code> e <code>True<\/code> usando <code>type()<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra os quatro tipos na ordem", "verificacao": "linhas == [\"<class 'int'>\", \"<class 'float'>\", \"<class 'str'>\", \"<class 'bool'>\"]", "falha": "A ordem é: int, float, str, bool."}], "dicas": ["Use print(type(valor)) para cada um.", "O \"7\" entre aspas é texto.", "print(type(7))\nprint(type(7.0))\nprint(type(\"7\"))\nprint(type(True))"], "solucao": "print(type(7))\nprint(type(7.0))\nprint(type(\"7\"))\nprint(type(True))\n"}, {"id": "fstring", "titulo": "Apresentação com f-string", "enunciado": "Crie <code>nome = \"Ana\"<\/code> e <code>idade = 30<\/code> e mostre <code>Ana tem 30 anos<\/code> usando uma f-string.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra Ana tem 30 anos", "verificacao": "linhas == ['Ana tem 30 anos']"}, {"descricao": "Usa f-string", "verificacao": "'f\"' in codigo or \"f'\" in codigo", "falha": "Coloque f antes das aspas."}, {"descricao": "Usa as variáveis", "verificacao": "ns.get('nome') == 'Ana' and ns.get('idade') == 30"}], "dicas": ["Coloque a letra f antes das aspas.", "Variáveis vão entre chaves: {nome}", "print(f\"{nome} tem {idade} anos\")"], "solucao": "nome = \"Ana\"\nidade = 30\nprint(f\"{nome} tem {idade} anos\")\n"}, {"id": "media", "titulo": "Média de duas notas", "enunciado": "Com <code>nota1 = 8<\/code> e <code>nota2 = 7<\/code>, calcule a média numa variável <code>media<\/code> e mostre <code>Média: 7.5<\/code>.", "codigo_inicial": "nota1 = 8\nnota2 = 7\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra Média: 7.5", "verificacao": "linhas == ['Média: 7.5']"}, {"descricao": "A variável media vale 7.5", "verificacao": "ns.get('media') == 7.5", "falha": "Use parênteses: (nota1 + nota2) / 2"}], "dicas": ["A média é a soma dividida por 2.", "Use parênteses para somar antes de dividir.", "media = (nota1 + nota2) / 2\nprint(f\"Média: {media}\")"], "solucao": "nota1 = 8\nnota2 = 7\nmedia = (nota1 + nota2) / 2\nprint(f\"Média: {media}\")\n"}, {"id": "dinheiro", "titulo": "Duas casas decimais", "enunciado": "Com <code>preco = 19.9<\/code> e <code>qtd = 3<\/code>, mostre <code>Total: R$ 59.70<\/code>.", "codigo_inicial": "preco = 19.9\nqtd = 3\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra Total: R$ 59.70", "verificacao": "linhas == ['Total: R$ 59.70']", "falha": "Use :.2f para duas casas decimais."}], "dicas": ["Multiplique preco por qtd.", "Dentro das chaves, use :.2f no final.", "print(f\"Total: R$ {preco * qtd:.2f}\")"], "solucao": "preco = 19.9\nqtd = 3\nprint(f\"Total: R$ {preco * qtd:.2f}\")\n"}, {"id": "troca", "titulo": "Desafio: troque os valores", "enunciado": "Troque os valores de <code>a<\/code> e <code>b<\/code> para que <code>a<\/code> fique com 2 e <code>b<\/code> com 1. Não escreva os números 1 e 2 de novo: use uma variável auxiliar. Depois mostre <code>a=2 b=1<\/code>.", "codigo_inicial": "a = 1\nb = 2\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra a=2 b=1", "verificacao": "linhas == ['a=2 b=1']"}, {"descricao": "Não reescreveu os números", "verificacao": "codigo.count('1') == 1 and codigo.count('2') == 1", "falha": "Não digite 1 ou 2 de novo: use uma variável auxiliar."}], "dicas": ["Se você fizer a = b, perde o valor antigo de a.", "Guarde a numa variável aux antes.", "aux = a\na = b\nb = aux"], "solucao": "a = 1\nb = 2\naux = a\na = b\nb = aux\nprint(f\"a={a} b={b}\")\n"}], "resumo": {"pontos": ["Variável é um nome que guarda um valor. O = quer dizer guarde (atribuição).", "O valor pode mudar; pontos = pontos + 5 e pontos += 5 atualizam a variável.", "Nomes: letras, números e _, sem começar com número; use snake_case e nomes que explicam.", "Tipos básicos: int (inteiro), float (decimal com ponto), str (texto) e bool (True/False).", "type(valor) mostra o tipo.", "f-string: f\"{nome} tem {idade} anos\"; use {valor:.2f} para duas casas decimais."], "erros_comuns": [["NameError: name 'nome' is not defined", "Usou a variável antes de criar, ou escreveu o nome diferente."], ["TypeError: can only concatenate str (not \"int\") to str", "Juntou texto com número usando +. Use f-string."], ["SyntaxError em 2nota = 7", "Nome de variável não pode começar com número."], ["print(\"idade\") mostra a palavra idade", "Tire as aspas para mostrar o valor da variável."]], "quiz": [{"pergunta": "Depois de x = 5 e x = x + 2, quanto vale x?", "opcoes": ["5", "7", "Dá erro"], "correta": 1}, {"pergunta": "Qual é o tipo de 3.0?", "opcoes": ["int", "float", "str"], "correta": 1}, {"pergunta": "Qual nome de variável é válido?", "opcoes": ["nota-final", "2nota", "nota_final"], "correta": 2}, {"pergunta": "O que f\"{2 * 3}\" produz?", "opcoes": ["{2 * 3}", "6", "2 * 3"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

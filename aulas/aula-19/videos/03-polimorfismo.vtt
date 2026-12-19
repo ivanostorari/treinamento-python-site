@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.651
+Polimorfismo é uma palavra grande para uma ideia simples: a mesma chamada produz comportamentos diferentes, dependendo do objeto.
+
+2
+00:00:08.101 --> 00:00:12.478
+No laço, eu chamo bicho ponto falar, sem me preocupar com qual animal é.
+
+3
+00:00:12.928 --> 00:00:15.238
+O cachorro late, o gato mia.
+
+4
+00:00:15.688 --> 00:00:20.100
+O código que usa os objetos fica simples e não precisa de um monte de if.
+
+5
+00:00:21.450 --> 00:00:28.846
+Em Python, existe ainda o chamado duck typing, a tipagem do pato: se anda como pato e grasna como pato, então é um pato.
+
+6
+00:00:29.296 --> 00:00:35.298
+Ou seja, qualquer objeto que tenha um método falar funciona naquele laço, mesmo sem herdar de Animal.
+
+7
+00:00:35.748 --> 00:00:41.065
+Essa flexibilidade é bem diferente do C sharp, onde você precisaria de uma interface.
+
+8
+00:00:42.415 --> 00:00:46.328
+Para perguntar se um objeto é de uma classe, use isinstance.
+
+9
+00:00:46.778 --> 00:00:51.271
+Repare que o Rex é um Cachorro e também é um Animal, por causa da herança.
+
+10
+00:00:51.721 --> 00:00:57.514
+Use isinstance com moderação: quase sempre o polimorfismo resolve melhor do que perguntar o tipo.

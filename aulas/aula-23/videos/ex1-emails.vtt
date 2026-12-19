@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.148
+Vamos extrair e-mails de um texto.
+
+2
+00:00:02.598 --> 00:00:08.728
+O padrão: um ou mais caracteres de nome, que podem ser letras, dígitos, ponto, mais ou hífen.
+
+3
+00:00:09.178 --> 00:00:10.594
+Depois a arroba.
+
+4
+00:00:11.044 --> 00:00:16.629
+Depois o domínio, um ponto, e o final, que pode ter mais pontos, como ponto com ponto br.
+
+5
+00:00:17.079 --> 00:00:19.366
+Findall devolve todos de uma vez.

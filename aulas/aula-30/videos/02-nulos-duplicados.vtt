@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.656
+No pandas, um valor ausente aparece como NaN, que quer dizer não é um número.
+
+2
+00:00:05.106 --> 00:00:11.944
+Isna devolve uma máscara de verdadeiros onde falta valor, e somando, você sabe quantos nulos tem cada coluna.
+
+3
+00:00:12.394 --> 00:00:14.995
+A média vezes cem dá o percentual.
+
+4
+00:00:15.445 --> 00:00:19.496
+Uma coluna com noventa por cento de nulos talvez nem valha a pena usar.
+
+5
+00:00:20.846 --> 00:00:23.784
+Existem duas saídas: preencher ou remover.
+
+6
+00:00:24.234 --> 00:00:30.526
+Fillna preenche: a idade pode receber a mediana, que é menos afetada por valores extremos do que a média.
+
+7
+00:00:30.976 --> 00:00:33.484
+Um texto pode receber desconhecido.
+
+8
+00:00:33.934 --> 00:00:38.183
+Dropna remove as linhas com nulo, e subset diz em quais colunas olhar.
+
+9
+00:00:38.633 --> 00:00:43.544
+A escolha depende do problema: remover perde informação, e preencher pode distorcer.
+
+10
+00:00:43.994 --> 00:00:46.165
+Sempre anote o que você decidiu.
+
+11
+00:00:47.515 --> 00:00:52.531
+Duplicated marca as linhas que são cópia de uma anterior, e drop duplicates remove.
+
+12
+00:00:52.981 --> 00:01:00.318
+Com subset, você define o que conta como repetido: por exemplo, o mesmo id, mesmo que outras colunas sejam diferentes.
+
+13
+00:01:00.768 --> 00:01:03.369
+Keep first mantém a primeira ocorrência.

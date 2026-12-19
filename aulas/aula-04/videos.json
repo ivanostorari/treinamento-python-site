@@ -1,0 +1,99 @@
+{
+ "videos": [
+  {
+   "id": "01-input",
+   "titulo": "Conversando com o usuário: input",
+   "duracao": 74,
+   "mp4": "01-input.mp4",
+   "vtt": "01-input.vtt",
+   "poster": "slides/01-input-01.png",
+   "slides": [
+    "slides/01-input-01.png",
+    "slides/01-input-02.png",
+    "slides/01-input-03.png",
+    "slides/01-input-04.png"
+   ]
+  },
+  {
+   "id": "02-input-texto",
+   "titulo": "O input sempre devolve texto",
+   "duracao": 89,
+   "mp4": "02-input-texto.mp4",
+   "vtt": "02-input-texto.vtt",
+   "poster": "slides/02-input-texto-01.png",
+   "slides": [
+    "slides/02-input-texto-01.png",
+    "slides/02-input-texto-02.png",
+    "slides/02-input-texto-03.png",
+    "slides/02-input-texto-04.png",
+    "slides/02-input-texto-05.png"
+   ]
+  },
+  {
+   "id": "03-operadores",
+   "titulo": "Operadores aritméticos",
+   "duracao": 83,
+   "mp4": "03-operadores.mp4",
+   "vtt": "03-operadores.vtt",
+   "poster": "slides/03-operadores-01.png",
+   "slides": [
+    "slides/03-operadores-01.png",
+    "slides/03-operadores-02.png",
+    "slides/03-operadores-03.png",
+    "slides/03-operadores-04.png"
+   ]
+  },
+  {
+   "id": "04-precedencia",
+   "titulo": "A ordem das operações",
+   "duracao": 55,
+   "mp4": "04-precedencia.mp4",
+   "vtt": "04-precedencia.vtt",
+   "poster": "slides/04-precedencia-01.png",
+   "slides": [
+    "slides/04-precedencia-01.png",
+    "slides/04-precedencia-02.png",
+    "slides/04-precedencia-03.png"
+   ]
+  },
+  {
+   "id": "05-programa",
+   "titulo": "Programa completo: conversor de temperatura",
+   "duracao": 83,
+   "mp4": "05-programa.mp4",
+   "vtt": "05-programa.vtt",
+   "poster": "slides/05-programa-01.png",
+   "slides": [
+    "slides/05-programa-01.png",
+    "slides/05-programa-02.png",
+    "slides/05-programa-03.png",
+    "slides/05-programa-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-dobro",
+   "titulo": "Exercício resolvido: dobro e metade",
+   "duracao": 18,
+   "mp4": "ex1-dobro.mp4",
+   "vtt": "ex1-dobro.vtt",
+   "poster": "slides/ex1-dobro-01.png",
+   "slides": [
+    "slides/ex1-dobro-01.png"
+   ]
+  },
+  {
+   "id": "ex2-segundos",
+   "titulo": "Exercício resolvido: segundos em minutos",
+   "duracao": 35,
+   "mp4": "ex2-segundos.mp4",
+   "vtt": "ex2-segundos.vtt",
+   "poster": "slides/ex2-segundos-01.png",
+   "slides": [
+    "slides/ex2-segundos-01.png",
+    "slides/ex2-segundos-02.png"
+   ]
+  }
+ ]
+}

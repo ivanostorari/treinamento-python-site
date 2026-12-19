@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.461
+Qual é o segundo maior valor da lista?
+
+2
+00:00:02.911 --> 00:00:06.592
+Cuidado com os repetidos: o nove aparece duas vezes.
+
+3
+00:00:07.042 --> 00:00:14.135
+Uso set para remover os repetidos, que é assunto da próxima aula, ordeno de forma decrescente, e pego o índice um.
+
+4
+00:00:14.585 --> 00:00:16.385
+O resultado é sete.

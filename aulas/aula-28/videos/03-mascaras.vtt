@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.981
+Uma comparação num array devolve um array de verdadeiros e falsos, chamado máscara.
+
+2
+00:00:05.431 --> 00:00:11.700
+E usando a máscara dentro dos colchetes, você filtra: só as notas maiores ou iguais a sete.
+
+3
+00:00:12.150 --> 00:00:16.097
+Somar a máscara conta os verdadeiros, porque verdadeiro vale um.
+
+4
+00:00:16.547 --> 00:00:21.888
+E np where escolhe entre dois valores conforme a condição, como um if para o array inteiro.
+
+5
+00:00:22.338 --> 00:00:25.484
+Isso é filtragem de dados, a base do pandas.
+
+6
+00:00:26.834 --> 00:00:28.611
+E as estatísticas.
+
+7
+00:00:29.061 --> 00:00:34.819
+Aqui simulo mil alturas com distribuição normal, média cento e setenta e desvio dez.
+
+8
+00:00:35.269 --> 00:00:44.847
+Média, mediana, desvio padrão, mínimo, máximo, e os percentis vinte e cinco, cinquenta e setenta e cinco, que você vai ver no boxplot.
+
+9
+00:00:45.297 --> 00:00:46.946
+Tudo em uma linha cada.
+
+10
+00:00:48.296 --> 00:00:49.457
+Fechando.
+
+11
+00:00:49.907 --> 00:00:52.716
+Arrays são rápidos porque guardam um tipo só.
+
+12
+00:00:53.166 --> 00:00:55.547
+Vetorização faz contas sem for.
+
+13
+00:00:55.997 --> 00:00:59.410
+Shape e reshape dão forma, e axis escolhe a direção.
+
+14
+00:00:59.860 --> 00:01:01.462
+Máscaras filtram.
+
+15
+00:01:01.912 --> 00:01:04.234
+E as estatísticas saem em uma linha.
+
+16
+00:01:04.684 --> 00:01:11.511
+Na próxima aula, o pandas, que é o NumPy com nomes de colunas, e a ferramenta mais usada da ciência de dados.
+
+17
+00:01:11.961 --> 00:01:13.110
+Até lá!

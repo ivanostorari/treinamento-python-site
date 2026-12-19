@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.906
+Olá!
+
+2
+00:00:01.356 --> 00:00:04.421
+Bem-vindo ao bloco seis, Python avançado.
+
+3
+00:00:04.871 --> 00:00:10.989
+Vamos começar com duas coisas que aparecem em todo sistema de verdade: datas e padrões de texto.
+
+4
+00:00:11.439 --> 00:00:16.188
+E depois um passeio por módulos da biblioteca padrão que vão te poupar muito trabalho.
+
+5
+00:00:17.537 --> 00:00:23.377
+Na prática, datas chegam como texto: de um formulário, de um arquivo CSV, de uma API.
+
+6
+00:00:23.827 --> 00:00:34.172
+O strptime converte texto em data, usando um formato: por cento d é o dia, por cento m o mês, por cento Y o ano com quatro dígitos, por cento H e por cento M hora e minuto.
+
+7
+00:00:34.622 --> 00:00:38.685
+E o strftime faz o contrário: formata a data como texto.
+
+8
+00:00:39.135 --> 00:00:45.172
+Um jeito de lembrar: strptime com p de parse, ler, e strftime com f de format.
+
+9
+00:00:46.522 --> 00:00:49.123
+O timedelta representa uma duração.
+
+10
+00:00:49.573 --> 00:00:56.028
+Somando trinta dias a trinta de janeiro, o Python já sabe que fevereiro é curto e cai em primeiro de março.
+
+11
+00:00:56.478 --> 00:01:01.865
+Subtraindo duas datas, você recebe um timedelta, e ponto days dá o número de dias.
+
+12
+00:01:02.315 --> 00:01:06.425
+E weekday diz o dia da semana, onde zero é segunda-feira.
+
+13
+00:01:07.775 --> 00:01:12.825
+E quando seu sistema atende pessoas em lugares diferentes, use fusos horários.
+
+14
+00:01:13.275 --> 00:01:19.115
+O módulo zoneinfo conhece todos os fusos do mundo pelo nome, como América barra São Paulo.
+
+15
+00:01:19.565 --> 00:01:23.071
+O astimezone converte a mesma hora para outro fuso.

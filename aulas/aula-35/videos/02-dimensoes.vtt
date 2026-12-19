@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.775
+Barras agrupadas por loja com barmode group.
+
+2
+00:00:03.225 --> 00:00:12.559
+E na dispersão, você mostra quatro informações de uma vez: área no eixo x, preço no y, bairro pela cor, e quantidade de quartos pelo tamanho do ponto.
+
+3
+00:00:13.009 --> 00:00:17.108
+Hover data acrescenta o endereço na caixinha que aparece com o mouse.
+
+4
+00:00:17.558 --> 00:00:22.051
+E trendline desenha uma reta de tendência, um spoiler da aula de regressão.
+
+5
+00:00:23.400 --> 00:00:29.147
+Facet col cria um gráfico pequeno para cada bairro, lado a lado, com a mesma escala, para comparar.
+
+6
+00:00:29.597 --> 00:00:33.858
+E animation frame anima o gráfico ao longo de uma coluna, como o ano.
+
+7
+00:00:34.308 --> 00:00:44.003
+Este exemplo é inspirado no famoso gráfico de Hans Rosling, mostrando a evolução da riqueza e da expectativa de vida dos países ao longo das décadas.
+
+8
+00:00:44.453 --> 00:00:47.599
+O plotly até traz esse conjunto de dados de exemplo.
+
+9
+00:00:48.949 --> 00:00:50.191
+E mapas.
+
+10
+00:00:50.641 --> 00:00:55.250
+O choropleth pinta cada região conforme um valor, por exemplo as vendas por estado.
+
+11
+00:00:55.700 --> 00:01:02.364
+Você precisa de um arquivo geo json com o contorno dos estados brasileiros, que é fácil de encontrar gratuitamente.
+
+12
+00:01:02.814 --> 00:01:05.705
+Mapas chamam muita atenção em apresentações.

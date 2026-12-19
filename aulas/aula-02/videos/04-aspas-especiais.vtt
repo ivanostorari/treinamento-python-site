@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.634
+Em Python, você pode usar aspas duplas ou aspas simples.
+
+2
+00:00:04.084 --> 00:00:05.965
+As duas funcionam igual.
+
+3
+00:00:06.415 --> 00:00:09.851
+A regra é: feche com o mesmo tipo de aspa que abriu.
+
+4
+00:00:10.301 --> 00:00:18.695
+E tem uma vantagem: se o seu texto tem um apóstrofo, como em copo d'água, use aspas duplas por fora, e o apóstrofo fica tranquilo lá dentro.
+
+5
+00:00:20.045 --> 00:00:22.855
+Existem alguns caracteres especiais.
+
+6
+00:00:23.305 --> 00:00:27.136
+O mais usado é a barra invertida seguida da letra n.
+
+7
+00:00:27.586 --> 00:00:29.815
+Ele significa: nova linha.
+
+8
+00:00:30.265 --> 00:00:33.121
+Com um único print, eu mostro duas linhas.
+
+9
+00:00:33.571 --> 00:00:38.273
+A barra invertida avisa ao Python que a próxima letra tem um significado especial.
+
+10
+00:00:39.623 --> 00:00:43.582
+Outro muito útil é a barra invertida com t, de tabulação.
+
+11
+00:00:44.032 --> 00:00:47.260
+Ela coloca um espaço grande, como a tecla Tab.
+
+12
+00:00:47.710 --> 00:00:51.402
+Serve para alinhar textos em colunas, como numa tabelinha.
+
+13
+00:00:52.752 --> 00:00:55.004
+E se o texto tiver várias linhas?
+
+14
+00:00:55.454 --> 00:00:58.902
+Você pode usar três aspas para abrir e três para fechar.
+
+15
+00:00:59.352 --> 00:01:04.530
+Tudo que estiver entre elas aparece exatamente como você escreveu, com as quebras de linha.
+
+16
+00:01:04.980 --> 00:01:06.664
+Perfeito para menus.

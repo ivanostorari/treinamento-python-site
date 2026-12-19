@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:04.537
+Com os dados limpos, chegou a hora das perguntas.
+
+3
+00:00:04.987 --> 00:00:07.018
+Quanto vendemos por categoria?
+
+4
+00:00:07.468 --> 00:00:09.384
+Qual cliente comprou mais?
+
+5
+00:00:09.834 --> 00:00:11.343
+Qual mês foi melhor?
+
+6
+00:00:11.793 --> 00:00:18.620
+Para responder, você vai usar três operações que formam o coração da análise de dados: filtrar, agrupar e juntar.
+
+7
+00:00:19.970 --> 00:00:23.198
+Filtrar é usar uma máscara, como você viu no NumPy.
+
+8
+00:00:23.648 --> 00:00:30.137
+Para combinar condições, use o e comercial para e, a barra vertical para ou, e o til para não.
+
+9
+00:00:30.587 --> 00:00:37.391
+E atenção: cada condição precisa estar entre parênteses, senão o Python se confunde com a ordem das operações.
+
+10
+00:00:37.841 --> 00:00:42.415
+Isin confere se o valor está numa lista, muito mais limpo que vários ous.
+
+11
+00:00:43.765 --> 00:00:50.429
+Uma alternativa mais legível é o query, onde você escreve o filtro como texto, usando and e or normais.
+
+12
+00:00:50.879 --> 00:00:55.651
+E para usar uma variável do Python dentro da query, coloque arroba antes do nome.
+
+13
+00:00:56.101 --> 00:00:58.702
+Use o estilo que você achar mais claro.

@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.297
+Um gerador é uma função que usa yield em vez de return.
+
+2
+00:00:03.747 --> 00:00:09.088
+Quando o Python chega no yield, ele entrega o valor e pausa a função ali, guardando tudo.
+
+3
+00:00:09.538 --> 00:00:12.951
+No próximo pedido, a função continua de onde parou.
+
+4
+00:00:13.401 --> 00:00:19.798
+Repare como ficou curto, comparado com a classe do vídeo anterior: o mesmo comportamento em cinco linhas.
+
+5
+00:00:21.148 --> 00:00:23.122
+E por que usar geradores?
+
+6
+00:00:23.572 --> 00:00:28.053
+Porque eles são preguiçosos: só calculam o próximo valor quando alguém pede.
+
+7
+00:00:28.503 --> 00:00:32.253
+Uma lista com um bilhão de números ocuparia gigabytes de memória.
+
+8
+00:00:32.703 --> 00:00:35.861
+Um gerador de um bilhão de números ocupa quase nada.
+
+9
+00:00:36.311 --> 00:00:41.327
+Isso é essencial em ciência de dados, quando você lê um arquivo enorme linha por linha.
+
+10
+00:00:42.677 --> 00:00:50.212
+Existe também a expressão geradora, que é igualzinha à compreensão de lista, mas com parênteses no lugar dos colchetes.
+
+11
+00:00:50.662 --> 00:00:55.073
+Ela não cria a lista na memória: vai gerando os valores enquanto o sum consome.
+
+12
+00:00:55.523 --> 00:01:01.166
+Quando a expressão é o único argumento de uma função, você pode até omitir os parênteses extras.
+
+13
+00:01:02.516 --> 00:01:04.733
+E um gerador pode ser infinito.
+
+14
+00:01:05.183 --> 00:01:10.384
+Um while True com yield dentro não trava o programa, porque a função pausa a cada valor.
+
+15
+00:01:10.834 --> 00:01:13.598
+Cada next entrega o próximo identificador.
+
+16
+00:01:14.048 --> 00:01:17.519
+É assim que muitos sistemas geram números sequenciais.

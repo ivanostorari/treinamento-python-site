@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.669
+O asyncio é outra forma de concorrência, com uma única thread.
+
+2
+00:00:04.119 --> 00:00:12.385
+Uma função com async def é uma corrotina: ela pode pausar nos pontos marcados com await, deixando outras tarefas andarem enquanto espera.
+
+3
+00:00:12.835 --> 00:00:17.700
+O asyncio gather roda várias corrotinas juntas e espera todas terminarem.
+
+4
+00:00:18.150 --> 00:00:20.332
+E asyncio run inicia tudo.
+
+5
+00:00:20.782 --> 00:00:28.387
+Se você vem do C sharp, é exatamente o async e await que você já conhece, com o gather no papel do Task ponto WhenAll.
+
+6
+00:00:29.737 --> 00:00:31.327
+Algumas regras.
+
+7
+00:00:31.777 --> 00:00:35.144
+Await só pode ser usado dentro de uma função async.
+
+8
+00:00:35.594 --> 00:00:39.960
+Chamar uma corrotina sem await não executa nada: só cria o objeto.
+
+9
+00:00:40.410 --> 00:00:46.865
+Para internet, use bibliotecas assíncronas, como httpx ou aiohttp, porque o requests trava a thread.
+
+10
+00:00:47.315 --> 00:00:51.970
+E nunca use time sleep dentro de código assíncrono: use asyncio sleep.
+
+11
+00:00:53.320 --> 00:00:55.131
+Então, qual escolher?
+
+12
+00:00:55.581 --> 00:00:59.796
+Para algumas esperas, com código simples, use o ThreadPoolExecutor.
+
+13
+00:01:00.246 --> 00:01:07.223
+Para centenas ou milhares de conexões, como num servidor web ou num robô que consulta muitas APIs, use asyncio.
+
+14
+00:01:07.673 --> 00:01:15.382
+Para cálculo pesado, use o ProcessPoolExecutor, que usa vários processos e vários núcleos do processador, escapando do GIL.
+
+15
+00:01:15.832 --> 00:01:24.157
+E o conselho mais importante: comece com o código simples e sequencial, meça o tempo, e só use concorrência se realmente precisar.
+
+16
+00:01:25.507 --> 00:01:26.610
+Fechando.
+
+17
+00:01:27.060 --> 00:01:29.509
+Concorrência aproveita o tempo de espera.
+
+18
+00:01:29.959 --> 00:01:32.188
+Threads com o ThreadPoolExecutor.
+
+19
+00:01:32.638 --> 00:01:35.111
+Asyncio com async, await e gather.
+
+20
+00:01:35.561 --> 00:01:37.802
+Processos para cálculo pesado.
+
+21
+00:01:38.252 --> 00:01:40.609
+E sempre meça antes de otimizar.
+
+22
+00:01:41.059 --> 00:01:46.678
+Na aba Pratique, como o navegador tem limitações com threads, os exercícios focam na lógica.
+
+23
+00:01:47.128 --> 00:01:51.911
+Rode os exemplos de threads e asyncio no seu computador para sentir a diferença de tempo.
+
+24
+00:01:52.361 --> 00:01:53.859
+Até a próxima!

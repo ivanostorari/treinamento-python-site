@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.649
+Vamos fazer TDD.
+
+2
+00:00:02.099 --> 00:00:09.390
+Primeiro escrevo os testes: arara é palíndromo, Ame a ema também, ignorando espaços e maiúsculas, e python não é.
+
+3
+00:00:09.840 --> 00:00:12.800
+Rodando, falha, porque a função nem existe.
+
+4
+00:00:13.250 --> 00:00:19.253
+Agora escrevo a função: deixo tudo minúsculo, tiro os espaços, e comparo com o texto invertido.
+
+5
+00:00:19.703 --> 00:00:21.723
+Rodo de novo: verde!
+
+6
+00:00:22.173 --> 00:00:26.004
+Os testes definiram o comportamento antes do código existir.

@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.320
+Este é um exercício famoso em entrevistas de emprego.
+
+2
+00:00:03.770 --> 00:00:08.078
+Para os números de um a quinze: se for múltiplo de três, mostre Fizz.
+
+3
+00:00:08.528 --> 00:00:10.223
+De cinco, Buzz.
+
+4
+00:00:10.673 --> 00:00:13.250
+Dos dois ao mesmo tempo, FizzBuzz.
+
+5
+00:00:13.700 --> 00:00:15.593
+Senão, o próprio número.
+
+6
+00:00:16.043 --> 00:00:20.756
+O segredo é testar primeiro o caso mais restrito, múltiplo de quinze.
+
+7
+00:00:21.206 --> 00:00:23.911
+Lembra da regra da ordem nos ifs?

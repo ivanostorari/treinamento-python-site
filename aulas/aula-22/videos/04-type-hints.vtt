@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.344
+Na aula de boas práticas você viu as dicas de tipo.
+
+2
+00:00:03.794 --> 00:00:05.280
+Vamos aprofundar.
+
+3
+00:00:05.730 --> 00:00:09.306
+Você anota parâmetros, retornos e até variáveis.
+
+4
+00:00:09.756 --> 00:00:14.063
+A barra vertical quer dizer ou: buscar devolve um dicionário ou None.
+
+5
+00:00:14.513 --> 00:00:17.671
+Lembre-se: o Python não verifica isso ao rodar.
+
+6
+00:00:18.121 --> 00:00:21.197
+As anotações são para pessoas e ferramentas.
+
+7
+00:00:22.547 --> 00:00:25.461
+E a ferramenta que verifica os tipos é o mypy.
+
+8
+00:00:25.911 --> 00:00:30.346
+Ele lê o código, sem executar, e aponta onde você passou um tipo errado.
+
+9
+00:00:30.796 --> 00:00:34.686
+É como ter o compilador do C sharp avisando erros, mas no Python.
+
+10
+00:00:35.136 --> 00:00:41.010
+Testes com pytest e tipos com mypy: juntos, pegam a maioria dos bugs antes de chegar ao usuário.
+
+11
+00:00:42.360 --> 00:00:45.286
+Fechando a aula e o conteúdo do bloco cinco.
+
+12
+00:00:45.736 --> 00:00:47.687
+Assert garante condições.
+
+13
+00:00:48.137 --> 00:00:50.900
+O pytest organiza e roda os testes.
+
+14
+00:00:51.350 --> 00:00:55.262
+Raises testa erros, e parametrize testa vários casos.
+
+15
+00:00:55.712 --> 00:00:58.290
+E type hints com mypy pegam erros de tipo.
+
+16
+00:00:58.740 --> 00:01:04.719
+No projetinho do bloco, você vai construir um sistema de biblioteca com classes, e com testes.
+
+17
+00:01:05.169 --> 00:01:06.307
+Até lá!

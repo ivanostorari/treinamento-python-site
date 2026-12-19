@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-arquivos",
+   "titulo": "Automatizando arquivos e pastas",
+   "duracao": 89,
+   "mp4": "01-arquivos.mp4",
+   "vtt": "01-arquivos.vtt",
+   "poster": "slides/01-arquivos-01.png",
+   "slides": [
+    "slides/01-arquivos-01.png",
+    "slides/01-arquivos-02.png",
+    "slides/01-arquivos-03.png",
+    "slides/01-arquivos-04.png"
+   ]
+  },
+  {
+   "id": "02-argumentos",
+   "titulo": "Scripts com argumentos",
+   "duracao": 58,
+   "mp4": "02-argumentos.mp4",
+   "vtt": "02-argumentos.vtt",
+   "poster": "slides/02-argumentos-01.png",
+   "slides": [
+    "slides/02-argumentos-01.png",
+    "slides/02-argumentos-02.png",
+    "slides/02-argumentos-03.png"
+   ]
+  },
+  {
+   "id": "03-logging",
+   "titulo": "logging e agendamento",
+   "duracao": 71,
+   "mp4": "03-logging.mp4",
+   "vtt": "03-logging.vtt",
+   "poster": "slides/03-logging-01.png",
+   "slides": [
+    "slides/03-logging-01.png",
+    "slides/03-logging-02.png",
+    "slides/03-logging-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-backup",
+   "titulo": "Exercício resolvido: backup com data",
+   "duracao": 16,
+   "mp4": "ex1-backup.mp4",
+   "vtt": "ex1-backup.vtt",
+   "poster": "slides/ex1-backup-01.png",
+   "slides": [
+    "slides/ex1-backup-01.png"
+   ]
+  }
+ ]
+}

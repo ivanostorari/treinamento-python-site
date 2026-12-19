@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.974
+Agora um exercício de loja.
+
+2
+00:00:02.424 --> 00:00:06.743
+Um caderno custa doze e cinquenta, e a pessoa comprou quatro.
+
+3
+00:00:07.193 --> 00:00:12.940
+Queremos mostrar: quatro x Caderno igual a R$ cinquenta, com duas casas decimais.
+
+4
+00:00:13.390 --> 00:00:14.701
+Pause e tente.
+
+5
+00:00:16.051 --> 00:00:20.684
+Criei uma variável para cada informação: produto, preço e quantidade.
+
+6
+00:00:21.134 --> 00:00:25.313
+Calculei o total numa variável própria, o que deixa tudo mais claro.
+
+7
+00:00:25.763 --> 00:00:30.802
+E na f-string usei dois pontos ponto dois f para mostrar cinquenta ponto zero zero.

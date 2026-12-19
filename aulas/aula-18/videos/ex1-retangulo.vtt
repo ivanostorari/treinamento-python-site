@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.097
+Crie uma classe Retângulo com largura e altura, e métodos para área e perímetro.
+
+2
+00:00:05.547 --> 00:00:08.008
+No init, guardo as duas medidas.
+
+3
+00:00:08.458 --> 00:00:10.768
+A área é largura vezes altura.
+
+4
+00:00:11.218 --> 00:00:13.552
+O perímetro é duas vezes a soma.
+
+5
+00:00:14.002 --> 00:00:19.993
+Repare que os métodos não recebem as medidas por parâmetro: eles já estão no objeto, em self.

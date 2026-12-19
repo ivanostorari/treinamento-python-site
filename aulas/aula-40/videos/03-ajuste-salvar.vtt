@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.442
+Hiperparâmetros são as configurações do modelo que você escolhe antes de treinar, como o número de árvores e a profundidade.
+
+2
+00:00:07.892 --> 00:00:15.230
+O GridSearchCV testa todas as combinações de uma grade, cada uma com validação cruzada, e escolhe a melhor.
+
+3
+00:00:15.680 --> 00:00:24.375
+Repare no nome com dois sublinhados: modelo, dois sublinhados, n estimators quer dizer o parâmetro n estimators da etapa modelo do pipeline.
+
+4
+00:00:25.725 --> 00:00:28.442
+E para usar depois, salve com joblib dump.
+
+5
+00:00:28.892 --> 00:00:35.545
+Como o pipeline inclui o preparo, o arquivo leva tudo: imputação, padronização, one-hot e o modelo.
+
+6
+00:00:35.995 --> 00:00:42.438
+Outro programa, outro dia, carrega com joblib load e prevê direto de um DataFrame com os dados crus.
+
+7
+00:00:42.888 --> 00:00:48.322
+Daí, é um passo para colocar o modelo numa API com FastAPI, ou num painel com Streamlit.
+
+8
+00:00:49.671 --> 00:00:52.783
+E com isso, fechamos todo o conteúdo do curso.
+
+9
+00:00:53.233 --> 00:00:56.193
+Validação cruzada para notas confiáveis.
+
+10
+00:00:56.643 --> 00:00:59.314
+Pipelines para preparar sem vazamento.
+
+11
+00:00:59.764 --> 00:01:02.295
+GridSearchCV para ajustar.
+
+12
+00:01:02.745 --> 00:01:04.463
+E joblib para salvar.
+
+13
+00:01:04.913 --> 00:01:10.056
+Falta só o projeto final: um modelo de previsão de preço de imóveis, de ponta a ponta.
+
+14
+00:01:10.506 --> 00:01:14.291
+Você começou sem saber o que era uma variável e chegou até aqui.
+
+15
+00:01:14.741 --> 00:01:16.355
+Parabéns de verdade!

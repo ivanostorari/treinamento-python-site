@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.985
+Agora um carrinho de compras.
+
+2
+00:00:02.435 --> 00:00:06.406
+O atributo itens começa como uma lista vazia, criada no init.
+
+3
+00:00:06.856 --> 00:00:14.112
+Atenção: crie a lista dentro do init, e não como atributo de classe, senão todos os carrinhos dividiriam a mesma lista!
+
+4
+00:00:14.562 --> 00:00:19.125
+Adicionar coloca uma tupla de nome e preço, e total soma os preços.

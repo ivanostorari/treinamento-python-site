@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-ideia",
+   "titulo": "Por que concorrência",
+   "duracao": 77,
+   "mp4": "01-ideia.mp4",
+   "vtt": "01-ideia.vtt",
+   "poster": "slides/01-ideia-01.png",
+   "slides": [
+    "slides/01-ideia-01.png",
+    "slides/01-ideia-02.png",
+    "slides/01-ideia-03.png",
+    "slides/01-ideia-04.png"
+   ]
+  },
+  {
+   "id": "02-threads",
+   "titulo": "Threads",
+   "duracao": 61,
+   "mp4": "02-threads.mp4",
+   "vtt": "02-threads.vtt",
+   "poster": "slides/02-threads-01.png",
+   "slides": [
+    "slides/02-threads-01.png",
+    "slides/02-threads-02.png"
+   ]
+  },
+  {
+   "id": "03-asyncio",
+   "titulo": "asyncio",
+   "duracao": 115,
+   "mp4": "03-asyncio.mp4",
+   "vtt": "03-asyncio.vtt",
+   "poster": "slides/03-asyncio-01.png",
+   "slides": [
+    "slides/03-asyncio-01.png",
+    "slides/03-asyncio-02.png",
+    "slides/03-asyncio-03.png",
+    "slides/03-asyncio-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-tempo",
+   "titulo": "Exercício resolvido: quanto tempo leva?",
+   "duracao": 27,
+   "mp4": "ex1-tempo.mp4",
+   "vtt": "ex1-tempo.vtt",
+   "poster": "slides/ex1-tempo-01.png",
+   "slides": [
+    "slides/ex1-tempo-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:04.839
+Começamos o bloco cinco, de orientação a objetos.
+
+3
+00:00:05.289 --> 00:00:14.008
+Esse é um dos assuntos mais importantes da programação, e você, que talvez já tenha visto C sharp ou Java, vai reconhecer muitas ideias.
+
+4
+00:00:14.458 --> 00:00:16.571
+Vamos com calma, do começo.
+
+5
+00:00:17.921 --> 00:00:19.801
+Pense numa forma de bolo.
+
+6
+00:00:20.251 --> 00:00:22.957
+A forma define o formato, mas não é um bolo.
+
+7
+00:00:23.407 --> 00:00:27.157
+Com a mesma forma você faz vários bolos, cada um com um sabor.
+
+8
+00:00:27.607 --> 00:00:32.088
+Em programação, a classe é a forma: ela define como as coisas são.
+
+9
+00:00:32.538 --> 00:00:38.088
+E cada objeto é um bolo concreto, feito a partir da classe, com os seus próprios dados.
+
+10
+00:00:39.437 --> 00:00:41.516
+Um objeto tem duas coisas.
+
+11
+00:00:41.966 --> 00:00:47.260
+Atributos, que são os dados, o que ele tem: uma conta bancária tem titular e saldo.
+
+12
+00:00:47.710 --> 00:00:52.969
+E métodos, que são funções, o que ele faz: uma conta sabe depositar e sacar.
+
+13
+00:00:53.419 --> 00:00:57.401
+A grande ideia é juntar os dados e o comportamento num lugar só.
+
+14
+00:00:58.751 --> 00:01:02.873
+E uma surpresa: você já usa objetos desde a primeira aula!
+
+15
+00:01:03.323 --> 00:01:07.804
+Uma string é um objeto da classe str, e upper é um método dela.
+
+16
+00:01:08.254 --> 00:01:11.865
+Uma lista é um objeto da classe list, e sort é um método.
+
+17
+00:01:12.315 --> 00:01:14.370
+Em Python, tudo é objeto.
+
+18
+00:01:14.820 --> 00:01:18.558
+Agora você vai aprender a criar as suas próprias classes.

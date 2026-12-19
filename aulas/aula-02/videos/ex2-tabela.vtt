@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.113
+Agora uma tabelinha de preços.
+
+2
+00:00:02.563 --> 00:00:06.696
+Eu uso barra t entre o nome do produto e o preço, em cada linha.
+
+3
+00:00:07.146 --> 00:00:10.153
+Assim os preços ficam alinhados numa coluna.
+
+4
+00:00:10.603 --> 00:00:16.071
+Repare que o preço usa ponto, e não vírgula, porque é assim que o Python escreve números decimais.
+
+5
+00:00:17.421 --> 00:00:19.267
+E se eu quisesse um print só?
+
+6
+00:00:19.717 --> 00:00:22.295
+Uso barra n para quebrar as linhas.
+
+7
+00:00:22.745 --> 00:00:24.498
+O resultado é o mesmo.
+
+8
+00:00:24.948 --> 00:00:26.097
+Qual é melhor?
+
+9
+00:00:26.547 --> 00:00:30.053
+Nesse caso, a versão com três print é mais fácil de ler.
+
+10
+00:00:30.503 --> 00:00:33.534
+E código fácil de ler é sempre a melhor escolha.

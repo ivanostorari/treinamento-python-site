@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 4: input, conversão de tipos e operadores</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 1. Primeiros passos · Aula 4</p>
+<h1>input, conversão de tipos e operadores</h1>
+<p class="sub">5 vídeos · cerca de 6 minutos · 7 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Ler dados digitados pelo usuário com input()</li><li>Converter textos em números com int() e float()</li><li>Usar os operadores aritméticos, inclusive //, % e **</li><li>Entender a ordem das operações</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-04-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-04-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>input(&quot;pergunta&quot;) mostra a pergunta e devolve o que o usuário digitou, sempre como texto (str).</li><li>int() converte texto em inteiro; float() em decimal; str() converte qualquer valor em texto.</li><li>Operadores: + - * /, // (divisão inteira), % (resto) e ** (potência). A divisão / sempre dá float.</li><li>Resto da divisão por 2 diz se um número é par (0) ou ímpar (1).</li><li>Ordem: parênteses, potência, * / // %, + -. Na dúvida, use parênteses.</li><li>Padrão de quase todo programa: entrada → processamento → saída.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>TypeError: can only concatenate str (not &quot;int&quot;) to str</code></td><td>O valor do input é texto. Converta com int() ou float().</td></tr><tr><td><code>ValueError: invalid literal for int() with base 10: &#x27;1.75&#x27;</code></td><td>Use float() para números com casas decimais.</td></tr><tr><td><code>ValueError: could not convert string to float: &#x27;1,75&#x27;</code></td><td>Digite com ponto: 1.75.</td></tr><tr><td><code>Média errada: n1 + n2 / 2</code></td><td>Faltaram parênteses: (n1 + n2) / 2.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://wiki.python.org.br/EstruturaSequencial" target="_blank" rel="noopener">Python Brasil: Estrutura Sequencial</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 4, "videos": [{"id": "01-input", "titulo": "Conversando com o usuário: input", "duracao": 74, "mp4": "videos/01-input.mp4", "vtt": "videos/01-input.vtt", "poster": "videos/slides/01-input-01.png", "slides": ["videos/slides/01-input-01.png", "videos/slides/01-input-02.png", "videos/slides/01-input-03.png", "videos/slides/01-input-04.png"]}, {"id": "02-input-texto", "titulo": "O input sempre devolve texto", "duracao": 89, "mp4": "videos/02-input-texto.mp4", "vtt": "videos/02-input-texto.vtt", "poster": "videos/slides/02-input-texto-01.png", "slides": ["videos/slides/02-input-texto-01.png", "videos/slides/02-input-texto-02.png", "videos/slides/02-input-texto-03.png", "videos/slides/02-input-texto-04.png", "videos/slides/02-input-texto-05.png"]}, {"id": "03-operadores", "titulo": "Operadores aritméticos", "duracao": 83, "mp4": "videos/03-operadores.mp4", "vtt": "videos/03-operadores.vtt", "poster": "videos/slides/03-operadores-01.png", "slides": ["videos/slides/03-operadores-01.png", "videos/slides/03-operadores-02.png", "videos/slides/03-operadores-03.png", "videos/slides/03-operadores-04.png"]}, {"id": "04-precedencia", "titulo": "A ordem das operações", "duracao": 55, "mp4": "videos/04-precedencia.mp4", "vtt": "videos/04-precedencia.vtt", "poster": "videos/slides/04-precedencia-01.png", "slides": ["videos/slides/04-precedencia-01.png", "videos/slides/04-precedencia-02.png", "videos/slides/04-precedencia-03.png"]}, {"id": "05-programa", "titulo": "Programa completo: conversor de temperatura", "duracao": 83, "mp4": "videos/05-programa.mp4", "vtt": "videos/05-programa.vtt", "poster": "videos/slides/05-programa-01.png", "slides": ["videos/slides/05-programa-01.png", "videos/slides/05-programa-02.png", "videos/slides/05-programa-03.png", "videos/slides/05-programa-04.png"]}], "videos_exercicios": [{"id": "ex1-dobro", "titulo": "Exercício resolvido: dobro e metade", "duracao": 18, "mp4": "videos/ex1-dobro.mp4", "vtt": "videos/ex1-dobro.vtt", "poster": "videos/slides/ex1-dobro-01.png", "slides": ["videos/slides/ex1-dobro-01.png"]}, {"id": "ex2-segundos", "titulo": "Exercício resolvido: segundos em minutos", "duracao": 35, "mp4": "videos/ex2-segundos.mp4", "vtt": "videos/ex2-segundos.vtt", "poster": "videos/slides/ex2-segundos-01.png", "slides": ["videos/slides/ex2-segundos-01.png", "videos/slides/ex2-segundos-02.png"]}], "exercicios": [{"id": "ola-input", "titulo": "Olá, usuário", "enunciado": "Pergunte o nome com <code>input(\"Nome: \")<\/code> e responda <code>Olá, NOME!<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["Bia"]}, {"descricao": "Com a entrada Bia, mostra Olá, Bia!", "verificacao": "linhas[-1:] == ['Nome: Bia', 'Olá, Bia!'][-1:] and 'Olá, Bia!' in saida", "entradas": ["Bia"]}, {"descricao": "Com a entrada Leo, mostra Olá, Leo!", "verificacao": "'Olá, Leo!' in saida", "entradas": ["Leo"]}], "dicas": ["nome = input(\"Nome: \") guarda o que foi digitado.", "Use uma f-string com {nome}.", "print(f\"Olá, {nome}!\")"], "solucao": "nome = input(\"Nome: \")\nprint(f\"Olá, {nome}!\")\n"}, {"id": "ano-que-vem", "titulo": "Ano que vem", "enunciado": "Leia a idade (número inteiro) e mostre <code>Ano que vem você terá X anos<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["30"]}, {"descricao": "Com 30, mostra 31", "verificacao": "'Ano que vem você terá 31 anos' in saida", "falha": "Converta com int() antes de somar.", "entradas": ["30"]}, {"descricao": "Com 9, mostra 10", "verificacao": "'Ano que vem você terá 10 anos' in saida", "entradas": ["9"]}], "dicas": ["O input devolve texto: converta com int().", "int(input(...))", "idade = int(input(\"Idade: \"))\nprint(f\"Ano que vem você terá {idade + 1} anos\")"], "solucao": "idade = int(input(\"Idade: \"))\nprint(f\"Ano que vem você terá {idade + 1} anos\")\n"}, {"id": "soma", "titulo": "Soma de dois números", "enunciado": "Leia dois números decimais e mostre <code>Soma: X<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["2.5", "1.5"]}, {"descricao": "2.5 + 1.5 = 4.0", "verificacao": "'Soma: 4.0' in saida", "falha": "Use float() nos dois valores.", "entradas": ["2.5", "1.5"]}, {"descricao": "10 + 0.5 = 10.5", "verificacao": "'Soma: 10.5' in saida", "entradas": ["10", "0.5"]}], "dicas": ["Leia cada número com float(input(...)).", "Some as duas variáveis.", "print(f\"Soma: {a + b}\")"], "solucao": "a = float(input(\"A: \"))\nb = float(input(\"B: \"))\nprint(f\"Soma: {a + b}\")\n"}, {"id": "par-impar-resto", "titulo": "Resto da divisão", "enunciado": "Leia um número inteiro e mostre o resto da divisão dele por 2 (0 se for par, 1 se for ímpar).", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["14"]}, {"descricao": "Com 14, mostra 0", "verificacao": "linhas[-1] == '0'", "entradas": ["14"]}, {"descricao": "Com 7, mostra 1", "verificacao": "linhas[-1] == '1'", "entradas": ["7"]}], "dicas": ["O operador de resto é %.", "n % 2", "n = int(input(\"Número: \"))\nprint(n % 2)"], "solucao": "n = int(input(\"Número: \"))\nprint(n % 2)\n"}, {"id": "horas", "titulo": "Minutos em horas", "enunciado": "Leia uma quantidade de minutos e mostre no formato <code>XhYmin<\/code>. Ex.: 135 → <code>2h15min<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["135"]}, {"descricao": "135 → 2h15min", "verificacao": "linhas[-1].endswith('2h15min')", "entradas": ["135"]}, {"descricao": "59 → 0h59min", "verificacao": "linhas[-1].endswith('0h59min')", "entradas": ["59"]}, {"descricao": "600 → 10h0min", "verificacao": "linhas[-1].endswith('10h0min')", "entradas": ["600"]}], "dicas": ["Horas: divisão inteira por 60 (//).", "Minutos: resto da divisão por 60 (%).", "print(f\"{total // 60}h{total % 60}min\")"], "solucao": "total = int(input(\"Minutos: \"))\nprint(f\"{total // 60}h{total % 60}min\")\n"}, {"id": "media3", "titulo": "Média de três notas", "enunciado": "Leia três notas (decimais) e mostre <code>Média: X<\/code> com uma casa decimal.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["7", "8", "9"]}, {"descricao": "7, 8, 9 → 8.0", "verificacao": "'Média: 8.0' in saida", "falha": "Use parênteses na soma antes de dividir.", "entradas": ["7", "8", "9"]}, {"descricao": "10, 5, 6 → 7.0", "verificacao": "'Média: 7.0' in saida", "entradas": ["10", "5", "6"]}, {"descricao": "6.5, 7, 8.2 → 7.2", "verificacao": "'Média: 7.2' in saida", "entradas": ["6.5", "7", "8.2"]}], "dicas": ["Leia as três notas com float(input()).", "Some entre parênteses e divida por 3.", "print(f\"Média: {(n1 + n2 + n3) / 3:.1f}\")"], "solucao": "n1 = float(input())\nn2 = float(input())\nn3 = float(input())\nprint(f\"Média: {(n1 + n2 + n3) / 3:.1f}\")\n"}, {"id": "temperatura", "titulo": "Desafio: Fahrenheit para Celsius", "enunciado": "Leia uma temperatura em °F e mostre em °C com uma casa decimal, no formato <code>X °C<\/code>. Fórmula: <code>(F - 32) × 5 / 9<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem.", "entradas": ["212"]}, {"descricao": "212 °F → 100.0 °C", "verificacao": "linhas[-1].endswith('100.0 °C')", "entradas": ["212"]}, {"descricao": "32 °F → 0.0 °C", "verificacao": "linhas[-1].endswith('0.0 °C')", "entradas": ["32"]}, {"descricao": "98.6 °F → 37.0 °C", "verificacao": "linhas[-1].endswith('37.0 °C')", "falha": "Confira os parênteses: (F - 32) vem primeiro.", "entradas": ["98.6"]}], "dicas": ["Leia com float(input()).", "Os parênteses em (f - 32) são essenciais.", "c = (f - 32) * 5 / 9\nprint(f\"{c:.1f} °C\")"], "solucao": "f = float(input(\"°F: \"))\nc = (f - 32) * 5 / 9\nprint(f\"{c:.1f} °C\")\n"}], "resumo": {"pontos": ["input(\"pergunta\") mostra a pergunta e devolve o que o usuário digitou, sempre como texto (str).", "int() converte texto em inteiro; float() em decimal; str() converte qualquer valor em texto.", "Operadores: + - * /, // (divisão inteira), % (resto) e ** (potência). A divisão / sempre dá float.", "Resto da divisão por 2 diz se um número é par (0) ou ímpar (1).", "Ordem: parênteses, potência, * / // %, + -. Na dúvida, use parênteses.", "Padrão de quase todo programa: entrada → processamento → saída."], "erros_comuns": [["TypeError: can only concatenate str (not \"int\") to str", "O valor do input é texto. Converta com int() ou float()."], ["ValueError: invalid literal for int() with base 10: '1.75'", "Use float() para números com casas decimais."], ["ValueError: could not convert string to float: '1,75'", "Digite com ponto: 1.75."], ["Média errada: n1 + n2 / 2", "Faltaram parênteses: (n1 + n2) / 2."]], "quiz": [{"pergunta": "Qual é o tipo do valor devolvido por input()?", "opcoes": ["int", "str", "Depende do que for digitado"], "correta": 1}, {"pergunta": "Quanto é 17 // 5?", "opcoes": ["3.4", "3", "2"], "correta": 1}, {"pergunta": "Quanto é 17 % 5?", "opcoes": ["2", "3", "3.4"], "correta": 0}, {"pergunta": "Quanto é 2 + 3 * 4?", "opcoes": ["20", "14", "24"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

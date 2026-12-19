@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.233
+Normalizar é colocar todos os valores entre zero e um, algo muito usado antes de treinar modelos de machine learning.
+
+2
+00:00:07.683 --> 00:00:13.000
+A fórmula: valor menos o mínimo, dividido pela amplitude, que é o máximo menos o mínimo.
+
+3
+00:00:13.450 --> 00:00:18.640
+Com vetorização, a função funciona para um array de qualquer tamanho, sem nenhum for.

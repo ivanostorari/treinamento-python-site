@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.331
+Imagine um aluno que estuda com a prova que vai cair, já com as respostas.
+
+2
+00:00:04.781 --> 00:00:07.265
+Ele tira dez, mas não aprendeu nada.
+
+3
+00:00:07.715 --> 00:00:15.517
+Com modelos é igual: se você avaliar o modelo nos mesmos dados em que ele treinou, o resultado parece ótimo, mas é enganoso.
+
+4
+00:00:15.967 --> 00:00:23.479
+Por isso, separamos os dados em duas partes: o treino, para aprender, e o teste, guardado a sete chaves, para avaliar.
+
+5
+00:00:23.929 --> 00:00:28.108
+Uma divisão comum é oitenta por cento para treino e vinte para teste.
+
+6
+00:00:29.458 --> 00:00:36.157
+No scikit-learn, a principal biblioteca de machine learning em Python, a divisão é feita pelo train test split.
+
+7
+00:00:36.607 --> 00:00:42.772
+Por convenção, X maiúsculo é a tabela de características e y minúsculo é a coluna alvo.
+
+8
+00:00:43.222 --> 00:00:50.629
+Test size de zero vírgula dois separa vinte por cento para teste, e random state fixa o sorteio, para o resultado se repetir.
+
+9
+00:00:51.979 --> 00:00:54.080
+Dois problemas clássicos.
+
+10
+00:00:54.530 --> 00:01:00.614
+Underfitting é quando o modelo é simples demais e não aprende o padrão: erra no treino e no teste.
+
+11
+00:01:01.064 --> 00:01:07.078
+Overfitting é o contrário: o modelo decorou o treino, até o ruído, e vai mal nos dados novos.
+
+12
+00:01:07.528 --> 00:01:10.280
+O objetivo de todo modelo é generalizar.
+
+13
+00:01:10.730 --> 00:01:16.233
+E o sinal de alerta mais comum de overfitting é uma nota ótima no treino e ruim no teste.

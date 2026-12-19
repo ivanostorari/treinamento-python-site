@@ -1,0 +1,9 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.142
+Um gerador muito útil: devolver só as linhas de um arquivo que contêm uma palavra, como ERRO num arquivo de log.
+
+2
+00:00:06.592 --> 00:00:13.987
+Como o gerador lê uma linha por vez, funciona com um arquivo de dez megabytes ou de dez gigabytes, sem estourar a memória.

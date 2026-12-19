@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.460
+A PEP 8 é o guia oficial de estilo do Python.
+
+2
+00:00:03.910 --> 00:00:07.579
+Ela não muda o que o código faz, mas como ele se parece.
+
+3
+00:00:08.029 --> 00:00:09.712
+E por que isso importa?
+
+4
+00:00:10.162 --> 00:00:17.975
+Porque código é lido muito mais vezes do que escrito, e quando todo mundo segue o mesmo estilo, qualquer pessoa entende qualquer projeto.
+
+5
+00:00:19.325 --> 00:00:20.428
+Nomes.
+
+6
+00:00:20.878 --> 00:00:25.418
+Funções e variáveis em snake case: minúsculas com sublinhado.
+
+7
+00:00:25.868 --> 00:00:32.021
+Classes, que você vai ver no próximo bloco, em PascalCase: cada palavra com inicial maiúscula.
+
+8
+00:00:32.471 --> 00:00:36.813
+E constantes, valores que não devem mudar, todas em maiúsculas.
+
+9
+00:00:38.163 --> 00:00:39.533
+Espaços.
+
+10
+00:00:39.983 --> 00:00:43.861
+Coloque um espaço em volta dos operadores e depois das vírgulas.
+
+11
+00:00:44.311 --> 00:00:45.960
+Uma instrução por linha.
+
+12
+00:00:46.410 --> 00:00:48.871
+Indentação de quatro espaços.
+
+13
+00:00:49.321 --> 00:00:51.852
+Duas linhas em branco entre funções.
+
+14
+00:00:52.302 --> 00:01:00.429
+E linhas não muito longas: a PEP 8 sugere até setenta e nove caracteres, e muitos projetos aceitam até cem ou cento e vinte.
+
+15
+00:01:01.779 --> 00:01:12.913
+Imports ficam sempre no topo do arquivo, em três grupos separados por uma linha em branco: primeiro os da biblioteca padrão, depois os pacotes instalados com pip, e por último os seus próprios módulos.

@@ -1,0 +1,58 @@
+{
+ "videos": [
+  {
+   "id": "01-iteradores",
+   "titulo": "Como o for funciona",
+   "duracao": 60,
+   "mp4": "01-iteradores.mp4",
+   "vtt": "01-iteradores.vtt",
+   "poster": "slides/01-iteradores-01.png",
+   "slides": [
+    "slides/01-iteradores-01.png",
+    "slides/01-iteradores-02.png",
+    "slides/01-iteradores-03.png"
+   ]
+  },
+  {
+   "id": "02-geradores",
+   "titulo": "Geradores com yield",
+   "duracao": 79,
+   "mp4": "02-geradores.mp4",
+   "vtt": "02-geradores.vtt",
+   "poster": "slides/02-geradores-01.png",
+   "slides": [
+    "slides/02-geradores-01.png",
+    "slides/02-geradores-02.png",
+    "slides/02-geradores-03.png",
+    "slides/02-geradores-04.png"
+   ]
+  },
+  {
+   "id": "03-decoradores",
+   "titulo": "Decoradores",
+   "duracao": 95,
+   "mp4": "03-decoradores.mp4",
+   "vtt": "03-decoradores.vtt",
+   "poster": "slides/03-decoradores-01.png",
+   "slides": [
+    "slides/03-decoradores-01.png",
+    "slides/03-decoradores-02.png",
+    "slides/03-decoradores-03.png",
+    "slides/03-decoradores-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-linhas",
+   "titulo": "Exercício resolvido: lendo um arquivo grande",
+   "duracao": 15,
+   "mp4": "ex1-linhas.mp4",
+   "vtt": "ex1-linhas.vtt",
+   "poster": "slides/ex1-linhas-01.png",
+   "slides": [
+    "slides/ex1-linhas-01.png"
+   ]
+  }
+ ]
+}

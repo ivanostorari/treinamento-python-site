@@ -1,0 +1,43 @@
+{
+ "videos": [
+  {
+   "id": "01-apresentacao",
+   "titulo": "O jogo",
+   "duracao": 55,
+   "mp4": "01-apresentacao.mp4",
+   "vtt": "01-apresentacao.vtt",
+   "poster": "slides/01-apresentacao-01.png",
+   "slides": [
+    "slides/01-apresentacao-01.png",
+    "slides/01-apresentacao-02.png",
+    "slides/01-apresentacao-03.png"
+   ]
+  },
+  {
+   "id": "02-construindo",
+   "titulo": "Construindo o jogo",
+   "duracao": 56,
+   "mp4": "02-construindo.mp4",
+   "vtt": "02-construindo.vtt",
+   "poster": "slides/02-construindo-01.png",
+   "slides": [
+    "slides/02-construindo-01.png",
+    "slides/02-construindo-02.png",
+    "slides/02-construindo-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-estrategia",
+   "titulo": "Qual é a melhor estratégia?",
+   "duracao": 34,
+   "mp4": "ex1-estrategia.mp4",
+   "vtt": "ex1-estrategia.vtt",
+   "poster": "slides/ex1-estrategia-01.png",
+   "slides": [
+    "slides/ex1-estrategia-01.png"
+   ]
+  }
+ ]
+}

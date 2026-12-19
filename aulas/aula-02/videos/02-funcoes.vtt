@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.776
+Vamos começar pelo nome.
+
+2
+00:00:02.226 --> 00:00:03.887
+O print é uma função.
+
+3
+00:00:04.337 --> 00:00:07.959
+Uma função é um comando que tem um nome e faz uma tarefa.
+
+4
+00:00:08.409 --> 00:00:10.104
+O nome dela é print.
+
+5
+00:00:10.554 --> 00:00:13.224
+A tarefa é mostrar coisas na tela.
+
+6
+00:00:13.674 --> 00:00:18.388
+E o que fica dentro dos parênteses são os valores que a gente entrega para ela trabalhar.
+
+7
+00:00:19.738 --> 00:00:23.941
+O valor que vai dentro dos parênteses tem um nome técnico: argumento.
+
+8
+00:00:24.391 --> 00:00:27.107
+Aqui, o argumento é o texto Bom dia.
+
+9
+00:00:27.557 --> 00:00:29.635
+Pense numa máquina de suco.
+
+10
+00:00:30.085 --> 00:00:32.036
+A máquina é a função.
+
+11
+00:00:32.486 --> 00:00:35.017
+A fruta que você coloca é o argumento.
+
+12
+00:00:35.467 --> 00:00:37.661
+E o suco que sai é o resultado.
+
+13
+00:00:39.011 --> 00:00:42.575
+O print aceita textos, mas também aceita números.
+
+14
+00:00:43.025 --> 00:00:46.148
+Repare: o texto Python está entre aspas.
+
+15
+00:00:46.598 --> 00:00:50.546
+Já o quarenta e dois e o três e meio estão sem aspas.
+
+16
+00:00:50.996 --> 00:00:53.260
+Números não precisam de aspas.
+
+17
+00:00:53.710 --> 00:00:58.946
+Inclusive, em Python, a vírgula decimal é escrita com ponto: três ponto cinco.
+
+18
+00:01:00.296 --> 00:01:02.629
+Agora uma diferença muito importante.
+
+19
+00:01:03.079 --> 00:01:06.655
+Na primeira linha, dois mais três está sem aspas.
+
+20
+00:01:07.105 --> 00:01:09.683
+O Python faz a conta e mostra cinco.
+
+21
+00:01:10.133 --> 00:01:12.710
+Na segunda linha, está entre aspas.
+
+22
+00:01:13.160 --> 00:01:18.605
+Aí é só um texto, e o Python mostra exatamente dois mais três, sem calcular nada.
+
+23
+00:01:19.055 --> 00:01:20.797
+As aspas mudam tudo.

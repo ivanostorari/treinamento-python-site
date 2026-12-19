@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.143
+Update layout ajusta o título, os nomes dos eixos, a legenda e o tema visual.
+
+2
+00:00:05.593 --> 00:00:12.664
+E para compartilhar: write html gera um arquivo que abre em qualquer navegador, interativo, sem precisar de Python.
+
+3
+00:00:13.114 --> 00:00:17.537
+Você pode mandar por e-mail ou publicar no GitHub Pages, como este curso.
+
+4
+00:00:17.987 --> 00:00:21.969
+E write image salva como imagem estática, com o pacote kaleido.
+
+5
+00:00:23.319 --> 00:00:28.068
+E um passo além: o Streamlit transforma um script Python num aplicativo web de dados.
+
+6
+00:00:28.518 --> 00:00:34.613
+Um título, uma caixa de seleção para escolher a loja, um número em destaque, e o gráfico do plotly.
+
+7
+00:00:35.063 --> 00:00:41.030
+Rode com streamlit run, e o painel abre no navegador, atualizando sozinho quando você muda a seleção.
+
+8
+00:00:41.480 --> 00:00:45.172
+Muitos cientistas de dados entregam seus trabalhos assim.
+
+9
+00:00:46.522 --> 00:00:47.695
+Fechando.
+
+10
+00:00:48.145 --> 00:00:51.523
+O plotly express faz gráficos interativos em uma linha.
+
+11
+00:00:51.973 --> 00:00:56.687
+Color, size, hover, facetas e animação mostram mais dimensões.
+
+12
+00:00:57.137 --> 00:00:59.076
+Update layout ajusta.
+
+13
+00:00:59.526 --> 00:01:01.674
+Write html compartilha.
+
+14
+00:01:02.124 --> 00:01:04.156
+E o Streamlit vira dashboard.
+
+15
+00:01:04.606 --> 00:01:10.631
+Na aba Pratique, você vai montar as figuras, e os testes conferem os dados de cada gráfico.
+
+16
+00:01:11.081 --> 00:01:16.259
+Na próxima aula, a habilidade que junta tudo: contar uma história com os dados.
+
+17
+00:01:16.709 --> 00:01:17.859
+Até lá!

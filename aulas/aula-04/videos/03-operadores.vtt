@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.065
+Vamos agora para os operadores, as continhas.
+
+2
+00:00:03.515 --> 00:00:04.734
+Mais, soma.
+
+3
+00:00:05.184 --> 00:00:06.775
+Menos, subtração.
+
+4
+00:00:07.225 --> 00:00:09.547
+Asterisco, multiplicação.
+
+5
+00:00:09.997 --> 00:00:11.854
+E a barra, divisão.
+
+6
+00:00:12.304 --> 00:00:15.834
+Um detalhe: a divisão com uma barra sempre dá float.
+
+7
+00:00:16.284 --> 00:00:19.813
+Dez dividido por dois dá cinco ponto zero, e não cinco.
+
+8
+00:00:21.163 --> 00:00:23.961
+E agora três operadores muito úteis.
+
+9
+00:00:24.411 --> 00:00:30.413
+Duas barras é a divisão inteira: dezessete dividido por cinco dá três, jogando fora o que sobra.
+
+10
+00:00:30.863 --> 00:00:36.332
+O sinal de porcentagem é o resto da divisão: dezessete dividido por cinco sobra dois.
+
+11
+00:00:36.782 --> 00:00:41.507
+E dois asteriscos é potência: dois elevado a dez dá mil e vinte e quatro.
+
+12
+00:00:42.857 --> 00:00:45.852
+O resto parece estranho, mas é muito usado.
+
+13
+00:00:46.302 --> 00:00:50.876
+O exemplo clássico: o resto da divisão por dois diz se um número é par ou ímpar.
+
+14
+00:00:51.326 --> 00:00:53.730
+Se o resto for zero, é par.
+
+15
+00:00:54.180 --> 00:00:55.898
+Se for um, é ímpar.
+
+16
+00:00:56.348 --> 00:01:00.005
+Na aula de if, você vai usar isso para tomar decisões.
+
+17
+00:01:01.355 --> 00:01:04.652
+Outro exemplo lindo: transformar minutos em horas.
+
+18
+00:01:05.102 --> 00:01:09.920
+Cento e trinta e cinco minutos, divisão inteira por sessenta, dá duas horas.
+
+19
+00:01:10.370 --> 00:01:13.888
+O resto da divisão por sessenta dá quinze minutos.
+
+20
+00:01:14.338 --> 00:01:17.647
+Resultado: duas horas e quinze minutos.
+
+21
+00:01:18.097 --> 00:01:21.464
+A divisão inteira e o resto sempre andam juntos.

@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.788
+Saber o centro não basta.
+
+2
+00:00:02.238 --> 00:00:09.297
+Duas turmas podem ter média sete, uma com todo mundo perto de sete, e a outra com metade dez e metade quatro.
+
+3
+00:00:09.747 --> 00:00:12.649
+As medidas de dispersão contam essa história.
+
+4
+00:00:13.099 --> 00:00:16.745
+O desvio padrão mede o quanto os valores se afastam da média.
+
+5
+00:00:17.195 --> 00:00:26.924
+Os quartis dividem os dados ordenados em quatro partes: vinte e cinco por cento ficam abaixo do primeiro quartil, e setenta e cinco por cento abaixo do terceiro.
+
+6
+00:00:27.374 --> 00:00:30.021
+E o describe mostra tudo de uma vez.
+
+7
+00:00:31.371 --> 00:00:37.234
+Outliers são valores muito fora do padrão: um erro de digitação, ou um caso realmente especial.
+
+8
+00:00:37.684 --> 00:00:43.292
+A regra mais usada é a do IQR, a distância entre o terceiro e o primeiro quartil.
+
+9
+00:00:43.742 --> 00:00:50.568
+Tudo que está mais de um vírgula cinco IQR abaixo do primeiro quartil, ou acima do terceiro, é considerado outlier.
+
+10
+00:00:51.018 --> 00:00:55.581
+É a mesma regra que o boxplot usa para desenhar aqueles pontinhos soltos.
+
+11
+00:00:56.931 --> 00:00:58.870
+E o que fazer com eles?
+
+12
+00:00:59.320 --> 00:01:01.189
+Primeiro, investigar.
+
+13
+00:01:01.639 --> 00:01:06.654
+Um apartamento de nove milhões num bairro de quinhentos mil pode ser um zero a mais digitado.
+
+14
+00:01:07.104 --> 00:01:09.276
+Aí você corrige ou remove.
+
+15
+00:01:09.726 --> 00:01:12.709
+Mas pode ser real, uma cobertura, por exemplo.
+
+16
+00:01:13.159 --> 00:01:20.555
+Nunca apague outliers sem pensar, e prefira medidas robustas, como mediana e IQR, quando eles existirem.

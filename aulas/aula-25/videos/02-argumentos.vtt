@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.815
+Um script fica muito mais útil quando recebe argumentos na linha de comando, como as ferramentas profissionais.
+
+2
+00:00:07.265 --> 00:00:11.688
+Em vez de escrever a pasta dentro do código, você passa na hora de rodar.
+
+3
+00:00:12.138 --> 00:00:16.330
+E uma opção, como traço traço simular, muda o comportamento.
+
+4
+00:00:17.680 --> 00:00:22.486
+O jeito mais simples é o sys argv: uma lista com tudo que foi digitado depois de python.
+
+5
+00:00:22.936 --> 00:00:28.358
+A posição zero é o nome do script, e as seguintes são os argumentos, sempre como texto.
+
+6
+00:00:28.808 --> 00:00:33.011
+Funciona, mas para algo mais sério existe uma ferramenta melhor.
+
+7
+00:00:34.361 --> 00:00:39.562
+O argparse, da biblioteca padrão, cria uma interface de linha de comando completa.
+
+8
+00:00:40.012 --> 00:00:42.357
+Add argument pasta é obrigatório.
+
+9
+00:00:42.807 --> 00:00:46.186
+Traço traço simular é uma opção liga e desliga.
+
+10
+00:00:46.636 --> 00:00:50.095
+Traço traço limite recebe um número, com valor padrão.
+
+11
+00:00:50.545 --> 00:00:56.826
+E de brinde, rodando com traço traço help, o argparse mostra uma ajuda bonita, gerada sozinha.

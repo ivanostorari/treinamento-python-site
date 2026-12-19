@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.796
+O nome variável vem justamente disso: o valor pode variar.
+
+2
+00:00:04.246 --> 00:00:06.963
+Aqui eu começo com pontos igual a dez.
+
+3
+00:00:07.413 --> 00:00:09.573
+Mostro, aparece dez.
+
+4
+00:00:10.023 --> 00:00:12.797
+Depois eu guardo vinte e cinco no mesmo nome.
+
+5
+00:00:13.247 --> 00:00:16.893
+A caixa agora tem vinte e cinco, e o dez foi embora.
+
+6
+00:00:17.343 --> 00:00:20.060
+O próximo print mostra vinte e cinco.
+
+7
+00:00:21.410 --> 00:00:26.680
+Agora uma linha que parece estranha, mas é muito comum: pontos igual a pontos mais cinco.
+
+8
+00:00:27.130 --> 00:00:33.319
+O Python resolve primeiro o lado direito: pega o valor atual, dez, soma cinco, e dá quinze.
+
+9
+00:00:33.769 --> 00:00:35.951
+Depois guarda o quinze em pontos.
+
+10
+00:00:36.401 --> 00:00:38.944
+Na matemática isso seria impossível.
+
+11
+00:00:39.394 --> 00:00:42.203
+Na programação, é só atualizar a caixa.
+
+12
+00:00:43.553 --> 00:00:47.164
+Como isso é muito usado, existe um atalho: mais igual.
+
+13
+00:00:47.614 --> 00:00:50.575
+Pontos mais igual cinco faz a mesma coisa.
+
+14
+00:00:51.025 --> 00:00:54.531
+Também existem menos igual, vezes igual e dividido igual.
+
+15
+00:00:54.981 --> 00:00:57.988
+Você vai ver muito isso em placares e contadores.
+
+16
+00:00:59.338 --> 00:01:02.380
+E claro, você pode ter quantas variáveis quiser.
+
+17
+00:01:02.830 --> 00:01:08.112
+Aqui tenho nome e cidade, e uso as duas num print, misturando com um texto fixo.
+
+18
+00:01:08.562 --> 00:01:10.791
+Lembra do print com vários valores?
+
+19
+00:01:11.241 --> 00:01:13.343
+Funciona com variáveis também.

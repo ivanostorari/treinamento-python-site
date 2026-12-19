@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.367
+Lembra do filtro de aprovados, da aula de listas?
+
+2
+00:00:03.817 --> 00:00:06.104
+Com compreensão, ele vira uma linha.
+
+3
+00:00:06.554 --> 00:00:11.953
+Coloco um if no final: n, para cada n em notas, se n for maior ou igual a sete.
+
+4
+00:00:12.403 --> 00:00:15.410
+Só os itens que passam no if entram na lista nova.
+
+5
+00:00:16.760 --> 00:00:19.465
+Dá para transformar e filtrar ao mesmo tempo.
+
+6
+00:00:19.915 --> 00:00:24.570
+Aqui pego só os nomes com até três letras e coloco a inicial maiúscula.
+
+7
+00:00:25.020 --> 00:00:28.573
+A transformação fica no começo, o filtro fica no fim.
+
+8
+00:00:29.923 --> 00:00:32.291
+Cuidado com uma diferença sutil.
+
+9
+00:00:32.741 --> 00:00:35.354
+Um if sozinho no final filtra itens.
+
+10
+00:00:35.804 --> 00:00:40.239
+Um if com else no começo escolhe o valor de cada item, sem filtrar nada.
+
+11
+00:00:40.689 --> 00:00:43.533
+Aqui, cada nota vira ok ou rec.
+
+12
+00:00:43.983 --> 00:00:51.042
+Essa forma, valor if condição else outro valor, se chama expressão condicional, e funciona fora das compreensões também.

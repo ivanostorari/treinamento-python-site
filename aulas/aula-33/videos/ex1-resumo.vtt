@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.055
+Vamos ver o efeito do outlier.
+
+2
+00:00:02.505 --> 00:00:07.788
+Calculo os limites pelo IQR e, com between, fico só com as linhas dentro do intervalo.
+
+3
+00:00:08.238 --> 00:00:13.613
+Comparando: a média muda bastante depois de tirar o outlier, e a mediana quase nada.
+
+4
+00:00:14.063 --> 00:00:16.780
+Essa é a robustez da mediana na prática.

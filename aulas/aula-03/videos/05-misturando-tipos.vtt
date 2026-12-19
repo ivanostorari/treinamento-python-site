@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.355
+Com textos, o sinal de mais junta um texto no outro.
+
+2
+00:00:03.805 --> 00:00:08.252
+Mas olha o que acontece se eu tento juntar um texto com um número: TypeError.
+
+3
+00:00:08.702 --> 00:00:11.604
+O Python não sabe juntar tipos diferentes.
+
+4
+00:00:12.054 --> 00:00:15.851
+Existem algumas saídas, e a melhor delas é a f-string.
+
+5
+00:00:17.201 --> 00:00:22.321
+A f-string é o jeito mais moderno e mais legível de montar textos com variáveis.
+
+6
+00:00:22.771 --> 00:00:28.854
+É só colocar a letra f antes das aspas, e escrever as variáveis entre chaves, dentro do texto.
+
+7
+00:00:29.304 --> 00:00:31.801
+O Python troca cada chave pelo valor.
+
+8
+00:00:32.251 --> 00:00:35.060
+O resultado: Ana tem trinta anos.
+
+9
+00:00:35.510 --> 00:00:36.938
+Simples e limpo.
+
+10
+00:00:38.288 --> 00:00:41.295
+Dentro das chaves dá para fazer contas também.
+
+11
+00:00:41.745 --> 00:00:45.762
+E tem um detalhe muito útil: dois pontos, ponto dois f.
+
+12
+00:00:46.212 --> 00:00:49.416
+Isso formata o número com duas casas decimais.
+
+13
+00:00:49.866 --> 00:00:51.538
+Perfeito para dinheiro.
+
+14
+00:00:51.988 --> 00:00:56.888
+Preço vezes quantidade, com duas casas: cinquenta e nove e setenta.

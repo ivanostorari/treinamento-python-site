@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.531
+Parabéns por concluir o bloco oito!
+
+2
+00:00:02.981 --> 00:00:12.524
+O projetinho agora é uma análise exploratória completa, a famosa EDA, sobre um dos conjuntos de dados mais conhecidos do mundo: os passageiros do Titanic.
+
+3
+00:00:12.974 --> 00:00:16.411
+A pergunta é: quem teve mais chance de sobreviver?
+
+4
+00:00:17.761 --> 00:00:20.524
+Toda análise exploratória segue um roteiro.
+
+5
+00:00:20.974 --> 00:00:25.653
+Conhecer os dados, com shape, info, describe e a contagem de nulos.
+
+6
+00:00:26.103 --> 00:00:27.949
+Limpar o que for preciso.
+
+7
+00:00:28.399 --> 00:00:32.927
+Fazer perguntas, uma hipótese por vez: mulheres sobreviveram mais?
+
+8
+00:00:33.377 --> 00:00:35.536
+E a classe do bilhete importava?
+
+9
+00:00:35.986 --> 00:00:39.051
+Visualizar cada resposta com o gráfico certo.
+
+10
+00:00:39.501 --> 00:00:42.740
+E concluir, contando a história em poucas frases.
+
+11
+00:00:44.090 --> 00:00:51.045
+No seu computador, baixe o arquivo real no Kaggle, ou carregue direto com o seaborn, com load dataset titanic.
+
+12
+00:00:51.495 --> 00:01:00.794
+Na aba Pratique, como o navegador não acessa esses sites, você vai trabalhar com uma amostra simulada no mesmo formato, que reproduz os padrões principais.
+
+13
+00:01:01.244 --> 00:01:05.134
+Depois, repita a análise com os dados reais e compare.

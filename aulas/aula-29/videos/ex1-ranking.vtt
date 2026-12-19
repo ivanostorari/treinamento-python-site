@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.599
+Vamos montar o ranking dos três produtos que mais faturaram.
+
+2
+00:00:04.049 --> 00:00:10.829
+Crio a coluna total, ordeno do maior para o menor, pego os três primeiros com head, e mostro só produto e total.
+
+3
+00:00:11.279 --> 00:00:15.250
+O to string com index igual a False tira o índice da impressão.
+
+4
+00:00:15.700 --> 00:00:19.148
+Quatro operações encadeadas, e você tem um relatório.

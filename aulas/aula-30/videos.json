@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-sujeira",
+   "titulo": "Dados reais são sujos",
+   "duracao": 67,
+   "mp4": "01-sujeira.mp4",
+   "vtt": "01-sujeira.vtt",
+   "poster": "slides/01-sujeira-01.png",
+   "slides": [
+    "slides/01-sujeira-01.png",
+    "slides/01-sujeira-02.png",
+    "slides/01-sujeira-03.png"
+   ]
+  },
+  {
+   "id": "02-nulos-duplicados",
+   "titulo": "Nulos e duplicados",
+   "duracao": 65,
+   "mp4": "02-nulos-duplicados.mp4",
+   "vtt": "02-nulos-duplicados.vtt",
+   "poster": "slides/02-nulos-duplicados-01.png",
+   "slides": [
+    "slides/02-nulos-duplicados-01.png",
+    "slides/02-nulos-duplicados-02.png",
+    "slides/02-nulos-duplicados-03.png"
+   ]
+  },
+  {
+   "id": "03-tipos-textos",
+   "titulo": "Tipos e textos",
+   "duracao": 93,
+   "mp4": "03-tipos-textos.mp4",
+   "vtt": "03-tipos-textos.vtt",
+   "poster": "slides/03-tipos-textos-01.png",
+   "slides": [
+    "slides/03-tipos-textos-01.png",
+    "slides/03-tipos-textos-02.png",
+    "slides/03-tipos-textos-03.png",
+    "slides/03-tipos-textos-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-funcao",
+   "titulo": "Exercício resolvido: uma função de limpeza",
+   "duracao": 18,
+   "mp4": "ex1-funcao.mp4",
+   "vtt": "ex1-funcao.vtt",
+   "poster": "slides/ex1-funcao-01.png",
+   "slides": [
+    "slides/ex1-funcao-01.png"
+   ]
+  }
+ ]
+}

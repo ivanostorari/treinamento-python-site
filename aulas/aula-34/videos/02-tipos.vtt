@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.694
+Um gráfico de linha com as duas lojas.
+
+2
+00:00:03.144 --> 00:00:07.404
+Cada plot desenha uma série, com marcadores nos pontos e um rótulo.
+
+3
+00:00:07.854 --> 00:00:13.717
+O set define título e nomes dos eixos de uma vez, e legend mostra a legenda com os rótulos.
+
+4
+00:00:14.167 --> 00:00:18.544
+Um gráfico sem título e sem nomes nos eixos obriga o leitor a adivinhar.
+
+5
+00:00:18.994 --> 00:00:20.353
+Sempre coloque.
+
+6
+00:00:21.703 --> 00:00:23.746
+Barras comparam categorias.
+
+7
+00:00:24.196 --> 00:00:27.447
+Ax bar recebe as categorias e os valores.
+
+8
+00:00:27.897 --> 00:00:35.141
+Um toque profissional: escrever o valor em cima de cada barra com ax text, para o leitor não precisar adivinhar pela escala.
+
+9
+00:00:35.591 --> 00:00:40.630
+E para muitas categorias com nomes longos, use barh, as barras horizontais.
+
+10
+00:00:41.980 --> 00:00:45.985
+Com subplots um, dois, você cria dois gráficos lado a lado.
+
+11
+00:00:46.435 --> 00:00:53.274
+À esquerda, o histograma, que divide os valores em faixas, chamadas bins, e conta quantos caem em cada uma.
+
+12
+00:00:53.724 --> 00:01:00.411
+À direita, a dispersão, um ponto para cada imóvel, com transparência alpha para ver onde os pontos se acumulam.
+
+13
+00:01:00.861 --> 00:01:05.946
+Tight layout arruma os espaços, e savefig salva a imagem para usar num relatório.

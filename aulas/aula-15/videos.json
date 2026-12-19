@@ -1,0 +1,71 @@
+{
+ "videos": [
+  {
+   "id": "01-texto",
+   "titulo": "Lendo e gravando texto",
+   "duracao": 108,
+   "mp4": "01-texto.mp4",
+   "vtt": "01-texto.vtt",
+   "poster": "slides/01-texto-01.png",
+   "slides": [
+    "slides/01-texto-01.png",
+    "slides/01-texto-02.png",
+    "slides/01-texto-03.png",
+    "slides/01-texto-04.png",
+    "slides/01-texto-05.png"
+   ]
+  },
+  {
+   "id": "02-csv",
+   "titulo": "Arquivos CSV",
+   "duracao": 68,
+   "mp4": "02-csv.mp4",
+   "vtt": "02-csv.vtt",
+   "poster": "slides/02-csv-01.png",
+   "slides": [
+    "slides/02-csv-01.png",
+    "slides/02-csv-02.png",
+    "slides/02-csv-03.png"
+   ]
+  },
+  {
+   "id": "03-json",
+   "titulo": "JSON",
+   "duracao": 101,
+   "mp4": "03-json.mp4",
+   "vtt": "03-json.vtt",
+   "poster": "slides/03-json-01.png",
+   "slides": [
+    "slides/03-json-01.png",
+    "slides/03-json-02.png",
+    "slides/03-json-03.png",
+    "slides/03-json-04.png",
+    "slides/03-json-05.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-log",
+   "titulo": "Exercício resolvido: diário com modo a",
+   "duracao": 14,
+   "mp4": "ex1-log.mp4",
+   "vtt": "ex1-log.vtt",
+   "poster": "slides/ex1-log-01.png",
+   "slides": [
+    "slides/ex1-log-01.png"
+   ]
+  },
+  {
+   "id": "ex2-media-csv",
+   "titulo": "Exercício resolvido: média a partir de um CSV",
+   "duracao": 23,
+   "mp4": "ex2-media-csv.mp4",
+   "vtt": "ex2-media-csv.vtt",
+   "poster": "slides/ex2-media-csv-01.png",
+   "slides": [
+    "slides/ex2-media-csv-01.png"
+   ]
+  }
+ ]
+}

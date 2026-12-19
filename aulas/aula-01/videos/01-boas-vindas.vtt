@@ -1,0 +1,113 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.940
+Olá!
+
+2
+00:00:01.390 --> 00:00:05.825
+Seja muito bem-vindo ao Treinamento Python 2027 Atualizado.
+
+3
+00:00:06.275 --> 00:00:08.748
+Um curso que vai do zero ao avançado.
+
+4
+00:00:09.198 --> 00:00:11.718
+Eu vou ser o seu professor nessa jornada.
+
+5
+00:00:12.168 --> 00:00:19.842
+E antes de qualquer coisa, eu quero que você saiba de uma coisa importante: você não precisa saber nada de programação para começar.
+
+6
+00:00:20.292 --> 00:00:21.523
+Nada mesmo.
+
+7
+00:00:21.973 --> 00:00:25.514
+A gente vai juntos, com calma, um passo de cada vez.
+
+8
+00:00:26.863 --> 00:00:29.766
+Deixa eu te mostrar como cada aula funciona.
+
+9
+00:00:30.216 --> 00:00:33.885
+Primeiro, você assiste a alguns vídeos curtos, como este.
+
+10
+00:00:34.335 --> 00:00:39.420
+Depois, tem uma aba com exercícios resolvidos em vídeo, onde eu faço junto com você.
+
+11
+00:00:39.870 --> 00:00:43.690
+Em seguida vem a parte mais importante: a aba Pratique.
+
+12
+00:00:44.140 --> 00:00:50.386
+Ali você escreve o seu próprio código, direto no navegador, e aperta um botão para testar se está certo.
+
+13
+00:00:50.836 --> 00:00:52.600
+Se errar, tudo bem!
+
+14
+00:00:53.050 --> 00:00:54.838
+O site te dá dicas.
+
+15
+00:00:55.288 --> 00:00:58.667
+E no final, um resumo e um quiz rápido para fixar.
+
+16
+00:01:00.017 --> 00:01:02.757
+Agora, a regra de ouro deste curso.
+
+17
+00:01:03.207 --> 00:01:06.330
+Ninguém aprende a programar só assistindo vídeo.
+
+18
+00:01:06.780 --> 00:01:13.270
+É igual andar de bicicleta: você pode ver mil vídeos, mas só aprende de verdade quando sobe na bicicleta.
+
+19
+00:01:13.720 --> 00:01:17.272
+Então, sempre que terminar os vídeos, vá para a prática.
+
+20
+00:01:17.722 --> 00:01:20.509
+E quando aparecer um erro, não fique chateado.
+
+21
+00:01:20.959 --> 00:01:23.281
+Errar é a forma mais rápida de aprender.
+
+22
+00:01:23.731 --> 00:01:26.575
+Todo programador experiente erra o tempo todo.
+
+23
+00:01:27.925 --> 00:01:31.234
+Nesta primeira aula, a gente vai ver quatro coisas.
+
+24
+00:01:31.684 --> 00:01:33.089
+O que é programar.
+
+25
+00:01:33.539 --> 00:01:35.222
+Por que escolher o Python.
+
+26
+00:01:35.672 --> 00:01:39.178
+Como instalar o Python e o VS Code no seu computador.
+
+27
+00:01:39.628 --> 00:01:43.808
+E, no final, você vai escrever e rodar o seu primeiro programa.
+
+28
+00:01:44.258 --> 00:01:45.314
+Vamos lá?

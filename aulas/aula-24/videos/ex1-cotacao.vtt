@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.762
+Vamos buscar a cotação do dólar em uma API pública brasileira.
+
+2
+00:00:04.212 --> 00:00:10.017
+A resposta tem uma chave USDBRL, e dentro dela o campo bid, que é o valor de compra, como texto.
+
+3
+00:00:10.467 --> 00:00:13.427
+Converto para float e formato com duas casas.
+
+4
+00:00:13.877 --> 00:00:17.221
+Rode no seu computador e veja a cotação de agora.

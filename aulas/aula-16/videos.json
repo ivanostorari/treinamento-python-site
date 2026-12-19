@@ -1,0 +1,82 @@
+{
+ "videos": [
+  {
+   "id": "01-import",
+   "titulo": "Importando módulos",
+   "duracao": 65,
+   "mp4": "01-import.mp4",
+   "vtt": "01-import.vtt",
+   "poster": "slides/01-import-01.png",
+   "slides": [
+    "slides/01-import-01.png",
+    "slides/01-import-02.png",
+    "slides/01-import-03.png"
+   ]
+  },
+  {
+   "id": "02-biblioteca-padrao",
+   "titulo": "Passeio pela biblioteca padrão",
+   "duracao": 60,
+   "mp4": "02-biblioteca-padrao.mp4",
+   "vtt": "02-biblioteca-padrao.vtt",
+   "poster": "slides/02-biblioteca-padrao-01.png",
+   "slides": [
+    "slides/02-biblioteca-padrao-01.png",
+    "slides/02-biblioteca-padrao-02.png",
+    "slides/02-biblioteca-padrao-03.png"
+   ]
+  },
+  {
+   "id": "03-seu-modulo",
+   "titulo": "Criando o seu módulo",
+   "duracao": 69,
+   "mp4": "03-seu-modulo.mp4",
+   "vtt": "03-seu-modulo.vtt",
+   "poster": "slides/03-seu-modulo-01.png",
+   "slides": [
+    "slides/03-seu-modulo-01.png",
+    "slides/03-seu-modulo-02.png",
+    "slides/03-seu-modulo-03.png",
+    "slides/03-seu-modulo-04.png"
+   ]
+  },
+  {
+   "id": "04-pip",
+   "titulo": "Instalando pacotes com pip",
+   "duracao": 75,
+   "mp4": "04-pip.mp4",
+   "vtt": "04-pip.vtt",
+   "poster": "slides/04-pip-01.png",
+   "slides": [
+    "slides/04-pip-01.png",
+    "slides/04-pip-02.png",
+    "slides/04-pip-03.png",
+    "slides/04-pip-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-dado",
+   "titulo": "Exercício resolvido: rolando dados",
+   "duracao": 21,
+   "mp4": "ex1-dado.mp4",
+   "vtt": "ex1-dado.vtt",
+   "poster": "slides/ex1-dado-01.png",
+   "slides": [
+    "slides/ex1-dado-01.png"
+   ]
+  },
+  {
+   "id": "ex2-idade",
+   "titulo": "Exercício resolvido: idade exata",
+   "duracao": 19,
+   "mp4": "ex2-idade.mp4",
+   "vtt": "ex2-idade.vtt",
+   "poster": "slides/ex2-idade-01.png",
+   "slides": [
+    "slides/ex2-idade-01.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.602
+Uma ideia para ir além.
+
+2
+00:00:02.052 --> 00:00:07.544
+Muitas vezes o grupo prefere arredondar o valor de cada um para cima, para facilitar o troco.
+
+3
+00:00:07.994 --> 00:00:11.094
+O Python tem um módulo de matemática, chamado math.
+
+4
+00:00:11.544 --> 00:00:13.900
+A função ceil arredonda para cima.
+
+5
+00:00:14.350 --> 00:00:17.973
+Sessenta e três e vinte e cinco vira sessenta e quatro.
+
+6
+00:00:18.423 --> 00:00:22.904
+Módulos são assunto do bloco quatro, mas já dá para sentir o gostinho.

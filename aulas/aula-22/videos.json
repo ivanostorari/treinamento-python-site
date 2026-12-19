@@ -1,0 +1,69 @@
+{
+ "videos": [
+  {
+   "id": "01-por-que",
+   "titulo": "Por que testar",
+   "duracao": 66,
+   "mp4": "01-por-que.mp4",
+   "vtt": "01-por-que.vtt",
+   "poster": "slides/01-por-que-01.png",
+   "slides": [
+    "slides/01-por-que-01.png",
+    "slides/01-por-que-02.png",
+    "slides/01-por-que-03.png"
+   ]
+  },
+  {
+   "id": "02-pytest",
+   "titulo": "pytest",
+   "duracao": 78,
+   "mp4": "02-pytest.mp4",
+   "vtt": "02-pytest.vtt",
+   "poster": "slides/02-pytest-01.png",
+   "slides": [
+    "slides/02-pytest-01.png",
+    "slides/02-pytest-02.png",
+    "slides/02-pytest-03.png",
+    "slides/02-pytest-04.png"
+   ]
+  },
+  {
+   "id": "03-boas-praticas",
+   "titulo": "Bons testes e TDD",
+   "duracao": 48,
+   "mp4": "03-boas-praticas.mp4",
+   "vtt": "03-boas-praticas.vtt",
+   "poster": "slides/03-boas-praticas-01.png",
+   "slides": [
+    "slides/03-boas-praticas-01.png",
+    "slides/03-boas-praticas-02.png"
+   ]
+  },
+  {
+   "id": "04-type-hints",
+   "titulo": "Type hints e mypy",
+   "duracao": 68,
+   "mp4": "04-type-hints.mp4",
+   "vtt": "04-type-hints.vtt",
+   "poster": "slides/04-type-hints-01.png",
+   "slides": [
+    "slides/04-type-hints-01.png",
+    "slides/04-type-hints-02.png",
+    "slides/04-type-hints-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-tdd",
+   "titulo": "Exercício resolvido: TDD na prática",
+   "duracao": 27,
+   "mp4": "ex1-tdd.mp4",
+   "vtt": "ex1-tdd.vtt",
+   "poster": "slides/ex1-tdd-01.png",
+   "slides": [
+    "slides/ex1-tdd-01.png"
+   ]
+  }
+ ]
+}

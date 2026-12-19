@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.170
+O pathlib trata caminhos de arquivo como objetos.
+
+2
+00:00:03.620 --> 00:00:08.740
+A barra junta pastas e arquivos, e funciona igual no Windows e no Linux.
+
+3
+00:00:09.190 --> 00:00:13.137
+Write text e read text gravam e leem sem precisar do with open.
+
+4
+00:00:13.587 --> 00:00:18.219
+E glob encontra arquivos por padrão, como todos os ponto txt da pasta.
+
+5
+00:00:19.569 --> 00:00:25.734
+O itertools tem ferramentas para iteração: combinations gera todas as combinações, por exemplo de duplas.
+
+6
+00:00:26.184 --> 00:00:31.954
+E o defaultdict, do collections, é um dicionário que cria um valor padrão quando a chave não existe.
+
+7
+00:00:32.404 --> 00:00:36.967
+Aqui, cada estado começa com uma lista vazia, sem precisar de if.
+
+8
+00:00:37.417 --> 00:00:40.587
+É o agrupamento que você vai ver de novo no pandas.
+
+9
+00:00:41.936 --> 00:00:43.086
+Fechando.
+
+10
+00:00:43.536 --> 00:00:48.122
+Datas com strptime, strftime, timedelta e zoneinfo.
+
+11
+00:00:48.572 --> 00:00:50.685
+Padrões de texto com regex.
+
+12
+00:00:51.135 --> 00:00:52.656
+Caminhos com pathlib.
+
+13
+00:00:53.106 --> 00:00:55.915
+E itertools e defaultdict para o dia a dia.
+
+14
+00:00:56.365 --> 00:01:02.182
+Na próxima aula, vamos sair do seu computador e conversar com a internet: APIs com requests.
+
+15
+00:01:02.632 --> 00:01:03.758
+Até lá!

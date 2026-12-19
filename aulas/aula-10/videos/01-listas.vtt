@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.940
+Olá!
+
+2
+00:00:01.390 --> 00:00:04.839
+Imagine guardar as notas de uma turma de quarenta alunos.
+
+3
+00:00:05.289 --> 00:00:06.960
+Quarenta variáveis?
+
+4
+00:00:07.410 --> 00:00:08.978
+Impossível de manter.
+
+5
+00:00:09.428 --> 00:00:13.445
+Hoje você vai conhecer a estrutura mais usada do Python: a lista.
+
+6
+00:00:13.895 --> 00:00:17.099
+Uma variável que guarda vários valores, em ordem.
+
+7
+00:00:18.449 --> 00:00:22.814
+Uma lista é criada com colchetes, e os itens separados por vírgula.
+
+8
+00:00:23.264 --> 00:00:28.918
+Pode ser uma lista de textos, de números, ou até uma lista vazia, que vamos preencher depois.
+
+9
+00:00:29.368 --> 00:00:34.709
+E uma lista pode misturar tipos, embora normalmente a gente guarde coisas do mesmo tipo.
+
+10
+00:00:36.059 --> 00:00:41.307
+A boa notícia: tudo o que você aprendeu sobre índices nas strings vale para listas.
+
+11
+00:00:41.757 --> 00:00:44.055
+O primeiro item é o índice zero.
+
+12
+00:00:44.505 --> 00:00:46.189
+Menos um é o último.
+
+13
+00:00:46.639 --> 00:00:48.972
+Len diz quantos itens a lista tem.
+
+14
+00:00:49.422 --> 00:00:54.519
+E o fatiamento também funciona: frutas de zero a dois devolve os dois primeiros.
+
+15
+00:00:55.869 --> 00:00:57.924
+E aqui uma diferença importante.
+
+16
+00:00:58.374 --> 00:01:00.963
+Lembra que strings não podem ser alteradas?
+
+17
+00:01:01.413 --> 00:01:02.876
+Listas podem!
+
+18
+00:01:03.326 --> 00:01:06.519
+Atribuindo ao índice um, troco banana por laranja.
+
+19
+00:01:06.969 --> 00:01:09.674
+Por isso dizemos que listas são mutáveis.

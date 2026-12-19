@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 24: Consumindo APIs com requests</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 6. Python avançado · Aula 24</p>
+<h1>Consumindo APIs com requests</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 5 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Entender HTTP, URLs, métodos e códigos de status</li><li>Ler e navegar em respostas JSON</li><li>Fazer requisições com requests, com parâmetros e tratamento de erros</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-24-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-24-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>API: você faz uma requisição e recebe uma resposta, geralmente JSON.</li><li>Métodos: GET, POST, PUT/PATCH, DELETE. Status: 2xx ok, 4xx erro do cliente, 5xx do servidor.</li><li>json.loads(texto) e r.json() viram dicionários e listas.</li><li>requests.get(url, params={...}, headers={...}, timeout=10).</li><li>r.raise_for_status() + try/except requests.RequestException.</li><li>Nunca coloque chaves de API no código: use variáveis de ambiente.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>JSONDecodeError</code></td><td>A resposta não era JSON (talvez uma página de erro). Confira r.status_code.</td></tr><tr><td><code>O programa trava esperando</code></td><td>Faltou timeout=... no requests.get.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://adventofcode.com/" target="_blank" rel="noopener">Advent of Code</a></li><li><a href="https://github.com/TheAlgorithms/Python" target="_blank" rel="noopener">TheAlgorithms/Python</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 24, "videos": [{"id": "01-http", "titulo": "Como a web conversa", "duracao": 62, "mp4": "videos/01-http.mp4", "vtt": "videos/01-http.vtt", "poster": "videos/slides/01-http-01.png", "slides": ["videos/slides/01-http-01.png", "videos/slides/01-http-02.png", "videos/slides/01-http-03.png"]}, {"id": "02-json", "titulo": "Lendo respostas JSON", "duracao": 51, "mp4": "videos/02-json.mp4", "vtt": "videos/02-json.vtt", "poster": "videos/slides/02-json-01.png", "slides": ["videos/slides/02-json-01.png", "videos/slides/02-json-02.png", "videos/slides/02-json-03.png"]}, {"id": "03-requests", "titulo": "A biblioteca requests", "duracao": 107, "mp4": "videos/03-requests.mp4", "vtt": "videos/03-requests.vtt", "poster": "videos/slides/03-requests-01.png", "slides": ["videos/slides/03-requests-01.png", "videos/slides/03-requests-02.png", "videos/slides/03-requests-03.png", "videos/slides/03-requests-04.png"]}], "videos_exercicios": [{"id": "ex1-cotacao", "titulo": "Exercício resolvido: cotação do dólar", "duracao": 19, "mp4": "videos/ex1-cotacao.mp4", "vtt": "videos/ex1-cotacao.vtt", "poster": "videos/slides/ex1-cotacao-01.png", "slides": ["videos/slides/ex1-cotacao-01.png"]}], "exercicios": [{"id": "loads", "titulo": "JSON para dicionário", "enunciado": "A variável <code>resposta<\/code> tem o JSON do ViaCEP. Converta e mostre <code>São Paulo - SP<\/code>.", "codigo_inicial": "import json\n\nresposta = '{\"cep\": \"01310-100\", \"logradouro\": \"Avenida Paulista\", \"localidade\": \"São Paulo\", \"uf\": \"SP\"}'\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mostra cidade e UF", "verificacao": "linhas == ['São Paulo - SP']"}, {"descricao": "Usa json.loads", "verificacao": "'json.loads' in codigo"}], "dicas": ["dados = json.loads(resposta)", "dados[\"localidade\"] e dados[\"uf\"]", "print(dados[\"localidade\"], \"-\", dados[\"uf\"])"], "solucao": "import json\n\nresposta = '{\"cep\": \"01310-100\", \"logradouro\": \"Avenida Paulista\", \"localidade\": \"São Paulo\", \"uf\": \"SP\"}'\ndados = json.loads(resposta)\nprint(dados[\"localidade\"], \"-\", dados[\"uf\"])\n"}, {"id": "status", "titulo": "Interpretando status", "enunciado": "Crie <code>descrever(status)<\/code>: 200–299 → <code>'sucesso'<\/code>, 400–499 → <code>'erro do cliente'<\/code>, 500–599 → <code>'erro do servidor'<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "200", "verificacao": "ns['descrever'](200) == 'sucesso'"}, {"descricao": "404", "verificacao": "ns['descrever'](404) == 'erro do cliente'"}, {"descricao": "503", "verificacao": "ns['descrever'](503) == 'erro do servidor'"}], "dicas": ["Use comparações encadeadas: 200 <= status < 300.", "Um if para cada faixa.", "return 'erro do servidor' para 500 a 599."], "solucao": "def descrever(status):\n    if 200 <= status < 300:\n        return 'sucesso'\n    if 400 <= status < 500:\n        return 'erro do cliente'\n    if 500 <= status < 600:\n        return 'erro do servidor'\n"}, {"id": "aninhado", "titulo": "Previsão do tempo", "enunciado": "Crie <code>maxima_da_semana(dados)<\/code> que recebe o dicionário com a lista <code>'previsao'<\/code> e devolve o dia com a maior temperatura máxima.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Dia mais quente", "verificacao": "ns['maxima_da_semana']({'cidade': 'Recife', 'previsao': [{'dia': 'seg', 'max': 31}, {'dia': 'ter', 'max': 33}, {'dia': 'qua', 'max': 30}]}) == 'ter'"}], "dicas": ["dados[\"previsao\"] é uma lista de dicionários.", "max(lista, key=lambda p: p[\"max\"])", "return melhor[\"dia\"]"], "solucao": "def maxima_da_semana(dados):\n    melhor = max(dados[\"previsao\"], key=lambda p: p[\"max\"])\n    return melhor[\"dia\"]\n"}, {"id": "url", "titulo": "Montando a URL", "enunciado": "Crie <code>url_cep(cep)<\/code> que limpa o CEP (só dígitos) e devolve <code>https://viacep.com.br/ws/DIGITOS/json/<\/code>. Se não tiver 8 dígitos, lance <code>ValueError<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Com hífen", "verificacao": "ns['url_cep']('01310-100') == 'https://viacep.com.br/ws/01310100/json/'"}, {"descricao": "Inválido", "verificacao": "_lanca(ns['url_cep'], '123') is not None"}], "dicas": ["Junte só os dígitos: ''.join(c for c in cep if c.isdigit())", "if len(digitos) != 8: raise ValueError(...)", "return f\"https://viacep.com.br/ws/{digitos}/json/\""], "solucao": "def url_cep(cep):\n    digitos = \"\".join(c for c in cep if c.isdigit())\n    if len(digitos) != 8:\n        raise ValueError(\"CEP deve ter 8 dígitos\")\n    return f\"https://viacep.com.br/ws/{digitos}/json/\"\n"}, {"id": "relatorio", "titulo": "Desafio: relatório de repositórios", "enunciado": "A variável <code>resposta<\/code> imita a API do GitHub. Crie <code>top_estrelas(resposta, n)<\/code> que devolve os nomes dos n repositórios com mais estrelas (<code>stargazers_count<\/code>), do maior para o menor.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Top 2", "verificacao": "ns['top_estrelas']('[{\"name\": \"a\", \"stargazers_count\": 5}, {\"name\": \"b\", \"stargazers_count\": 50}, {\"name\": \"c\", \"stargazers_count\": 20}]', 2) == ['b', 'c']"}], "dicas": ["repos = json.loads(resposta) é uma lista de dicionários.", "sort(key=lambda r: r[\"stargazers_count\"], reverse=True)", "return [r[\"name\"] for r in repos[:n]]"], "solucao": "import json\n\n\ndef top_estrelas(resposta, n):\n    repos = json.loads(resposta)\n    repos.sort(key=lambda r: r[\"stargazers_count\"], reverse=True)\n    return [r[\"name\"] for r in repos[:n]]\n"}], "resumo": {"pontos": ["API: você faz uma requisição e recebe uma resposta, geralmente JSON.", "Métodos: GET, POST, PUT/PATCH, DELETE. Status: 2xx ok, 4xx erro do cliente, 5xx do servidor.", "json.loads(texto) e r.json() viram dicionários e listas.", "requests.get(url, params={...}, headers={...}, timeout=10).", "r.raise_for_status() + try/except requests.RequestException.", "Nunca coloque chaves de API no código: use variáveis de ambiente."], "erros_comuns": [["JSONDecodeError", "A resposta não era JSON (talvez uma página de erro). Confira r.status_code."], ["O programa trava esperando", "Faltou timeout=... no requests.get."]], "quiz": [{"pergunta": "O que significa o status 404?", "opcoes": ["Sucesso", "Não encontrado", "Erro no servidor"], "correta": 1}, {"pergunta": "Qual método busca dados?", "opcoes": ["GET", "POST", "DELETE"], "correta": 0}, {"pergunta": "O que raise_for_status() faz?", "opcoes": ["Converte para JSON", "Lança erro se o status for 4xx/5xx", "Repete o pedido"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

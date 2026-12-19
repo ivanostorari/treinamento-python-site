@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.964
+Olá!
+
+2
+00:00:01.414 --> 00:00:05.814
+Até hoje, tudo que os seus programas guardavam sumia quando eles fechavam.
+
+3
+00:00:06.264 --> 00:00:08.388
+Lembra da agenda de contatos?
+
+4
+00:00:08.838 --> 00:00:10.220
+Hoje isso muda.
+
+5
+00:00:10.670 --> 00:00:18.391
+Você vai aprender a salvar e carregar dados em arquivos, nos três formatos mais usados: texto, CSV e JSON.
+
+6
+00:00:19.741 --> 00:00:26.010
+Para abrir um arquivo, use a função open com três informações: o nome do arquivo, o modo e o encoding.
+
+7
+00:00:26.460 --> 00:00:29.896
+O modo w, de write, cria o arquivo para escrita.
+
+8
+00:00:30.346 --> 00:00:34.758
+O encoding utf-8 garante que acentos funcionem em qualquer computador.
+
+9
+00:00:35.208 --> 00:00:41.640
+E o with é a forma segura: quando o bloco termina, o arquivo é fechado automaticamente, mesmo se der erro.
+
+10
+00:00:42.090 --> 00:00:45.562
+O write grava texto, e o barra n quebra a linha.
+
+11
+00:00:46.911 --> 00:00:51.242
+Para ler, o modo padrão é r, de read, então nem preciso escrever.
+
+12
+00:00:51.692 --> 00:00:55.697
+O jeito mais comum é percorrer o arquivo com for, linha por linha.
+
+13
+00:00:56.147 --> 00:00:59.700
+Cada linha vem com o barra n no final, por isso uso strip.
+
+14
+00:01:00.150 --> 00:01:02.565
+E com split eu separo o nome da nota.
+
+15
+00:01:03.015 --> 00:01:08.089
+Repare que tudo que vem do arquivo é texto: para fazer contas, converta com float ou int.
+
+16
+00:01:09.438 --> 00:01:11.621
+Os três modos principais.
+
+17
+00:01:12.071 --> 00:01:15.949
+R lê e dá FileNotFoundError se o arquivo não existir.
+
+18
+00:01:16.399 --> 00:01:20.787
+W escreve do zero e, atenção, apaga tudo que havia antes.
+
+19
+00:01:21.237 --> 00:01:26.880
+A, de append, acrescenta no final sem apagar nada, perfeito para logs e históricos.
+
+20
+00:01:27.330 --> 00:01:32.287
+E, por favor, sempre informe o encoding utf-8, principalmente no Windows.
+
+21
+00:01:33.637 --> 00:01:38.502
+Também dá para ler o arquivo inteiro de uma vez com read, que devolve um único texto.
+
+22
+00:01:38.952 --> 00:01:43.596
+E splitlines quebra esse texto em uma lista de linhas, já sem os barra n.
+
+23
+00:01:44.046 --> 00:01:46.693
+Para arquivos pequenos, é bem prático.

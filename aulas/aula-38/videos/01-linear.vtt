@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.917
+Olá!
+
+2
+00:00:01.367 --> 00:00:06.092
+Hoje você vai aprender a prever números, como o preço de um imóvel, com regressão.
+
+3
+00:00:06.542 --> 00:00:14.855
+Vamos começar pelo modelo mais simples e mais interpretável de todos, a regressão linear, e depois compará-lo com modelos mais poderosos.
+
+4
+00:00:16.205 --> 00:00:19.305
+Lembra do gráfico de dispersão de área por preço?
+
+5
+00:00:19.755 --> 00:00:24.294
+A regressão linear encontra a reta que passa mais perto de todos os pontos.
+
+6
+00:00:24.744 --> 00:00:28.413
+Preço igual a um número vezes a área, mais uma constante.
+
+7
+00:00:28.863 --> 00:00:33.229
+Com várias variáveis, cada uma ganha o seu peso, o seu coeficiente.
+
+8
+00:00:33.679 --> 00:00:38.450
+E mais perto quer dizer: a reta que deixa a menor soma dos erros ao quadrado.
+
+9
+00:00:39.800 --> 00:00:43.179
+Treino com fit, e o modelo aprende os coeficientes.
+
+10
+00:00:43.629 --> 00:00:47.460
+A grande vantagem da regressão linear é poder ler o que ela aprendeu.
+
+11
+00:00:47.910 --> 00:00:56.583
+O coeficiente da área, perto de seis mil, quer dizer: mantendo o resto igual, cada metro quadrado a mais soma uns seis mil reais ao preço.
+
+12
+00:00:57.033 --> 00:01:02.176
+E a idade do imóvel tem coeficiente negativo: cada ano a mais tira uns três mil.
+
+13
+00:01:02.626 --> 00:01:05.633
+Isso é ouro para explicar o modelo ao cliente.

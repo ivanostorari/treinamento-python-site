@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.961
+Vamos às regras para nomes de variáveis.
+
+2
+00:00:03.411 --> 00:00:06.174
+Pode usar letras, números e o sublinhado.
+
+3
+00:00:06.624 --> 00:00:08.539
+Não pode começar com número.
+
+4
+00:00:08.989 --> 00:00:11.253
+Não pode ter espaço nem hífen.
+
+5
+00:00:11.703 --> 00:00:20.411
+E lembre: maiúsculas e minúsculas são diferentes, então nome com n minúsculo e Nome com N maiúsculo são duas variáveis diferentes.
+
+6
+00:00:21.761 --> 00:00:23.444
+Veja alguns exemplos.
+
+7
+00:00:23.894 --> 00:00:26.413
+Nota sublinhado final está certo.
+
+8
+00:00:26.863 --> 00:00:28.280
+Nota dois também.
+
+9
+00:00:28.730 --> 00:00:31.841
+Dois nota está errado, porque começa com número.
+
+10
+00:00:32.291 --> 00:00:37.121
+E nota hífen final está errado, porque o Python acha que é uma conta de menos.
+
+11
+00:00:37.571 --> 00:00:40.450
+Para separar palavras, use o sublinhado.
+
+12
+00:00:40.900 --> 00:00:45.150
+Esse estilo tem até nome: snake case, que é o padrão do Python.
+
+13
+00:00:46.500 --> 00:00:48.671
+Agora uma dica de bom programador.
+
+14
+00:00:49.121 --> 00:00:52.429
+Compare x e y com salário e desconto.
+
+15
+00:00:52.879 --> 00:00:58.557
+As duas versões funcionam, mas na segunda você entende o código sem precisar de comentário.
+
+16
+00:00:59.007 --> 00:01:01.723
+Bons nomes são o melhor comentário que existe.
+
+17
+00:01:02.173 --> 00:01:08.536
+Ah, e evite acentos em nomes de variáveis: funciona, mas pode causar problemas em alguns lugares.

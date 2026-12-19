@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.624
+Parabéns por concluir o bloco cinco!
+
+2
+00:00:03.074 --> 00:00:08.264
+O projetinho agora é um sistema de biblioteca, com livros, usuários e empréstimos.
+
+3
+00:00:08.714 --> 00:00:13.950
+É o seu primeiro programa orientado a objetos, em que várias classes trabalham juntas.
+
+4
+00:00:15.300 --> 00:00:17.320
+Primeiro, as regras.
+
+5
+00:00:17.770 --> 00:00:21.613
+Cada livro tem título, autor e um código, o ISBN.
+
+6
+00:00:22.063 --> 00:00:26.358
+Um livro emprestado não pode ser emprestado de novo até ser devolvido.
+
+7
+00:00:26.808 --> 00:00:30.582
+Cada usuário pode ter no máximo três livros ao mesmo tempo.
+
+8
+00:00:31.032 --> 00:00:34.155
+E ao devolver, o livro volta a ficar disponível.
+
+9
+00:00:35.504 --> 00:00:36.793
+Agora o desenho.
+
+10
+00:00:37.243 --> 00:00:40.366
+Livro é uma dataclass, porque só guarda dados.
+
+11
+00:00:40.816 --> 00:00:44.322
+Usuário tem o nome e a lista dos livros que pegou.
+
+12
+00:00:44.772 --> 00:00:48.453
+E a Biblioteca guarda o acervo e aplica as regras.
+
+13
+00:00:48.903 --> 00:00:52.014
+Repare que cada classe tem uma responsabilidade.
+
+14
+00:00:52.464 --> 00:00:56.563
+E no final, testes vão garantir que as regras realmente funcionam.

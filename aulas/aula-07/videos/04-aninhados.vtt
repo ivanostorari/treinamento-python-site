@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.775
+Você pode colocar um laço dentro de outro.
+
+2
+00:00:03.225 --> 00:00:07.242
+Para cada volta do laço de fora, o laço de dentro roda inteiro.
+
+3
+00:00:07.692 --> 00:00:11.918
+Aqui, para cada linha de um a três, percorro as colunas de um a três.
+
+4
+00:00:12.368 --> 00:00:15.119
+O resultado é uma grade de nove pares.
+
+5
+00:00:15.569 --> 00:00:18.901
+Repare no print vazio no final: ele só pula a linha.
+
+6
+00:00:20.251 --> 00:00:23.909
+E um clássico de programação: desenhar com caracteres.
+
+7
+00:00:24.359 --> 00:00:28.155
+Para i de um a cinco, mostro o asterisco multiplicado por i.
+
+8
+00:00:28.605 --> 00:00:31.426
+Lembra que texto vezes número repete o texto?
+
+9
+00:00:31.876 --> 00:00:33.850
+Sai um triângulo crescente.
+
+10
+00:00:34.300 --> 00:00:38.143
+Esse tipo de exercício treina muito o raciocínio com laços.
+
+11
+00:00:39.493 --> 00:00:40.921
+Resumindo a aula.
+
+12
+00:00:41.371 --> 00:00:45.109
+O for percorre sequências, como ranges e textos.
+
+13
+00:00:45.559 --> 00:00:47.568
+No range, o fim nunca entra.
+
+14
+00:00:48.018 --> 00:00:51.570
+Break interrompe o laço, continue pula para a próxima volta.
+
+15
+00:00:52.020 --> 00:00:54.749
+E o else do for roda quando não houve break.
+
+16
+00:00:55.199 --> 00:00:57.161
+Agora, mãos à obra!

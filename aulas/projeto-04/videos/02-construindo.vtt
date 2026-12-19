@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.123
+Carregar tenta abrir o arquivo e ler o JSON.
+
+2
+00:00:03.573 --> 00:00:09.633
+Na primeira vez que o programa roda, o arquivo ainda não existe, e o open lança FileNotFoundError.
+
+3
+00:00:10.083 --> 00:00:12.754
+Nesse caso, a lista começa vazia.
+
+4
+00:00:13.204 --> 00:00:19.276
+Salvar grava a lista inteira com json dump, com acentos preservados e indentação para ficar legível.
+
+5
+00:00:20.626 --> 00:00:26.349
+A pessoa pode digitar quarenta e cinco vírgula noventa, com vírgula, ou digitar uma palavra por engano.
+
+6
+00:00:26.799 --> 00:00:30.561
+A função ler valor troca a vírgula por ponto e tenta converter.
+
+7
+00:00:31.011 --> 00:00:36.561
+Se não for número, ou se for zero ou negativo, devolve None, e o menu pede de novo.
+
+8
+00:00:37.911 --> 00:00:46.165
+O resumo usa o padrão que você já conhece: um dicionário que começa vazio, e para cada gasto, soma o valor na categoria com get e zero.
+
+9
+00:00:46.615 --> 00:00:52.095
+No fim, você tem o total gasto em comida, transporte, lazer, e assim por diante.
+
+10
+00:00:53.445 --> 00:01:00.063
+E para exportar, o DictWriter do módulo csv é perfeito, porque os gastos já são dicionários.
+
+11
+00:01:00.513 --> 00:01:04.332
+Escreve o cabeçalho e depois todas as linhas de uma vez.
+
+12
+00:01:04.782 --> 00:01:10.042
+Abra o arquivo no Excel ou no Google Planilhas e veja seus gastos organizados.
+
+13
+00:01:10.492 --> 00:01:15.205
+Agora é a sua vez: construa o projeto etapa por etapa na aba Pratique.
+
+14
+00:01:15.655 --> 00:01:17.025
+Bom trabalho!

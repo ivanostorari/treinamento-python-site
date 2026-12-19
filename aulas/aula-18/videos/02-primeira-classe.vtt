@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.435
+Para criar uma classe, use a palavra class e um nome em PascalCase.
+
+2
+00:00:04.885 --> 00:00:10.853
+Dentro dela, o método especial dunder init, que é chamado automaticamente quando você cria um objeto.
+
+3
+00:00:11.303 --> 00:00:14.600
+Ele recebe os dados e guarda nos atributos.
+
+4
+00:00:15.050 --> 00:00:21.876
+Para criar um objeto, chame a classe como se fosse uma função: Cachorro, abre parênteses, Rex, três.
+
+5
+00:00:22.326 --> 00:00:26.436
+Pronto, rex é um objeto, e rex ponto nome vale Rex.
+
+6
+00:00:27.786 --> 00:00:29.481
+E o que é esse self?
+
+7
+00:00:29.931 --> 00:00:33.902
+Self é o próprio objeto que está sendo criado ou usado.
+
+8
+00:00:34.352 --> 00:00:39.089
+Self ponto nome igual a nome quer dizer: guarde esse nome dentro deste objeto.
+
+9
+00:00:39.539 --> 00:00:42.778
+Se você vem do C sharp, self é o this.
+
+10
+00:00:43.228 --> 00:00:49.010
+A diferença é que no Python ele é escrito explicitamente, como primeiro parâmetro de todo método.
+
+11
+00:00:50.360 --> 00:00:55.956
+Com a mesma classe você cria quantos objetos quiser, e cada um guarda os seus próprios dados.
+
+12
+00:00:56.406 --> 00:00:59.819
+Se a Bela faz aniversário, só a idade dela muda.
+
+13
+00:01:00.269 --> 00:01:02.382
+A do Rex continua três.

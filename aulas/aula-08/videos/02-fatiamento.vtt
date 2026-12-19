@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.855
+Agora o fatiamento, um dos recursos mais elegantes do Python.
+
+2
+00:00:04.305 --> 00:00:08.264
+Com dois pontos entre os colchetes, você pega um pedaço do texto.
+
+3
+00:00:08.714 --> 00:00:13.067
+Zero a três pega os índices zero, um e dois: P, r, o.
+
+4
+00:00:13.517 --> 00:00:15.653
+Igual ao range, o fim não entra.
+
+5
+00:00:17.003 --> 00:00:20.034
+Se você omitir o início, começa do começo.
+
+6
+00:00:20.484 --> 00:00:23.015
+Se omitir o fim, vai até o final.
+
+7
+00:00:23.465 --> 00:00:30.175
+E combinando com índices negativos: menos quatro, dois pontos, pega os quatro últimos caracteres.
+
+8
+00:00:30.625 --> 00:00:35.501
+Muito usado para pegar extensões de arquivos, finais de códigos e assim por diante.
+
+9
+00:00:36.851 --> 00:00:40.532
+O fatiamento também aceita um passo, igual ao range.
+
+10
+00:00:40.982 --> 00:00:45.486
+Dois pontos, dois pontos, dois pega um caractere sim, outro não.
+
+11
+00:00:45.936 --> 00:00:51.904
+E o truque mais famoso do Python: dois pontos, dois pontos, menos um, que inverte o texto.
+
+12
+00:00:52.354 --> 00:00:54.328
+Python de trás para frente.
+
+13
+00:00:55.677 --> 00:00:58.824
+E com isso, um problema clássico fica fácil.
+
+14
+00:00:59.274 --> 00:01:04.440
+Palíndromo é uma palavra que se lê igual de frente para trás, como arara ou radar.
+
+15
+00:01:04.890 --> 00:01:08.060
+Basta comparar a palavra com ela mesma invertida.

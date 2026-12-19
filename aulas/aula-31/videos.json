@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-filtros",
+   "titulo": "Filtros",
+   "duracao": 60,
+   "mp4": "01-filtros.mp4",
+   "vtt": "01-filtros.vtt",
+   "poster": "slides/01-filtros-01.png",
+   "slides": [
+    "slides/01-filtros-01.png",
+    "slides/01-filtros-02.png",
+    "slides/01-filtros-03.png"
+   ]
+  },
+  {
+   "id": "02-groupby",
+   "titulo": "Agrupando",
+   "duracao": 66,
+   "mp4": "02-groupby.mp4",
+   "vtt": "02-groupby.vtt",
+   "poster": "slides/02-groupby-01.png",
+   "slides": [
+    "slides/02-groupby-01.png",
+    "slides/02-groupby-02.png",
+    "slides/02-groupby-03.png"
+   ]
+  },
+  {
+   "id": "03-merge",
+   "titulo": "Juntando tabelas",
+   "duracao": 84,
+   "mp4": "03-merge.mp4",
+   "vtt": "03-merge.vtt",
+   "poster": "slides/03-merge-01.png",
+   "slides": [
+    "slides/03-merge-01.png",
+    "slides/03-merge-02.png",
+    "slides/03-merge-03.png",
+    "slides/03-merge-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-melhor-cliente",
+   "titulo": "Exercício resolvido: melhor cliente por estado",
+   "duracao": 19,
+   "mp4": "ex1-melhor-cliente.mp4",
+   "vtt": "ex1-melhor-cliente.vtt",
+   "poster": "slides/ex1-melhor-cliente-01.png",
+   "slides": [
+    "slides/ex1-melhor-cliente-01.png"
+   ]
+  }
+ ]
+}

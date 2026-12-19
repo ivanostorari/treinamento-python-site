@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 31: Filtrar, agrupar e juntar tabelas</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 7. Fundamentos de dados · Aula 31</p>
+<h1>Filtrar, agrupar e juntar tabelas</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 6 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Filtrar linhas com condições combinadas, isin e query</li><li>Agrupar com groupby e agg</li><li>Montar tabelas dinâmicas com pivot_table</li><li>Juntar tabelas com merge e concat</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-31-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-31-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Filtros: (cond1) &amp; (cond2), |, ~; .isin([...]); df.query(&#x27;col &gt; @var&#x27;).</li><li>groupby(&#x27;col&#x27;)[&#x27;valor&#x27;].sum(); .agg(nome=(&#x27;col&#x27;, &#x27;func&#x27;)); reset_index().</li><li>pivot_table(values, index, columns, aggfunc, fill_value).</li><li>merge(outra, on=&#x27;chave&#x27;, how=&#x27;left&#x27;|&#x27;inner&#x27;|&#x27;right&#x27;|&#x27;outer&#x27;): confira os nulos.</li><li>pd.concat([df1, df2], ignore_index=True) empilha.</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>TypeError ao combinar condições</code></td><td>Faltaram os parênteses em volta de cada condição.</td></tr><tr><td><code>O merge multiplicou as linhas</code></td><td>A chave se repete na tabela da direita: confira duplicados.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/rougier/numpy-100" target="_blank" rel="noopener">100 exercícios de NumPy</a></li><li><a href="https://github.com/guipsamora/pandas_exercises" target="_blank" rel="noopener">Pandas exercises</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 31, "videos": [{"id": "01-filtros", "titulo": "Filtros", "duracao": 60, "mp4": "videos/01-filtros.mp4", "vtt": "videos/01-filtros.vtt", "poster": "videos/slides/01-filtros-01.png", "slides": ["videos/slides/01-filtros-01.png", "videos/slides/01-filtros-02.png", "videos/slides/01-filtros-03.png"]}, {"id": "02-groupby", "titulo": "Agrupando", "duracao": 66, "mp4": "videos/02-groupby.mp4", "vtt": "videos/02-groupby.vtt", "poster": "videos/slides/02-groupby-01.png", "slides": ["videos/slides/02-groupby-01.png", "videos/slides/02-groupby-02.png", "videos/slides/02-groupby-03.png"]}, {"id": "03-merge", "titulo": "Juntando tabelas", "duracao": 84, "mp4": "videos/03-merge.mp4", "vtt": "videos/03-merge.vtt", "poster": "videos/slides/03-merge-01.png", "slides": ["videos/slides/03-merge-01.png", "videos/slides/03-merge-02.png", "videos/slides/03-merge-03.png", "videos/slides/03-merge-04.png"]}], "videos_exercicios": [{"id": "ex1-melhor-cliente", "titulo": "Exercício resolvido: melhor cliente por estado", "duracao": 19, "mp4": "videos/ex1-melhor-cliente.mp4", "vtt": "videos/ex1-melhor-cliente.vtt", "poster": "videos/slides/ex1-melhor-cliente-01.png", "slides": ["videos/slides/ex1-melhor-cliente-01.png"]}], "exercicios": [{"id": "filtro", "titulo": "Filtro combinado", "enunciado": "Crie <code>bebidas_grandes<\/code> com as vendas de categoria <code>bebida<\/code> <b>e<\/b> qtd ≥ 3.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Pedidos 4 e 6", "verificacao": "ns['bebidas_grandes']['pedido'].tolist() == [4, 6]"}], "dicas": ["Duas condições entre parênteses.", "& é o E.", "(vendas[\"categoria\"] == \"bebida\") & (vendas[\"qtd\"] >= 3)"], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nbebidas_grandes = vendas[(vendas[\"categoria\"] == \"bebida\") & (vendas[\"qtd\"] >= 3)]\n"}, {"id": "isin", "titulo": "isin", "enunciado": "Crie <code>selecionados<\/code> com as vendas dos produtos Café ou Bolo, usando <code>isin<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Pedidos 1, 3 e 5", "verificacao": "ns['selecionados']['pedido'].tolist() == [1, 3, 5]"}, {"descricao": "Usa isin", "verificacao": "'isin(' in codigo"}], "dicas": ["vendas[\"produto\"].isin([...])", "Use a máscara dentro de vendas[...].", "vendas[vendas[\"produto\"].isin([\"Café\", \"Bolo\"])]"], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nselecionados = vendas[vendas[\"produto\"].isin([\"Café\", \"Bolo\"])]\n"}, {"id": "groupby", "titulo": "Faturamento por categoria", "enunciado": "Crie <code>por_categoria<\/code>: uma Series com a soma de <code>total<\/code> por <code>categoria<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Bebida", "verificacao": "ns['por_categoria']['bebida'] == 25 + 21 + 12.5 + 15"}, {"descricao": "Padaria", "verificacao": "round(ns['por_categoria']['padaria'], 2) == 49.0"}], "dicas": ["vendas.groupby(\"categoria\")", "[\"total\"].sum()", "por_categoria = vendas.groupby(\"categoria\")[\"total\"].sum()"], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\npor_categoria = vendas.groupby(\"categoria\")[\"total\"].sum()\n"}, {"id": "agg", "titulo": "Resumo com agg", "enunciado": "Crie <code>resumo<\/code> com, por categoria, as colunas <code>faturamento<\/code> (soma de total) e <code>pedidos<\/code> (contagem), com <code>reset_index()<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Colunas", "verificacao": "list(ns['resumo'].columns) == ['categoria', 'faturamento', 'pedidos']"}, {"descricao": "Pedidos", "verificacao": "ns['resumo']['pedidos'].tolist() == [4, 3]"}], "dicas": [".agg(faturamento=(\"total\", \"sum\"), pedidos=(\"pedido\", \"count\"))", "Termine com .reset_index().", "A ordem das categorias é alfabética."], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nresumo = vendas.groupby(\"categoria\").agg(faturamento=(\"total\", \"sum\"), pedidos=(\"pedido\", \"count\")).reset_index()\n"}, {"id": "merge", "titulo": "merge", "enunciado": "Junte <code>vendas<\/code> com <code>clientes<\/code> (left, por <code>cliente_id<\/code>) em <code>completo<\/code>, e crie <code>sem_cadastro<\/code>: a lista dos <code>cliente_id<\/code> que ficaram sem nome.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nclientes = pd.read_csv(io.StringIO('cliente_id,nome,uf\\n10,Ana,SP\\n11,Bruno,RJ\\n12,Carla,SP\\n14,Davi,MG\\n'))\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Mesmo nº de linhas", "verificacao": "len(ns['completo']) == 7"}, {"descricao": "Tem a UF", "verificacao": "'uf' in ns['completo'].columns"}, {"descricao": "Cliente 13", "verificacao": "ns['sem_cadastro'] == [13]"}], "dicas": ["vendas.merge(clientes, on=\"cliente_id\", how=\"left\")", "completo[\"nome\"].isna() mostra quem não achou par.", ".unique().tolist()"], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nclientes = pd.read_csv(io.StringIO('cliente_id,nome,uf\\n10,Ana,SP\\n11,Bruno,RJ\\n12,Carla,SP\\n14,Davi,MG\\n'))\ncompleto = vendas.merge(clientes, on=\"cliente_id\", how=\"left\")\nsem_cadastro = completo[completo[\"nome\"].isna()][\"cliente_id\"].unique().tolist()\n"}, {"id": "pivot", "titulo": "Desafio: tabela dinâmica", "enunciado": "Crie a coluna <code>mes<\/code> (<code>pd.to_datetime(...).dt.month<\/code>) e a <code>tabela<\/code> com meses nas linhas, categorias nas colunas e a soma de total, com <code>fill_value=0<\/code>.", "codigo_inicial": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Formato", "verificacao": "ns['tabela'].shape == (3, 2)"}, {"descricao": "Março sem bebida", "verificacao": "ns['tabela'].loc[3, 'bebida'] == 0"}, {"descricao": "Janeiro padaria", "verificacao": "ns['tabela'].loc[1, 'padaria'] == 33"}], "dicas": ["vendas[\"mes\"] = pd.to_datetime(vendas[\"data\"]).dt.month", "pd.pivot_table(vendas, values=\"total\", index=\"mes\", columns=\"categoria\", aggfunc=\"sum\")", "Acrescente fill_value=0."], "solucao": "import io\nimport pandas as pd\n\nvendas = pd.read_csv(io.StringIO('pedido,data,cliente_id,produto,categoria,qtd,preco\\n1,2027-01-05,10,Café,bebida,2,12.5\\n2,2027-01-05,11,Pão,padaria,10,0.8\\n3,2027-01-12,10,Bolo,padaria,1,25.0\\n4,2027-02-03,12,Suco,bebida,3,7.0\\n5,2027-02-10,11,Café,bebida,1,12.5\\n6,2027-02-18,13,Água,bebida,6,2.5\\n7,2027-03-02,10,Pão,padaria,20,0.8\\n'))\nvendas['total'] = vendas['qtd'] * vendas['preco']\nvendas[\"mes\"] = pd.to_datetime(vendas[\"data\"]).dt.month\ntabela = pd.pivot_table(vendas, values=\"total\", index=\"mes\", columns=\"categoria\", aggfunc=\"sum\", fill_value=0)\n"}], "resumo": {"pontos": ["Filtros: (cond1) & (cond2), |, ~; .isin([...]); df.query('col > @var').", "groupby('col')['valor'].sum(); .agg(nome=('col', 'func')); reset_index().", "pivot_table(values, index, columns, aggfunc, fill_value).", "merge(outra, on='chave', how='left'|'inner'|'right'|'outer'): confira os nulos.", "pd.concat([df1, df2], ignore_index=True) empilha."], "erros_comuns": [["TypeError ao combinar condições", "Faltaram os parênteses em volta de cada condição."], ["O merge multiplicou as linhas", "A chave se repete na tabela da direita: confira duplicados."]], "quiz": [{"pergunta": "Qual operador é o E entre máscaras?", "opcoes": ["and", "&", "&&"], "correta": 1}, {"pergunta": "O merge equivale a...", "opcoes": ["PROCV / JOIN", "SOMA", "Filtro"], "correta": 0}, {"pergunta": "how='left' mantém...", "opcoes": ["Só linhas com par", "Todas as linhas da tabela da esquerda", "Só a direita"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

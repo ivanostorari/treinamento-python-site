@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.133
+Criar um módulo é fácil: qualquer arquivo ponto py é um módulo.
+
+2
+00:00:04.583 --> 00:00:08.681
+Crie um arquivo chamado utilidades ponto py com algumas funções.
+
+3
+00:00:09.131 --> 00:00:11.047
+Pronto, você tem um módulo.
+
+4
+00:00:12.397 --> 00:00:17.494
+No arquivo principal, na mesma pasta, é só importar pelo nome, sem o ponto py.
+
+5
+00:00:17.944 --> 00:00:20.173
+E usar como qualquer outro módulo.
+
+6
+00:00:20.623 --> 00:00:25.964
+Assim você organiza um programa grande em vários arquivos, cada um com uma responsabilidade.
+
+7
+00:00:27.313 --> 00:00:28.939
+Um detalhe importante.
+
+8
+00:00:29.389 --> 00:00:33.058
+Quando você importa um módulo, o Python executa o arquivo inteiro.
+
+9
+00:00:33.508 --> 00:00:36.677
+Se tiver um print solto lá, ele vai aparecer.
+
+10
+00:00:37.127 --> 00:00:42.143
+Para evitar isso, coloque o código de teste dentro de if dunder name igual a dunder main.
+
+11
+00:00:42.593 --> 00:00:48.200
+Essa condição só é verdadeira quando o arquivo é executado diretamente, e não quando é importado.
+
+12
+00:00:48.650 --> 00:00:51.483
+Você vai ver isso em quase todo projeto Python.
+
+13
+00:00:52.833 --> 00:00:56.548
+E quando você tem muitos módulos, pode agrupá-los em pastas.
+
+14
+00:00:56.998 --> 00:00:59.494
+Uma pasta com módulos é um pacote.
+
+15
+00:00:59.944 --> 00:01:02.893
+Você importa com ponto: pasta ponto módulo.
+
+16
+00:01:03.343 --> 00:01:07.790
+É assim que bibliotecas grandes, como o pandas, são organizadas.

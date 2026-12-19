@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.276
+Agora um exercício de detetive.
+
+2
+00:00:02.726 --> 00:00:05.698
+Este código tem três erros, um em cada linha.
+
+3
+00:00:06.148 --> 00:00:08.806
+Pause o vídeo e tente encontrar os três.
+
+4
+00:00:10.156 --> 00:00:11.178
+Vamos lá.
+
+5
+00:00:11.628 --> 00:00:14.879
+Na primeira linha, o Print está com P maiúsculo.
+
+6
+00:00:15.329 --> 00:00:18.940
+Já vimos que o Python diferencia maiúsculas de minúsculas.
+
+7
+00:00:19.390 --> 00:00:22.722
+Na segunda linha, as aspas abrem, mas não fecham.
+
+8
+00:00:23.172 --> 00:00:27.084
+E na terceira linha, faltaram os parênteses em volta do texto.
+
+9
+00:00:27.534 --> 00:00:30.680
+No Python, o print sempre precisa de parênteses.
+
+10
+00:00:32.030 --> 00:00:34.155
+E aqui está o código corrigido.
+
+11
+00:00:34.605 --> 00:00:41.896
+Repare como agora as três linhas seguem exatamente a mesma regra: print minúsculo, parênteses, e o texto entre aspas.
+
+12
+00:00:42.346 --> 00:00:43.797
+Ótimo trabalho.
+
+13
+00:00:44.247 --> 00:00:47.324
+Agora vá para a aba Pratique e treine sozinho.

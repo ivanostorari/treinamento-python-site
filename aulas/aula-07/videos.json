@@ -1,0 +1,82 @@
+{
+ "videos": [
+  {
+   "id": "01-for-range",
+   "titulo": "O laço for e o range",
+   "duracao": 84,
+   "mp4": "01-for-range.mp4",
+   "vtt": "01-for-range.vtt",
+   "poster": "slides/01-for-range-01.png",
+   "slides": [
+    "slides/01-for-range-01.png",
+    "slides/01-for-range-02.png",
+    "slides/01-for-range-03.png",
+    "slides/01-for-range-04.png",
+    "slides/01-for-range-05.png"
+   ]
+  },
+  {
+   "id": "02-percorrendo",
+   "titulo": "Percorrendo textos com for",
+   "duracao": 60,
+   "mp4": "02-percorrendo.mp4",
+   "vtt": "02-percorrendo.vtt",
+   "poster": "slides/02-percorrendo-01.png",
+   "slides": [
+    "slides/02-percorrendo-01.png",
+    "slides/02-percorrendo-02.png",
+    "slides/02-percorrendo-03.png"
+   ]
+  },
+  {
+   "id": "03-break-continue",
+   "titulo": "break e continue",
+   "duracao": 58,
+   "mp4": "03-break-continue.mp4",
+   "vtt": "03-break-continue.vtt",
+   "poster": "slides/03-break-continue-01.png",
+   "slides": [
+    "slides/03-break-continue-01.png",
+    "slides/03-break-continue-02.png",
+    "slides/03-break-continue-03.png"
+   ]
+  },
+  {
+   "id": "04-aninhados",
+   "titulo": "Laços dentro de laços",
+   "duracao": 59,
+   "mp4": "04-aninhados.mp4",
+   "vtt": "04-aninhados.vtt",
+   "poster": "slides/04-aninhados-01.png",
+   "slides": [
+    "slides/04-aninhados-01.png",
+    "slides/04-aninhados-02.png",
+    "slides/04-aninhados-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-soma-pares",
+   "titulo": "Exercício resolvido: soma dos pares",
+   "duracao": 15,
+   "mp4": "ex1-soma-pares.mp4",
+   "vtt": "ex1-soma-pares.vtt",
+   "poster": "slides/ex1-soma-pares-01.png",
+   "slides": [
+    "slides/ex1-soma-pares-01.png"
+   ]
+  },
+  {
+   "id": "ex2-fizzbuzz",
+   "titulo": "Exercício resolvido: FizzBuzz",
+   "duracao": 25,
+   "mp4": "ex2-fizzbuzz.mp4",
+   "vtt": "ex2-fizzbuzz.vtt",
+   "poster": "slides/ex2-fizzbuzz-01.png",
+   "slides": [
+    "slides/ex2-fizzbuzz-01.png"
+   ]
+  }
+ ]
+}

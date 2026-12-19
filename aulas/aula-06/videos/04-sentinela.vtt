@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.204
+Às vezes você não sabe quantas vezes vai repetir.
+
+2
+00:00:03.654 --> 00:00:08.484
+Por exemplo, uma caixa registradora que soma produtos até o operador digitar zero.
+
+3
+00:00:08.934 --> 00:00:14.042
+Esse zero é chamado de valor sentinela: um valor especial que sinaliza o fim.
+
+4
+00:00:14.492 --> 00:00:20.019
+Leio o primeiro valor antes do laço, e enquanto for diferente de zero, somo e leio o próximo.
+
+5
+00:00:21.369 --> 00:00:25.722
+Um dos usos mais práticos do while: validar o que o usuário digita.
+
+6
+00:00:26.172 --> 00:00:31.792
+Enquanto a nota for menor que zero ou maior que dez, mostro um aviso e pergunto de novo.
+
+7
+00:00:32.242 --> 00:00:36.015
+O programa só segue em frente quando recebe uma nota válida.
+
+8
+00:00:36.465 --> 00:00:39.275
+Isso deixa o seu programa muito mais robusto.
+
+9
+00:00:40.624 --> 00:00:45.837
+E um padrão muito usado: while True, que repete para sempre, combinado com break.
+
+10
+00:00:46.287 --> 00:00:48.725
+O break interrompe o laço imediatamente.
+
+11
+00:00:49.175 --> 00:00:55.120
+Aqui, o programa pergunta se quer continuar, e quando a resposta for n, o break encerra o laço.
+
+12
+00:00:55.570 --> 00:00:58.542
+Na próxima aula a gente vai ver o break com mais calma.

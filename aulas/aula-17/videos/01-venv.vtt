@@ -1,0 +1,69 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.964
+Olá!
+
+2
+00:00:01.414 --> 00:00:03.225
+Hoje é uma aula diferente.
+
+3
+00:00:03.675 --> 00:00:10.362
+Em vez de um comando novo, você vai aprender hábitos que separam quem programa por hobby de quem programa profissionalmente.
+
+4
+00:00:10.812 --> 00:00:13.842
+E o primeiro deles é usar ambientes virtuais.
+
+5
+00:00:15.192 --> 00:00:17.328
+Imagine dois projetos.
+
+6
+00:00:17.778 --> 00:00:22.005
+Um precisa de uma versão antiga do pandas, o outro precisa da mais nova.
+
+7
+00:00:22.455 --> 00:00:26.321
+Se você instala tudo no mesmo Python, um projeto quebra o outro.
+
+8
+00:00:26.771 --> 00:00:32.703
+A solução é dar a cada projeto o seu próprio ambiente, isolado, com os seus próprios pacotes.
+
+9
+00:00:34.053 --> 00:00:36.538
+O Python já traz a ferramenta venv.
+
+10
+00:00:36.988 --> 00:00:41.202
+Dentro da pasta do projeto, rode python menos m venv ponto venv.
+
+11
+00:00:41.652 --> 00:00:45.066
+Isso cria uma pasta com um Python só para esse projeto.
+
+12
+00:00:45.516 --> 00:00:50.903
+Depois ative: no Windows, ponto venv, barra Scripts, barra activate.
+
+13
+00:00:51.353 --> 00:00:55.869
+No Mac e no Linux, source ponto venv barra bin barra activate.
+
+14
+00:00:56.319 --> 00:01:02.310
+Quando aparece ponto venv entre parênteses no terminal, tudo que você instalar com pip fica só ali dentro.
+
+15
+00:01:03.659 --> 00:01:14.016
+Então, o fluxo de todo projeto: crie a pasta e o ambiente virtual, ative, instale o que precisar, e registre as dependências com pip freeze no requirements ponto txt.
+
+16
+00:01:14.466 --> 00:01:20.375
+A pasta ponto venv não vai para o Git: quem baixar o projeto recria o ambiente com pip install menos r.
+
+17
+00:01:20.825 --> 00:01:25.829
+O VS Code reconhece o ponto venv automaticamente e pergunta se você quer usá-lo.

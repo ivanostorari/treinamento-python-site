@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.218
+E quando a condição é falsa?
+
+2
+00:00:02.668 --> 00:00:05.628
+Para isso existe o else, que quer dizer senão.
+
+3
+00:00:06.078 --> 00:00:09.642
+Se a nota for maior ou igual a sete, aprovado.
+
+4
+00:00:10.092 --> 00:00:11.962
+Senão, recuperação.
+
+5
+00:00:12.412 --> 00:00:15.964
+Repare que o else não tem condição, só os dois-pontos.
+
+6
+00:00:16.414 --> 00:00:18.678
+Ele pega tudo o que não entrou no if.
+
+7
+00:00:20.028 --> 00:00:22.129
+E quando há mais de dois caminhos?
+
+8
+00:00:22.579 --> 00:00:26.469
+Usamos o elif, que é a junção de else com if: senão, se.
+
+9
+00:00:26.919 --> 00:00:29.856
+Se a nota for sete ou mais, aprovado.
+
+10
+00:00:30.306 --> 00:00:33.545
+Senão, se for quatro ou mais, recuperação.
+
+11
+00:00:33.995 --> 00:00:35.876
+Senão, reprovado.
+
+12
+00:00:36.326 --> 00:00:40.424
+O Python testa de cima para baixo e para no primeiro caminho verdadeiro.
+
+13
+00:00:41.774 --> 00:00:46.000
+Esse detalhe é muito importante: o Python para no primeiro caminho verdadeiro.
+
+14
+00:00:46.450 --> 00:00:48.157
+Então a ordem importa.
+
+15
+00:00:48.607 --> 00:00:55.944
+Se eu testasse nota maior ou igual a quatro primeiro, uma nota dez cairia em recuperação, porque dez também é maior que quatro.
+
+16
+00:00:56.394 --> 00:00:59.727
+Teste sempre do caso mais restrito para o mais amplo.
+
+17
+00:01:00.177 --> 00:01:02.975
+E lembre: só um dos blocos é executado.
+
+18
+00:01:04.324 --> 00:01:07.180
+Um exemplo completo, com entrada do usuário.
+
+19
+00:01:07.630 --> 00:01:09.581
+Menor que doze, criança.
+
+20
+00:01:10.031 --> 00:01:13.038
+Senão, menor que dezoito, adolescente.
+
+21
+00:01:13.488 --> 00:01:16.181
+Senão, menor que sessenta, adulto.
+
+22
+00:01:16.631 --> 00:01:18.268
+Senão, idoso.
+
+23
+00:01:18.718 --> 00:01:25.917
+Repare que no segundo teste eu não preciso escrever idade maior ou igual a doze, porque se chegou ali, já não era menor que doze.

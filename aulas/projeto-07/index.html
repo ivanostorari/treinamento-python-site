@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projetinho do bloco 7: Painel de vendas de uma loja</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 7. Fundamentos de dados · Projetinho do bloco 7</p>
+<h1>Painel de vendas de uma loja</h1>
+<p class="sub">2 vídeos · cerca de 2 minutos · 4 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Gerar e preparar uma base de vendas</li><li>Calcular indicadores (KPIs) de negócio</li><li>Resumir por mês, produto e loja e exportar o painel</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="projeto-07-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="projeto-07-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>Comece pelas perguntas do negócio; cada pergunta vira uma função.</li><li>KPIs: faturamento, pedidos, ticket médio.</li><li>groupby por mês (dt.month), produto e loja; idxmax acha o maior.</li><li>Exporte com to_csv ou ExcelWriter (uma aba por resumo).</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>Os números mudam a cada execução</code></td><td>Fixe a semente: np.random.default_rng(7).</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/rougier/numpy-100" target="_blank" rel="noopener">100 exercícios de NumPy</a></li><li><a href="https://github.com/guipsamora/pandas_exercises" target="_blank" rel="noopener">Pandas exercises</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 107, "videos": [{"id": "01-apresentacao", "titulo": "O projeto: painel de vendas", "duracao": 58, "mp4": "videos/01-apresentacao.mp4", "vtt": "videos/01-apresentacao.vtt", "poster": "videos/slides/01-apresentacao-01.png", "slides": ["videos/slides/01-apresentacao-01.png", "videos/slides/01-apresentacao-02.png", "videos/slides/01-apresentacao-03.png"]}, {"id": "02-construindo", "titulo": "Construindo o painel", "duracao": 53, "mp4": "videos/02-construindo.mp4", "vtt": "videos/02-construindo.vtt", "poster": "videos/slides/02-construindo-01.png", "slides": ["videos/slides/02-construindo-01.png", "videos/slides/02-construindo-02.png", "videos/slides/02-construindo-03.png"]}], "videos_exercicios": [{"id": "ex1-ideias", "titulo": "Indo além", "duracao": 22, "mp4": "videos/ex1-ideias.mp4", "vtt": "videos/ex1-ideias.vtt", "poster": "videos/slides/ex1-ideias-01.png", "slides": ["videos/slides/ex1-ideias-01.png"]}], "exercicios": [{"id": "p1-kpis", "titulo": "Etapa 1: KPIs", "enunciado": "Com a base <code>vendas<\/code> pronta, crie <code>kpis(vendas)<\/code> que devolve <code>faturamento<\/code> (soma), <code>pedidos<\/code> (linhas) e <code>ticket_medio<\/code> (média), arredondados em 2 casas.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Pedidos", "verificacao": "ns['kpis'](ns['vendas'])['pedidos'] == 500"}, {"descricao": "Faturamento", "verificacao": "ns['kpis'](ns['vendas'])['faturamento'] == round(ns['vendas']['total'].sum(), 2)"}, {"descricao": "Ticket", "verificacao": "ns['kpis'](ns['vendas'])['ticket_medio'] == round(ns['vendas']['total'].mean(), 2)"}], "dicas": ["vendas[\"total\"].sum()", "len(vendas) conta as linhas.", "Devolva um dicionário com as três chaves."], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n\ndef kpis(vendas):\n    return {\n        \"faturamento\": round(vendas[\"total\"].sum(), 2),\n        \"pedidos\": len(vendas),\n        \"ticket_medio\": round(vendas[\"total\"].mean(), 2),\n    }\n"}, {"id": "p2-mes", "titulo": "Etapa 2: mês a mês", "enunciado": "Crie <code>por_mes(vendas)<\/code>: Series com a soma do total por mês (1 a 6).", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Seis meses", "verificacao": "list(ns['por_mes'](ns['vendas']).index) == [1, 2, 3, 4, 5, 6]"}, {"descricao": "Soma bate", "verificacao": "round(ns['por_mes'](ns['vendas']).sum(), 1) == round(ns['vendas']['total'].sum(), 1)"}], "dicas": ["vendas[\"data\"].dt.month dá o mês.", "vendas.groupby(vendas[\"data\"].dt.month)[\"total\"].sum()", "Arredonde com .round(2)."], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n\ndef por_mes(vendas):\n    return vendas.groupby(vendas[\"data\"].dt.month)[\"total\"].sum().round(2)\n"}, {"id": "p3-top", "titulo": "Etapa 3: top produtos", "enunciado": "Crie <code>top_produtos(vendas, n=3)<\/code> que devolve a lista dos n produtos de maior faturamento.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Três produtos", "verificacao": "len(ns['top_produtos'](ns['vendas'])) == 3"}, {"descricao": "O primeiro é o maior", "verificacao": "ns['top_produtos'](ns['vendas'], 1)[0] == ns['vendas'].groupby('produto')['total'].sum().idxmax()"}], "dicas": ["groupby(\"produto\")[\"total\"].sum()", "sort_values(ascending=False).head(n)", ".index.tolist() pega os nomes."], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n\ndef top_produtos(vendas, n=3):\n    return vendas.groupby(\"produto\")[\"total\"].sum().sort_values(ascending=False).head(n).index.tolist()\n"}, {"id": "p4-loja", "titulo": "Etapa 4: melhor loja e exportação", "enunciado": "Crie <code>melhor_loja<\/code> (nome da loja de maior faturamento, com <code>idxmax<\/code>) e salve o total por loja em <code>por_loja.csv<\/code>.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Melhor loja", "verificacao": "ns['melhor_loja'] == ns['vendas'].groupby('loja')['total'].sum().idxmax()"}, {"descricao": "CSV salvo", "verificacao": "open('por_loja.csv', encoding='utf-8').readline().strip() == 'loja,total'"}], "dicas": ["por_loja = vendas.groupby(\"loja\")[\"total\"].sum()", "idxmax() devolve o rótulo do maior valor.", "por_loja.to_csv(\"por_loja.csv\")"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(7)\nprodutos = {\"Café\": 12.5, \"Pão\": 0.8, \"Bolo\": 25.0, \"Suco\": 7.0, \"Água\": 2.5}\nn = 500\nvendas = pd.DataFrame({\n    \"data\": pd.Timestamp(\"2027-01-01\") + pd.to_timedelta(rng.integers(0, 181, n), unit=\"D\"),\n    \"produto\": rng.choice(list(produtos), n),\n    \"qtd\": rng.integers(1, 6, n),\n    \"loja\": rng.choice([\"Centro\", \"Shopping\", \"Bairro\"], n),\n})\nvendas[\"preco\"] = vendas[\"produto\"].map(produtos)\nvendas[\"total\"] = vendas[\"qtd\"] * vendas[\"preco\"]\n\npor_loja = vendas.groupby(\"loja\")[\"total\"].sum()\nmelhor_loja = por_loja.idxmax()\npor_loja.to_csv(\"por_loja.csv\")\nprint(\"Melhor loja:\", melhor_loja)\n"}], "resumo": {"pontos": ["Comece pelas perguntas do negócio; cada pergunta vira uma função.", "KPIs: faturamento, pedidos, ticket médio.", "groupby por mês (dt.month), produto e loja; idxmax acha o maior.", "Exporte com to_csv ou ExcelWriter (uma aba por resumo)."], "erros_comuns": [["Os números mudam a cada execução", "Fixe a semente: np.random.default_rng(7)."]], "quiz": [{"pergunta": "O que é o ticket médio?", "opcoes": ["O maior pedido", "O valor médio por pedido", "O total de pedidos"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

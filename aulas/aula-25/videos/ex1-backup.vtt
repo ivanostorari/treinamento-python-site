@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.840
+Um backup diário: copio a pasta documentos inteira para dentro de backups, com a data de hoje no nome.
+
+2
+00:00:06.290 --> 00:00:09.076
+Copytree copia a pasta e tudo que tem dentro.
+
+3
+00:00:09.526 --> 00:00:14.251
+Agende esse script, e você terá uma cópia por dia, cada uma com sua data.

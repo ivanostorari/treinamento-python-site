@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.518
+Refatorar é melhorar o código sem mudar o que ele faz.
+
+2
+00:00:03.968 --> 00:00:08.287
+A função c recebe a e b e multiplica por zero vírgula quinze.
+
+3
+00:00:08.737 --> 00:00:16.202
+Dando nomes: é o cálculo de comissão, a é o preço, b é a quantidade, e zero vírgula quinze é a taxa de comissão.
+
+4
+00:00:16.652 --> 00:00:20.681
+O resultado é idêntico, mas agora qualquer pessoa entende.

@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-linear",
+   "titulo": "Regressão linear",
+   "duracao": 67,
+   "mp4": "01-linear.mp4",
+   "vtt": "01-linear.vtt",
+   "poster": "slides/01-linear-01.png",
+   "slides": [
+    "slides/01-linear-01.png",
+    "slides/01-linear-02.png",
+    "slides/01-linear-03.png"
+   ]
+  },
+  {
+   "id": "02-metricas",
+   "titulo": "Avaliando a regressão",
+   "duracao": 74,
+   "mp4": "02-metricas.mp4",
+   "vtt": "02-metricas.vtt",
+   "poster": "slides/02-metricas-01.png",
+   "slides": [
+    "slides/02-metricas-01.png",
+    "slides/02-metricas-02.png",
+    "slides/02-metricas-03.png"
+   ]
+  },
+  {
+   "id": "03-arvores",
+   "titulo": "Modelos não lineares",
+   "duracao": 80,
+   "mp4": "03-arvores.mp4",
+   "vtt": "03-arvores.vtt",
+   "poster": "slides/03-arvores-01.png",
+   "slides": [
+    "slides/03-arvores-01.png",
+    "slides/03-arvores-02.png",
+    "slides/03-arvores-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-interpretar",
+   "titulo": "Exercício resolvido: explicando o modelo",
+   "duracao": 22,
+   "mp4": "ex1-interpretar.mp4",
+   "vtt": "ex1-interpretar.vtt",
+   "poster": "slides/ex1-interpretar-01.png",
+   "slides": [
+    "slides/ex1-interpretar-01.png"
+   ]
+  }
+ ]
+}

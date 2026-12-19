@@ -1,0 +1,17 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.461
+Vamos explicar o modelo para um cliente.
+
+2
+00:00:02.911 --> 00:00:07.764
+Uma Series com os coeficientes, ordenada, mostra o efeito de cada variável.
+
+3
+00:00:08.214 --> 00:00:15.691
+E para prever um imóvel novo, crio um DataFrame com uma linha e as mesmas colunas do treino, na mesma ordem, e chamo predict.
+
+4
+00:00:16.141 --> 00:00:21.099
+Noventa metros, três quartos e dez anos: o modelo dá o preço estimado.

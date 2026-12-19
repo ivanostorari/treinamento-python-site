@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.111
+Na vida real, os dados chegam em arquivos.
+
+2
+00:00:03.561 --> 00:00:05.837
+Read csv lê um CSV.
+
+3
+00:00:06.287 --> 00:00:14.530
+Atenção aos arquivos brasileiros, que muitas vezes usam ponto e vírgula como separador e vírgula como decimal: passe sep e decimal.
+
+4
+00:00:14.980 --> 00:00:19.647
+Se aparecerem caracteres estranhos nos acentos, tente encoding latin um.
+
+5
+00:00:20.097 --> 00:00:23.580
+Read excel lê planilhas do Excel, escolhendo a aba.
+
+6
+00:00:24.030 --> 00:00:27.246
+E dá até para ler direto de um endereço da internet.
+
+7
+00:00:28.596 --> 00:00:33.345
+Ao abrir um conjunto de dados novo, sempre comece com estes cinco comandos.
+
+8
+00:00:33.795 --> 00:00:37.719
+Head mostra as primeiras linhas, para você ver a cara dos dados.
+
+9
+00:00:38.169 --> 00:00:42.650
+Info mostra cada coluna, o tipo e quantos valores não nulos ela tem.
+
+10
+00:00:43.100 --> 00:00:50.554
+Describe dá as estatísticas das colunas numéricas: contagem, média, desvio, mínimo, quartis e máximo.
+
+11
+00:00:51.004 --> 00:00:55.183
+E value counts conta quantas vezes aparece cada valor de uma coluna.
+
+12
+00:00:55.633 --> 00:00:58.397
+Em dois minutos você já entende a base.

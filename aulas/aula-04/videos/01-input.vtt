@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:05.001
+Até agora os nossos programas sempre mostravam a mesma coisa.
+
+3
+00:00:05.451 --> 00:00:06.856
+Hoje isso muda.
+
+4
+00:00:07.306 --> 00:00:12.449
+Você vai aprender a fazer o programa perguntar algo para o usuário e usar a resposta.
+
+5
+00:00:12.899 --> 00:00:15.778
+É aqui que o programa fica interativo de verdade.
+
+6
+00:00:17.128 --> 00:00:22.655
+A função input mostra uma pergunta e espera o usuário digitar alguma coisa e apertar Enter.
+
+7
+00:00:23.105 --> 00:00:27.516
+O que foi digitado volta como resultado, e a gente guarda numa variável.
+
+8
+00:00:27.966 --> 00:00:33.922
+Aqui, a resposta vai para a variável nome, e depois uso numa f-string para cumprimentar a pessoa.
+
+9
+00:00:35.272 --> 00:00:39.313
+Rodando o programa, aparece a pergunta e o cursor fica piscando.
+
+10
+00:00:39.763 --> 00:00:42.514
+A pessoa digita Marina e aperta Enter.
+
+11
+00:00:42.964 --> 00:00:45.913
+E o programa responde: Olá, Marina!
+
+12
+00:00:46.363 --> 00:00:52.656
+Repare que deixei um espaço no final da pergunta, para a resposta não ficar grudada no ponto de interrogação.
+
+13
+00:00:54.006 --> 00:00:56.165
+Uma observação sobre o site.
+
+14
+00:00:56.615 --> 00:01:03.360
+Na aba Pratique, como não dá para digitar durante a execução, existe uma caixinha chamada entradas para o input.
+
+15
+00:01:03.810 --> 00:01:08.431
+Escreva ali as respostas, uma por linha, e o programa vai usando na ordem.
+
+16
+00:01:08.881 --> 00:01:13.119
+Os testes automáticos já trazem as suas próprias entradas.

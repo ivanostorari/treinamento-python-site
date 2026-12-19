@@ -1,0 +1,37 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.659
+E quando a filha precisa de dados a mais?
+
+2
+00:00:03.109 --> 00:00:06.278
+Um gerente é um funcionário, mas tem também uma equipe.
+
+3
+00:00:06.728 --> 00:00:13.857
+A filha escreve o seu próprio init, chama super ponto init para a mãe cuidar do nome e do salário, e depois guarda o que é dela.
+
+4
+00:00:14.307 --> 00:00:16.814
+Super quer dizer: a classe mãe.
+
+5
+00:00:17.264 --> 00:00:19.749
+Assim você não repete o código da mãe.
+
+6
+00:00:21.099 --> 00:00:27.450
+A filha também pode sobrescrever um método: escrever de novo, com o mesmo nome, um comportamento diferente.
+
+7
+00:00:27.900 --> 00:00:31.243
+O bônus do funcionário é dez por cento do salário.
+
+8
+00:00:31.693 --> 00:00:33.737
+O do gerente é isso mais mil.
+
+9
+00:00:34.187 --> 00:00:39.249
+E repare: com super ponto bônus eu aproveito o cálculo da mãe, em vez de repetir.

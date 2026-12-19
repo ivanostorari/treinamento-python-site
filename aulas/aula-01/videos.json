@@ -1,0 +1,122 @@
+{
+ "videos": [
+  {
+   "id": "01-boas-vindas",
+   "titulo": "Boas-vindas e como o curso funciona",
+   "duracao": 107,
+   "mp4": "01-boas-vindas.mp4",
+   "vtt": "01-boas-vindas.vtt",
+   "poster": "slides/01-boas-vindas-01.png",
+   "slides": [
+    "slides/01-boas-vindas-01.png",
+    "slides/01-boas-vindas-02.png",
+    "slides/01-boas-vindas-03.png",
+    "slides/01-boas-vindas-04.png"
+   ]
+  },
+  {
+   "id": "02-o-que-e-programar",
+   "titulo": "O que é programar?",
+   "duracao": 134,
+   "mp4": "02-o-que-e-programar.mp4",
+   "vtt": "02-o-que-e-programar.vtt",
+   "poster": "slides/02-o-que-e-programar-01.png",
+   "slides": [
+    "slides/02-o-que-e-programar-01.png",
+    "slides/02-o-que-e-programar-02.png",
+    "slides/02-o-que-e-programar-03.png",
+    "slides/02-o-que-e-programar-04.png",
+    "slides/02-o-que-e-programar-05.png",
+    "slides/02-o-que-e-programar-06.png"
+   ]
+  },
+  {
+   "id": "03-instalando-python",
+   "titulo": "Por que Python e como instalar",
+   "duracao": 121,
+   "mp4": "03-instalando-python.mp4",
+   "vtt": "03-instalando-python.vtt",
+   "poster": "slides/03-instalando-python-01.png",
+   "slides": [
+    "slides/03-instalando-python-01.png",
+    "slides/03-instalando-python-02.png",
+    "slides/03-instalando-python-03.png",
+    "slides/03-instalando-python-04.png",
+    "slides/03-instalando-python-05.png"
+   ]
+  },
+  {
+   "id": "04-instalando-vscode",
+   "titulo": "Instalando o VS Code",
+   "duracao": 88,
+   "mp4": "04-instalando-vscode.mp4",
+   "vtt": "04-instalando-vscode.vtt",
+   "poster": "slides/04-instalando-vscode-01.png",
+   "slides": [
+    "slides/04-instalando-vscode-01.png",
+    "slides/04-instalando-vscode-02.png",
+    "slides/04-instalando-vscode-03.png",
+    "slides/04-instalando-vscode-04.png"
+   ]
+  },
+  {
+   "id": "05-primeiro-programa",
+   "titulo": "Seu primeiro programa",
+   "duracao": 144,
+   "mp4": "05-primeiro-programa.mp4",
+   "vtt": "05-primeiro-programa.vtt",
+   "poster": "slides/05-primeiro-programa-01.png",
+   "slides": [
+    "slides/05-primeiro-programa-01.png",
+    "slides/05-primeiro-programa-02.png",
+    "slides/05-primeiro-programa-03.png",
+    "slides/05-primeiro-programa-04.png",
+    "slides/05-primeiro-programa-05.png",
+    "slides/05-primeiro-programa-06.png"
+   ]
+  },
+  {
+   "id": "06-modo-interativo",
+   "titulo": "O modo interativo do Python",
+   "duracao": 108,
+   "mp4": "06-modo-interativo.mp4",
+   "vtt": "06-modo-interativo.vtt",
+   "poster": "slides/06-modo-interativo-01.png",
+   "slides": [
+    "slides/06-modo-interativo-01.png",
+    "slides/06-modo-interativo-02.png",
+    "slides/06-modo-interativo-03.png",
+    "slides/06-modo-interativo-04.png",
+    "slides/06-modo-interativo-05.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-apresentacao",
+   "titulo": "Exercício resolvido: apresente-se",
+   "duracao": 67,
+   "mp4": "ex1-apresentacao.mp4",
+   "vtt": "ex1-apresentacao.vtt",
+   "poster": "slides/ex1-apresentacao-01.png",
+   "slides": [
+    "slides/ex1-apresentacao-01.png",
+    "slides/ex1-apresentacao-02.png",
+    "slides/ex1-apresentacao-03.png"
+   ]
+  },
+  {
+   "id": "ex2-corrigindo-erros",
+   "titulo": "Exercício resolvido: encontre os erros",
+   "duracao": 49,
+   "mp4": "ex2-corrigindo-erros.mp4",
+   "vtt": "ex2-corrigindo-erros.vtt",
+   "poster": "slides/ex2-corrigindo-erros-01.png",
+   "slides": [
+    "slides/ex2-corrigindo-erros-01.png",
+    "slides/ex2-corrigindo-erros-02.png",
+    "slides/ex2-corrigindo-erros-03.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.206
+Vamos montar um cartão de visita.
+
+2
+00:00:02.656 --> 00:00:04.653
+Na primeira linha, o nome.
+
+3
+00:00:05.103 --> 00:00:07.100
+Na segunda, a profissão.
+
+4
+00:00:07.550 --> 00:00:13.250
+Na terceira, o telefone e a cidade, separados por uma barra vertical com espaços.
+
+5
+00:00:13.700 --> 00:00:15.047
+Pause e tente.
+
+6
+00:00:16.397 --> 00:00:17.604
+Aqui está.
+
+7
+00:00:18.054 --> 00:00:25.636
+Dois print simples, e no terceiro eu passo dois valores e uso sep igual a espaço, barra vertical, espaço.
+
+8
+00:00:26.086 --> 00:00:29.859
+O print coloca esse separador entre o telefone e a cidade.

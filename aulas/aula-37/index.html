@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aula 37: Conceitos de ML e o fluxo de um projeto</title>
+<link rel="stylesheet" href="../../assets/css/estilo.css">
+</head>
+<body>
+<header class="topo"><span class="marca" aria-hidden="true"></span><a href="../../index.html">Treinamento Python 2027 Atualizado</a></header>
+<main class="pagina">
+<p class="sub">Bloco 9. Machine learning · Aula 37</p>
+<h1>Conceitos de ML e o fluxo de um projeto</h1>
+<p class="sub">3 vídeos · cerca de 4 minutos · 4 exercícios práticos</p>
+<details class="cartao"><summary><strong>O que você vai aprender</strong></summary><ul><li>Entender o que é machine learning e quando usar</li><li>Diferenciar aprendizado supervisionado (regressão, classificação) e não supervisionado</li><li>Separar treino e teste e entender overfitting</li><li>Conhecer o fluxo de um projeto de ML</li></ul></details>
+
+<nav class="abas" role="tablist">
+<button type="button" role="tab" data-aba="aula">1. Aula</button>
+<button type="button" role="tab" data-aba="exercicios-video">2. Exercícios em vídeo</button>
+<button type="button" role="tab" data-aba="pratica">3. Pratique</button>
+<button type="button" role="tab" data-aba="resumo">4. Resumo e quiz</button>
+</nav>
+
+<section class="painel" id="aula" role="tabpanel">
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+<div class="material">
+<a class="botao" href="aula-37-apostila.pdf" download>Baixar apostila (PDF)</a>
+<a class="botao secundario" href="aula-37-slides.pdf" download>Baixar slides (PDF)</a>
+</div>
+<div class="visor-slides cartao">
+<strong>Slides deste vídeo</strong>
+<img alt="">
+<div class="controles"><button class="botao secundario ant" type="button">◀ Anterior</button>
+<span class="pos"></span><button class="botao secundario prox" type="button">Próximo ▶</button></div>
+</div>
+</div>
+<aside><h3>Vídeos da aula</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="exercicios-video" role="tabpanel" hidden>
+<div class="player">
+<div>
+<video controls preload="metadata" playsinline></video>
+<h2 class="titulo-video"></h2>
+
+
+</div>
+<aside><h3>Exercícios resolvidos</h3><ol class="lista-videos"></ol>
+<p class="estado">Os vídeos tocam em sequência. Use o botão CC para ver legendas.</p></aside>
+</div>
+</section>
+
+<section class="painel" id="pratica" role="tabpanel" data-worker="../../assets/js/pratica-worker.js" hidden>
+<div class="pratica">
+<aside><h3>Exercícios</h3><ol class="lista-ex"></ol><p class="estado" id="progresso-ex"></p></aside>
+<div class="cartao">
+<h2 id="titulo-ex"></h2>
+<div class="enunciado" id="enunciado"></div>
+<label for="editor"><strong>Seu código</strong></label>
+<textarea id="editor" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<details><summary>Entradas para o input() (uma por linha)</summary>
+<textarea id="entradas" class="entradas" spellcheck="false"></textarea></details>
+<div class="barra">
+<button class="botao" id="btn-executar" type="button">▶ Executar</button>
+<button class="botao verde" id="btn-testar" type="button">✓ Testar</button>
+<button class="botao secundario" id="btn-dica" type="button">Dica</button>
+<button class="botao secundario" id="btn-solucao" type="button" hidden>Ver solução</button>
+<button class="botao secundario" id="btn-reiniciar" type="button">Recomeçar</button>
+<span class="estado" id="estado"></span>
+</div>
+<div id="confirmar-solucao" class="dica" hidden>Tem certeza? Tentar mais um pouco ajuda a aprender.
+<button class="botao secundario" id="sim-solucao" type="button">Mostrar solução</button>
+<button class="botao secundario" id="nao-solucao" type="button">Vou tentar mais</button></div>
+<div id="dicas"></div>
+<h3>Saída</h3>
+<pre class="saida" id="saida" aria-live="polite"></pre>
+<ul class="testes" id="testes" aria-live="polite"></ul>
+</div>
+</div>
+</section>
+
+<section class="painel resumo" id="resumo" role="tabpanel" hidden>
+<div class="cartao"><h2>Pontos-chave</h2><ul><li>ML aprende regras a partir de exemplos: características X → alvo y.</li><li>Regressão (número), classificação (categoria), agrupamento (sem rótulo).</li><li>train_test_split(X, y, test_size=0.2, random_state=42).</li><li>Overfitting: ótimo no treino, ruim no teste. Objetivo: generalizar.</li><li>Padrão sklearn: modelo.fit(X_treino, y_treino); modelo.predict(X_teste); score.</li><li>Sempre compare com um baseline (DummyRegressor/DummyClassifier).</li></ul></div>
+<div class="cartao" style="margin-top:16px"><h2>Erros comuns</h2>
+<table><thead><tr><th>Mensagem</th><th>O que fazer</th></tr></thead><tbody><tr><td><code>Avaliar o modelo nos dados de treino</code></td><td>Use sempre o conjunto de teste para a nota final.</td></tr><tr><td><code>ValueError: Expected 2D array</code></td><td>X precisa ser uma tabela: df[[&#x27;coluna&#x27;]] com colchetes duplos.</td></tr></tbody></table></div>
+<div class="cartao quiz" style="margin-top:16px"><h2>Quiz rápido</h2></div>
+<div class="cartao" style="margin-top:16px"><h2>Quer praticar mais?</h2><ul><li><a href="https://github.com/microsoft/ML-For-Beginners" target="_blank" rel="noopener">ML for Beginners</a></li><li><a href="https://www.kaggle.com/competitions/titanic" target="_blank" rel="noopener">Titanic (Kaggle)</a></li></ul><p><a href="../../projetos.html">Veja a lista completa de projetos para praticar</a></p></div>
+</section>
+<script type="application/json" id="dados">{"numero": 37, "videos": [{"id": "01-o-que-e", "titulo": "O que é machine learning", "duracao": 77, "mp4": "videos/01-o-que-e.mp4", "vtt": "videos/01-o-que-e.vtt", "poster": "videos/slides/01-o-que-e-01.png", "slides": ["videos/slides/01-o-que-e-01.png", "videos/slides/01-o-que-e-02.png", "videos/slides/01-o-que-e-03.png"]}, {"id": "02-treino-teste", "titulo": "Treino, teste e overfitting", "duracao": 78, "mp4": "videos/02-treino-teste.mp4", "vtt": "videos/02-treino-teste.vtt", "poster": "videos/slides/02-treino-teste-01.png", "slides": ["videos/slides/02-treino-teste-01.png", "videos/slides/02-treino-teste-02.png", "videos/slides/02-treino-teste-03.png"]}, {"id": "03-fluxo", "titulo": "O fluxo de um projeto", "duracao": 85, "mp4": "videos/03-fluxo.mp4", "vtt": "videos/03-fluxo.vtt", "poster": "videos/slides/03-fluxo-01.png", "slides": ["videos/slides/03-fluxo-01.png", "videos/slides/03-fluxo-02.png", "videos/slides/03-fluxo-03.png"]}], "videos_exercicios": [{"id": "ex1-tipo", "titulo": "Exercício resolvido: que tipo de problema é?", "duracao": 27, "mp4": "videos/ex1-tipo.mp4", "vtt": "videos/ex1-tipo.vtt", "poster": "videos/slides/ex1-tipo-01.png", "slides": ["videos/slides/ex1-tipo-01.png"]}], "exercicios": [{"id": "tipo", "titulo": "Que tipo de problema?", "enunciado": "Crie <code>tipo_problema(alvo)<\/code> que recebe uma lista de exemplos do alvo e devolve <code>'regressão'<\/code> se forem números com mais de 10 valores diferentes, senão <code>'classificação'<\/code>.", "codigo_inicial": "", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Preços", "verificacao": "ns['tipo_problema'](list(range(100000, 120000, 1000))) == 'regressão'"}, {"descricao": "Sim/não", "verificacao": "ns['tipo_problema'](['sim', 'não', 'sim']) == 'classificação'"}, {"descricao": "0 e 1", "verificacao": "ns['tipo_problema']([0, 1, 1, 0]) == 'classificação'"}], "dicas": ["isinstance(v, (int, float)) testa se é número.", "len(set(alvo)) conta os valores diferentes.", "Poucas categorias numéricas (0/1) ainda são classificação."], "solucao": "def tipo_problema(alvo):\n    numerico = all(isinstance(v, (int, float)) for v in alvo)\n    if numerico and len(set(alvo)) > 10:\n        return \"regressão\"\n    return \"classificação\"\n"}, {"id": "split", "titulo": "Separando treino e teste", "enunciado": "Com <code>df<\/code> carregado, crie <code>X<\/code> (area, quartos), <code>y<\/code> (preco) e separe 25% para teste com <code>random_state=42<\/code>.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\n\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Tamanhos", "verificacao": "len(ns['X_treino']) == 150 and len(ns['X_teste']) == 50"}, {"descricao": "Colunas de X", "verificacao": "list(ns['X'].columns) == ['area', 'quartos']"}, {"descricao": "Sem mistura", "verificacao": "set(ns['X_treino'].index).isdisjoint(ns['X_teste'].index)"}], "dicas": ["from sklearn.model_selection import train_test_split", "X = df[[\"area\", \"quartos\"]]; y = df[\"preco\"]", "train_test_split(X, y, test_size=0.25, random_state=42)"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\nfrom sklearn.model_selection import train_test_split\n\nX = df[[\"area\", \"quartos\"]]\ny = df[\"preco\"]\nX_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.25, random_state=42)\n"}, {"id": "fit", "titulo": "fit e predict", "enunciado": "Treine uma <code>LinearRegression<\/code> em <code>modelo<\/code> com o treino e crie <code>r2<\/code> com <code>modelo.score<\/code> no teste.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\nfrom sklearn.model_selection import train_test_split\n\nX = df[[\"area\", \"quartos\"]]\ny = df[\"preco\"]\nX_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.2, random_state=42)\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Modelo treinado", "verificacao": "hasattr(ns['modelo'], 'coef_')"}, {"descricao": "R² alto", "verificacao": "ns['r2'] > 0.9"}], "dicas": ["from sklearn.linear_model import LinearRegression", "modelo = LinearRegression().fit(X_treino, y_treino)", "r2 = modelo.score(X_teste, y_teste)"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.model_selection import train_test_split\n\nX = df[[\"area\", \"quartos\"]]\ny = df[\"preco\"]\nX_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.2, random_state=42)\nmodelo = LinearRegression().fit(X_treino, y_treino)\nr2 = modelo.score(X_teste, y_teste)\nprint(round(r2, 3))\n"}, {"id": "baseline", "titulo": "Desafio: compare com o baseline", "enunciado": "Treine também um <code>DummyRegressor(strategy='mean')<\/code> e crie <code>ganho = r2_modelo - r2_base<\/code>. O modelo deve ganhar com folga.", "codigo_inicial": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\nfrom sklearn.model_selection import train_test_split\n\nX = df[[\"area\", \"quartos\"]]\ny = df[\"preco\"]\nX_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.2, random_state=42)\n", "testes": [{"descricao": "O programa roda sem erros", "verificacao": "erro is None", "falha": "Ainda há um erro. Clique em Executar e leia a mensagem."}, {"descricao": "Baseline perto de zero", "verificacao": "abs(ns['r2_base']) < 0.1"}, {"descricao": "Ganho grande", "verificacao": "ns['ganho'] > 0.8"}], "dicas": ["from sklearn.dummy import DummyRegressor", "Treine e avalie os dois com os mesmos dados.", "ganho = r2_modelo - r2_base"], "solucao": "import numpy as np\nimport pandas as pd\n\nrng = np.random.default_rng(0)\ndf = pd.DataFrame({\"area\": rng.uniform(30, 200, 200).round(), \"quartos\": rng.integers(1, 5, 200)})\ndf[\"preco\"] = (df[\"area\"] * 6000 + df[\"quartos\"] * 20000 + rng.normal(0, 40000, 200)).round(-3)\nfrom sklearn.dummy import DummyRegressor\nfrom sklearn.linear_model import LinearRegression\nfrom sklearn.model_selection import train_test_split\n\nX = df[[\"area\", \"quartos\"]]\ny = df[\"preco\"]\nX_treino, X_teste, y_treino, y_teste = train_test_split(X, y, test_size=0.2, random_state=42)\nr2_modelo = LinearRegression().fit(X_treino, y_treino).score(X_teste, y_teste)\nr2_base = DummyRegressor(strategy=\"mean\").fit(X_treino, y_treino).score(X_teste, y_teste)\nganho = r2_modelo - r2_base\nprint(round(r2_base, 3), round(r2_modelo, 3))\n"}], "resumo": {"pontos": ["ML aprende regras a partir de exemplos: características X → alvo y.", "Regressão (número), classificação (categoria), agrupamento (sem rótulo).", "train_test_split(X, y, test_size=0.2, random_state=42).", "Overfitting: ótimo no treino, ruim no teste. Objetivo: generalizar.", "Padrão sklearn: modelo.fit(X_treino, y_treino); modelo.predict(X_teste); score.", "Sempre compare com um baseline (DummyRegressor/DummyClassifier)."], "erros_comuns": [["Avaliar o modelo nos dados de treino", "Use sempre o conjunto de teste para a nota final."], ["ValueError: Expected 2D array", "X precisa ser uma tabela: df[['coluna']] com colchetes duplos."]], "quiz": [{"pergunta": "Prever se o cliente vai cancelar é...", "opcoes": ["Regressão", "Classificação", "Agrupamento"], "correta": 1}, {"pergunta": "Treino 99% e teste 60% indica...", "opcoes": ["Underfitting", "Overfitting", "Modelo perfeito"], "correta": 1}, {"pergunta": "Qual método treina um modelo no sklearn?", "opcoes": ["train()", "fit()", "learn()"], "correta": 1}]}}</script>
+</main>
+<footer class="rodape-site">Treinamento Python 2027 Atualizado · pratique todos os dias</footer>
+<script src="../../assets/js/aula.js"></script>
+</body>
+</html>

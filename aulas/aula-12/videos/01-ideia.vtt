@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.929
+Olá!
+
+2
+00:00:01.379 --> 00:00:07.683
+Hoje você vai aprender um dos recursos mais elegantes e mais pythônicos da linguagem: a compreensão de lista.
+
+3
+00:00:08.133 --> 00:00:13.729
+Ela transforma aquele padrão de lista vazia, for e append em uma única linha, fácil de ler.
+
+4
+00:00:15.079 --> 00:00:21.511
+Você já conhece este padrão: crio uma lista vazia, percorro um range, e adiciono o quadrado de cada número.
+
+5
+00:00:21.961 --> 00:00:27.360
+Funciona bem, mas são três linhas para uma ideia simples: os quadrados de um a cinco.
+
+6
+00:00:28.709 --> 00:00:31.066
+Com compreensão de lista, fica assim.
+
+7
+00:00:31.516 --> 00:00:35.847
+Entre colchetes, primeiro o que eu quero em cada item, n ao quadrado.
+
+8
+00:00:36.297 --> 00:00:39.478
+Depois, de onde vêm os itens: for n in range.
+
+9
+00:00:39.928 --> 00:00:44.142
+Leia em voz alta: n ao quadrado, para cada n de um a cinco.
+
+10
+00:00:44.592 --> 00:00:46.613
+Quase uma frase em português.
+
+11
+00:00:47.962 --> 00:00:52.142
+A estrutura é sempre esta: colchetes, a expressão, e o for.
+
+12
+00:00:52.592 --> 00:00:57.967
+A expressão pode ser qualquer coisa: uma conta, um método, uma chamada de função.
+
+13
+00:00:58.417 --> 00:01:04.489
+Por exemplo, nome ponto upper para cada nome em nomes cria uma lista com todos os nomes em maiúsculas.

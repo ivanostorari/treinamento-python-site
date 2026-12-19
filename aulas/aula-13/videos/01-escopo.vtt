@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.917
+Olá!
+
+2
+00:00:01.367 --> 00:00:04.618
+Esta é a última aula de conteúdo do bloco três.
+
+3
+00:00:05.068 --> 00:00:13.787
+Vamos fechar o assunto funções com alguns recursos que vão deixar você muito mais fluente: escopo, argumentos variáveis e funções lambda.
+
+4
+00:00:15.137 --> 00:00:18.678
+Escopo é a região do código onde uma variável existe.
+
+5
+00:00:19.128 --> 00:00:26.489
+Uma variável criada dentro de uma função é local: ela nasce quando a função começa e desaparece quando a função termina.
+
+6
+00:00:26.939 --> 00:00:30.909
+Por isso, tentar mostrar resultado fora da função dá NameError.
+
+7
+00:00:31.359 --> 00:00:35.307
+É como uma conversa dentro de uma sala: quem está fora não ouve.
+
+8
+00:00:36.657 --> 00:00:42.520
+Já uma variável criada fora de qualquer função é global, e as funções conseguem ler o valor dela.
+
+9
+00:00:42.970 --> 00:00:46.093
+Aqui a função usa a taxa definida lá em cima.
+
+10
+00:00:46.543 --> 00:00:48.493
+Funciona, mas tem um porém.
+
+11
+00:00:49.843 --> 00:00:54.963
+Para alterar uma variável global de dentro da função, você precisa da palavra global.
+
+12
+00:00:55.413 --> 00:01:00.522
+Funciona, mas é considerado má prática: fica difícil saber quem mudou o quê.
+
+13
+00:01:00.972 --> 00:01:05.441
+O caminho limpo é receber o valor por parâmetro e devolver o novo valor com return.
+
+14
+00:01:05.891 --> 00:01:10.303
+Funções que só dependem dos parâmetros são muito mais fáceis de testar.

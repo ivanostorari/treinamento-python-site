@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.063
+Até agora, a gente escreveu o código num arquivo e rodou o arquivo.
+
+2
+00:00:04.513 --> 00:00:08.159
+Essa é a forma principal, para programas que você quer guardar.
+
+3
+00:00:08.609 --> 00:00:13.265
+Mas existe uma segunda forma, ótima para experimentar: o modo interativo.
+
+4
+00:00:13.715 --> 00:00:18.463
+Nele, você digita uma instrução, aperta Enter, e o Python responde na hora.
+
+5
+00:00:19.813 --> 00:00:24.770
+Para abrir, vá no terminal e digite só python, sem nome de arquivo, e aperte Enter.
+
+6
+00:00:25.220 --> 00:00:29.516
+Vai aparecer a versão do Python e, embaixo, três sinais de maior.
+
+7
+00:00:29.966 --> 00:00:34.239
+Esses três sinais são o Python dizendo: estou pronto, pode digitar.
+
+8
+00:00:35.589 --> 00:00:36.866
+Olha que legal.
+
+9
+00:00:37.316 --> 00:00:41.786
+Se eu digito print, Oi, e aperto Enter, o Python mostra Oi na hora.
+
+10
+00:00:42.236 --> 00:00:45.695
+E tem mais: o Python funciona como uma calculadora.
+
+11
+00:00:46.145 --> 00:00:49.326
+Se eu digito dois mais três, ele responde cinco.
+
+12
+00:00:49.776 --> 00:00:52.667
+Dez vezes sete, ele responde setenta.
+
+13
+00:00:53.117 --> 00:00:57.715
+Repare que, para multiplicar, a gente usa o asterisco, e não a letra x.
+
+14
+00:00:58.165 --> 00:01:01.683
+Na próxima aula a gente vai ver esses cálculos com mais calma.
+
+15
+00:01:03.033 --> 00:01:05.006
+Então, quando usar cada um?
+
+16
+00:01:05.456 --> 00:01:10.332
+O modo interativo é perfeito para testar uma ideia rápida, ou tirar uma dúvida.
+
+17
+00:01:10.782 --> 00:01:13.406
+Mas o que você digita ali não fica salvo.
+
+18
+00:01:13.856 --> 00:01:19.847
+Para escrever um programa de verdade, que você quer guardar e rodar de novo, use um arquivo ponto py.
+
+19
+00:01:20.297 --> 00:01:25.881
+E para sair do modo interativo, digite exit, abre e fecha parênteses, e aperte Enter.
+
+20
+00:01:27.231 --> 00:01:30.540
+E com isso a gente termina a parte teórica da primeira aula.
+
+21
+00:01:30.990 --> 00:01:35.506
+Agora, vá para a aba de exercícios em vídeo, e depois para a aba Pratique.
+
+22
+00:01:35.956 --> 00:01:39.706
+Escreva o código, aperte Testar e veja o resultado.
+
+23
+00:01:40.156 --> 00:01:42.745
+Se travar, use o botão de dica.
+
+24
+00:01:43.195 --> 00:01:45.227
+Eu te espero na próxima aula.
+
+25
+00:01:45.677 --> 00:01:46.792
+Até lá!

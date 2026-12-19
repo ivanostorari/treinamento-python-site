@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.287
+O for não serve só para números.
+
+2
+00:00:02.737 --> 00:00:05.094
+Ele percorre qualquer sequência.
+
+3
+00:00:05.544 --> 00:00:08.029
+Um texto é uma sequência de letras.
+
+4
+00:00:08.479 --> 00:00:14.411
+Então for letra in Python mostra P, y, t, h, o, n, cada uma numa linha.
+
+5
+00:00:14.861 --> 00:00:18.391
+Na próxima aula a gente vai explorar os textos muito mais.
+
+6
+00:00:19.741 --> 00:00:23.096
+Agora combinando tudo: for, if e contador.
+
+7
+00:00:23.546 --> 00:00:29.258
+Para cada letra da frase, se a letra estiver em a, e, i, o, u, somo um no contador.
+
+8
+00:00:29.708 --> 00:00:33.075
+O operador in verifica se uma coisa está dentro de outra.
+
+9
+00:00:33.525 --> 00:00:36.509
+No final, a frase tem cinco vogais.
+
+10
+00:00:36.959 --> 00:00:38.956
+O y de python não conta.
+
+11
+00:00:40.305 --> 00:00:41.768
+Quando usar cada um?
+
+12
+00:00:42.218 --> 00:00:47.536
+Use for quando você sabe quantas vezes vai repetir, ou quando vai percorrer os itens de algo.
+
+13
+00:00:47.986 --> 00:00:55.393
+Use while quando vai repetir até alguma condição mudar, sem saber quantas voltas serão, como na validação de entrada.
+
+14
+00:00:55.843 --> 00:00:58.687
+Na prática, o for aparece bem mais.

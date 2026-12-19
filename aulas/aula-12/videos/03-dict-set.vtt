@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.752
+A mesma ideia funciona para dicionários.
+
+2
+00:00:03.202 --> 00:00:07.381
+Use chaves em vez de colchetes, e escreva chave dois-pontos valor.
+
+3
+00:00:07.831 --> 00:00:11.802
+Aqui, cada nome vira uma chave, e o valor é o tamanho do nome.
+
+4
+00:00:13.152 --> 00:00:17.529
+Um truque útil: inverter um dicionário, trocando chaves e valores.
+
+5
+00:00:17.979 --> 00:00:22.948
+Para cada chave e valor nos items, o valor vira chave e a chave vira valor.
+
+6
+00:00:23.398 --> 00:00:26.741
+Agora dá para buscar o código pelo nome do país.
+
+7
+00:00:28.091 --> 00:00:31.679
+E com chaves, mas sem dois-pontos, você cria um set.
+
+8
+00:00:32.129 --> 00:00:37.388
+Aqui extraio o domínio de cada e-mail, e como é um set, os repetidos desaparecem.
+
+9
+00:00:37.838 --> 00:00:39.789
+Dois domínios diferentes.
+
+10
+00:00:41.139 --> 00:00:43.658
+Compreensões são lindas, mas não abuse.
+
+11
+00:00:44.108 --> 00:00:52.154
+Se a linha ficar longa demais, se tiver vários for e if aninhados, ou se você só quer executar algo, como um print, use o for normal.
+
+12
+00:00:52.604 --> 00:00:55.703
+A regra do Python é: legibilidade conta.
+
+13
+00:00:56.153 --> 00:00:59.033
+Código é lido muito mais vezes do que é escrito.
+
+14
+00:01:00.383 --> 00:01:01.520
+Fechando.
+
+15
+00:01:01.970 --> 00:01:06.638
+Compreensão de lista: expressão, for, e opcionalmente um if para filtrar.
+
+16
+00:01:07.088 --> 00:01:09.572
+Com chaves e dois-pontos, dicionário.
+
+17
+00:01:10.022 --> 00:01:12.367
+Com chaves sem dois-pontos, set.
+
+18
+00:01:12.817 --> 00:01:15.650
+E use sempre que deixar o código mais claro.
+
+19
+00:01:16.100 --> 00:01:17.633
+Até a próxima!

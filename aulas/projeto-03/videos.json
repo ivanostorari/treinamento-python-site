@@ -1,0 +1,43 @@
+{
+ "videos": [
+  {
+   "id": "01-apresentacao",
+   "titulo": "O projeto: uma agenda de contatos",
+   "duracao": 61,
+   "mp4": "01-apresentacao.mp4",
+   "vtt": "01-apresentacao.vtt",
+   "poster": "slides/01-apresentacao-01.png",
+   "slides": [
+    "slides/01-apresentacao-01.png",
+    "slides/01-apresentacao-02.png",
+    "slides/01-apresentacao-03.png"
+   ]
+  },
+  {
+   "id": "02-construindo",
+   "titulo": "Construindo a agenda",
+   "duracao": 59,
+   "mp4": "02-construindo.mp4",
+   "vtt": "02-construindo.vtt",
+   "poster": "slides/02-construindo-01.png",
+   "slides": [
+    "slides/02-construindo-01.png",
+    "slides/02-construindo-02.png",
+    "slides/02-construindo-03.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-melhorias",
+   "titulo": "Ideias para ir além",
+   "duracao": 28,
+   "mp4": "ex1-melhorias.mp4",
+   "vtt": "ex1-melhorias.vtt",
+   "poster": "slides/ex1-melhorias-01.png",
+   "slides": [
+    "slides/ex1-melhorias-01.png"
+   ]
+  }
+ ]
+}

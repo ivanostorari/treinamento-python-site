@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.368
+Vamos fazer um exercício juntos.
+
+2
+00:00:02.818 --> 00:00:06.058
+O desafio é escrever um programa que se apresenta.
+
+3
+00:00:06.508 --> 00:00:08.655
+Na primeira linha, o seu nome.
+
+4
+00:00:09.105 --> 00:00:11.311
+Na segunda, a sua cidade.
+
+5
+00:00:11.761 --> 00:00:14.861
+Na terceira, por que você quer aprender Python.
+
+6
+00:00:15.311 --> 00:00:17.807
+Pause o vídeo e tente sozinho primeiro.
+
+7
+00:00:18.257 --> 00:00:19.755
+Depois volte aqui.
+
+8
+00:00:21.105 --> 00:00:22.127
+Voltou?
+
+9
+00:00:22.577 --> 00:00:24.097
+Então vamos pensar.
+
+10
+00:00:24.547 --> 00:00:26.533
+Eu quero três linhas na tela.
+
+11
+00:00:26.983 --> 00:00:28.945
+Cada print mostra uma linha.
+
+12
+00:00:29.395 --> 00:00:31.566
+Então eu preciso de três print.
+
+13
+00:00:32.016 --> 00:00:35.929
+Repare que eu escrevi essas ideias com um jogo da velha na frente.
+
+14
+00:00:36.379 --> 00:00:37.911
+Isso é um comentário.
+
+15
+00:00:38.361 --> 00:00:41.740
+O Python ignora tudo que vem depois do jogo da velha.
+
+16
+00:00:42.190 --> 00:00:45.243
+É uma anotação só para nós, humanos.
+
+17
+00:00:46.593 --> 00:00:48.520
+Aqui está uma solução.
+
+18
+00:00:48.970 --> 00:00:51.489
+Primeiro print: Meu nome é Carlos.
+
+19
+00:00:51.939 --> 00:00:54.366
+Segundo print: Moro em Curitiba.
+
+20
+00:00:54.816 --> 00:00:57.672
+Terceiro print: Quero trabalhar com dados.
+
+21
+00:00:58.122 --> 00:01:00.723
+O seu texto vai ser diferente, claro.
+
+22
+00:01:01.173 --> 00:01:06.049
+O importante é a estrutura: três print, cada um com o seu texto entre aspas.

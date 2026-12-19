@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.705
+Olá, e bem-vindo ao bloco três!
+
+2
+00:00:03.155 --> 00:00:07.648
+Desde a primeira aula você usa funções prontas: print, input, len.
+
+3
+00:00:08.098 --> 00:00:11.268
+Hoje você vai aprender a criar as suas próprias.
+
+4
+00:00:11.718 --> 00:00:17.209
+Esse é um dos passos mais importantes para escrever programas maiores e organizados.
+
+5
+00:00:18.559 --> 00:00:21.090
+Uma função é como uma receita com nome.
+
+6
+00:00:21.540 --> 00:00:27.519
+Você escreve as instruções uma vez, dá um nome, e depois é só chamar pelo nome sempre que precisar.
+
+7
+00:00:27.969 --> 00:00:34.854
+Isso evita repetir código, deixa o programa organizado em partes, e facilita muito encontrar e corrigir erros.
+
+8
+00:00:36.204 --> 00:00:39.954
+Para criar uma função, use a palavra def, de define.
+
+9
+00:00:40.404 --> 00:00:43.260
+Depois o nome, parênteses e dois-pontos.
+
+10
+00:00:43.710 --> 00:00:46.787
+O corpo da função vai recuado, igual ao if.
+
+11
+00:00:47.237 --> 00:00:50.174
+Atenção: criar a função não executa nada.
+
+12
+00:00:50.624 --> 00:00:54.478
+Ela só roda quando você chama, escrevendo o nome com parênteses.
+
+13
+00:00:54.928 --> 00:00:59.213
+Aqui chamei duas vezes, então a saudação aparece duas vezes.

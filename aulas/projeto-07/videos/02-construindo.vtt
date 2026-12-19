@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.786
+Os indicadores principais, que chamamos de KPIs, ficam numa função que devolve um dicionário: faturamento é a soma do total, pedidos é o número de linhas, e ticket médio é a média.
+
+2
+00:00:11.236 --> 00:00:14.150
+Arredondo para duas casas, porque é dinheiro.
+
+3
+00:00:15.500 --> 00:00:19.215
+Mês a mês é um groupby pelo mês da data, somando o total.
+
+4
+00:00:19.665 --> 00:00:26.387
+E os produtos que mais faturam: groupby por produto, soma, ordeno do maior para o menor e pego os primeiros nomes.
+
+5
+00:00:26.837 --> 00:00:30.912
+Repare como cada pergunta do gerente virou poucas linhas de pandas.
+
+6
+00:00:32.262 --> 00:00:34.480
+E para entregar, exporte.
+
+7
+00:00:34.930 --> 00:00:40.468
+O ExcelWriter cria uma planilha com uma aba para cada resumo: KPIs, por mês e por loja.
+
+8
+00:00:40.918 --> 00:00:43.541
+Ou, de forma mais simples, to csv.
+
+9
+00:00:43.991 --> 00:00:48.252
+No próximo bloco, você vai transformar esses números em gráficos.
+
+10
+00:00:48.702 --> 00:00:52.069
+Agora construa o painel etapa por etapa na aba Pratique.

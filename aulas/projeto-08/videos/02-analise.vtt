@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.445
+Começo conhecendo: o tamanho, o percentual de nulos por coluna, e as estatísticas.
+
+2
+00:00:05.895 --> 00:00:09.262
+Cerca de vinte por cento das idades estão faltando.
+
+3
+00:00:09.712 --> 00:00:15.517
+Preencho com a mediana, e anoto essa decisão, porque ela afeta qualquer conclusão sobre idade.
+
+4
+00:00:16.867 --> 00:00:23.009
+Um truque: como sobreviveu vale zero ou um, a média da coluna é a taxa de sobrevivência.
+
+5
+00:00:23.459 --> 00:00:26.535
+Groupby por sexo mostra a taxa de cada grupo.
+
+6
+00:00:26.985 --> 00:00:30.515
+O crosstab cruza classe e sexo ao mesmo tempo.
+
+7
+00:00:30.965 --> 00:00:36.955
+E pd cut divide a idade em faixas, para comparar crianças, jovens, adultos e idosos.
+
+8
+00:00:38.305 --> 00:00:46.630
+Um único gráfico de barras do seaborn, com classe no eixo x, taxa de sobrevivência no y e cor por sexo, resume a história.
+
+9
+00:00:47.080 --> 00:00:56.031
+E a conclusão: mulheres e passageiros da primeira classe sobreviveram muito mais, o que bate com o registro histórico de mulheres e crianças primeiro.
+
+10
+00:00:56.481 --> 00:00:58.327
+Com a limitação anotada.
+
+11
+00:00:58.777 --> 00:01:01.505
+Agora faça a sua análise na aba Pratique.

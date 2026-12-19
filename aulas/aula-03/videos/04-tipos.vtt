@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.148
+Cada valor em Python tem um tipo.
+
+2
+00:00:02.598 --> 00:00:06.766
+O tipo diz que espécie de valor é aquele, e o que dá para fazer com ele.
+
+3
+00:00:07.216 --> 00:00:12.405
+Hoje vamos conhecer os quatro básicos: int, float, str e bool.
+
+4
+00:00:13.755 --> 00:00:19.142
+Int vem de inteiro: números sem casas decimais, como trinta, zero, menos cinco.
+
+5
+00:00:19.592 --> 00:00:26.756
+Float é número com ponto decimal, como um vírgula setenta e cinco, que em Python se escreve um ponto setenta e cinco.
+
+6
+00:00:27.206 --> 00:00:31.316
+Atenção: dez ponto zero também é float, por causa do ponto.
+
+7
+00:00:32.666 --> 00:00:36.358
+Str vem de string, que é o nome técnico para texto.
+
+8
+00:00:36.808 --> 00:00:39.710
+Tudo que está entre aspas é str.
+
+9
+00:00:40.160 --> 00:00:45.327
+Inclusive o CEP aqui, que tem números, mas está entre aspas, então é texto.
+
+10
+00:00:45.777 --> 00:00:49.770
+E até um texto vazio, só as aspas, é uma str.
+
+11
+00:00:51.120 --> 00:00:56.461
+E o bool, que só tem dois valores possíveis: True, verdadeiro, e False, falso.
+
+12
+00:00:56.911 --> 00:01:00.707
+Escrito com a primeira letra maiúscula e sem aspas.
+
+13
+00:01:01.157 --> 00:01:05.732
+Parece pouco, mas o bool é o que permite ao programa tomar decisões.
+
+14
+00:01:06.182 --> 00:01:09.073
+Na aula de if, ele vai ser o protagonista.
+
+15
+00:01:10.422 --> 00:01:12.652
+Na dúvida, pergunte ao Python.
+
+16
+00:01:13.102 --> 00:01:15.714
+A função type diz o tipo de qualquer valor.
+
+17
+00:01:16.164 --> 00:01:18.033
+Type de trinta: int.
+
+18
+00:01:18.483 --> 00:01:21.745
+Type de um ponto setenta e cinco: float.
+
+19
+00:01:22.195 --> 00:01:25.411
+E type de trinta entre aspas: str.
+
+20
+00:01:25.861 --> 00:01:28.497
+Isso vai te salvar em muitos momentos.

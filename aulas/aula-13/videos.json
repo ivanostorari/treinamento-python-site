@@ -1,0 +1,69 @@
+{
+ "videos": [
+  {
+   "id": "01-escopo",
+   "titulo": "Escopo: onde a variável existe",
+   "duracao": 72,
+   "mp4": "01-escopo.mp4",
+   "vtt": "01-escopo.vtt",
+   "poster": "slides/01-escopo-01.png",
+   "slides": [
+    "slides/01-escopo-01.png",
+    "slides/01-escopo-02.png",
+    "slides/01-escopo-03.png",
+    "slides/01-escopo-04.png"
+   ]
+  },
+  {
+   "id": "02-args",
+   "titulo": "*args e **kwargs",
+   "duracao": 59,
+   "mp4": "02-args.mp4",
+   "vtt": "02-args.vtt",
+   "poster": "slides/02-args-01.png",
+   "slides": [
+    "slides/02-args-01.png",
+    "slides/02-args-02.png",
+    "slides/02-args-03.png"
+   ]
+  },
+  {
+   "id": "03-lambda",
+   "titulo": "Funções lambda",
+   "duracao": 85,
+   "mp4": "03-lambda.mp4",
+   "vtt": "03-lambda.vtt",
+   "poster": "slides/03-lambda-01.png",
+   "slides": [
+    "slides/03-lambda-01.png",
+    "slides/03-lambda-02.png",
+    "slides/03-lambda-03.png",
+    "slides/03-lambda-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-media",
+   "titulo": "Exercício resolvido: média de quantas notas quiser",
+   "duracao": 22,
+   "mp4": "ex1-media.mp4",
+   "vtt": "ex1-media.vtt",
+   "poster": "slides/ex1-media-01.png",
+   "slides": [
+    "slides/ex1-media-01.png"
+   ]
+  },
+  {
+   "id": "ex2-ranking",
+   "titulo": "Exercício resolvido: ranking",
+   "duracao": 20,
+   "mp4": "ex2-ranking.mp4",
+   "vtt": "ex2-ranking.vtt",
+   "poster": "slides/ex2-ranking-01.png",
+   "slides": [
+    "slides/ex2-ranking-01.png"
+   ]
+  }
+ ]
+}

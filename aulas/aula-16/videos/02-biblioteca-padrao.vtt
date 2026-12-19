@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.291
+O math tem as funções matemáticas: ceil arredonda para cima, floor para baixo, sqrt é a raiz quadrada.
+
+2
+00:00:07.741 --> 00:00:13.720
+O random sorteia: choice escolhe um item de uma lista, e sample sorteia vários itens sem repetir.
+
+3
+00:00:14.170 --> 00:00:16.782
+Com uma linha, um palpite para a mega-sena.
+
+4
+00:00:18.132 --> 00:00:20.907
+O datetime trabalha com datas e horas.
+
+5
+00:00:21.357 --> 00:00:23.598
+Date today dá a data de hoje.
+
+6
+00:00:24.048 --> 00:00:27.844
+Subtraindo duas datas, você descobre quantos dias faltam.
+
+7
+00:00:28.294 --> 00:00:34.622
+E strftime formata a data no padrão brasileiro: dia, mês e ano, com horas e minutos.
+
+8
+00:00:35.072 --> 00:00:38.799
+No bloco seis vamos voltar ao datetime com mais profundidade.
+
+9
+00:00:40.148 --> 00:00:43.214
+Lembra do padrão de contagem com dicionário e get?
+
+10
+00:00:43.664 --> 00:00:47.158
+O módulo collections tem o Counter, que faz isso numa linha.
+
+11
+00:00:47.608 --> 00:00:51.393
+E ainda tem o most common, que devolve os mais frequentes.
+
+12
+00:00:51.843 --> 00:00:58.252
+Muitas vezes, antes de escrever algo do zero, vale perguntar: será que a biblioteca padrão já tem isso?

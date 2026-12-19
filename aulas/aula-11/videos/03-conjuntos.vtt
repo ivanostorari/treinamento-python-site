@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.389
+O conjunto, ou set, é uma coleção sem repetidos e sem ordem.
+
+2
+00:00:04.839 --> 00:00:07.857
+Também usa chaves, mas sem os dois-pontos.
+
+3
+00:00:08.307 --> 00:00:11.651
+Se você colocar azul duas vezes, ele guarda uma.
+
+4
+00:00:12.101 --> 00:00:18.649
+O uso mais comum: transformar uma lista em set para remover os repetidos, como fizemos na aula passada.
+
+5
+00:00:19.999 --> 00:00:22.774
+Conjuntos têm as operações da matemática.
+
+6
+00:00:23.224 --> 00:00:27.090
+O e comercial é a interseção: quem está nos dois cursos.
+
+7
+00:00:27.540 --> 00:00:31.046
+A barra vertical é a união: quem está em pelo menos um.
+
+8
+00:00:31.496 --> 00:00:34.596
+E o menos é a diferença: quem está só em Python.
+
+9
+00:00:35.046 --> 00:00:37.345
+Comparar grupos fica trivial.
+
+10
+00:00:38.694 --> 00:00:40.773
+Então, qual coleção usar?
+
+11
+00:00:41.223 --> 00:00:44.636
+Lista, quando a ordem importa e pode haver repetidos.
+
+12
+00:00:45.086 --> 00:00:47.234
+Tupla, para dados fixos.
+
+13
+00:00:47.684 --> 00:00:50.958
+Dicionário, quando você busca valores por um nome.
+
+14
+00:00:51.408 --> 00:00:56.772
+E set, quando precisa de itens únicos ou de testar rapidamente se algo pertence ao grupo.
+
+15
+00:00:57.222 --> 00:01:00.171
+Escolher bem a estrutura é metade da solução.
+
+16
+00:01:01.520 --> 00:01:02.705
+Fechando.
+
+17
+00:01:03.155 --> 00:01:06.150
+Dicionários guardam pares de chave e valor.
+
+18
+00:01:06.600 --> 00:01:08.376
+Get evita o KeyError.
+
+19
+00:01:08.826 --> 00:01:11.717
+Items percorre chave e valor juntos.
+
+20
+00:01:12.167 --> 00:01:16.393
+E sets guardam valores únicos e fazem operações de conjuntos.
+
+21
+00:01:16.843 --> 00:01:18.294
+Até a próxima!

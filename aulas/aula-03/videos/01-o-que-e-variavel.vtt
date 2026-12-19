@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.964
+Olá!
+
+2
+00:00:01.414 --> 00:00:07.776
+Hoje é um dia importante, porque você vai aprender o conceito mais usado em toda a programação: a variável.
+
+3
+00:00:08.226 --> 00:00:11.477
+Sem variável, um programa não consegue lembrar de nada.
+
+4
+00:00:12.827 --> 00:00:15.137
+Imagine uma caixa com uma etiqueta.
+
+5
+00:00:15.587 --> 00:00:19.476
+Dentro da caixa você guarda um valor, por exemplo, o número trinta.
+
+6
+00:00:19.926 --> 00:00:23.409
+Na etiqueta você escreve um nome, por exemplo, idade.
+
+7
+00:00:23.859 --> 00:00:28.085
+Depois, sempre que precisar daquele valor, é só chamar pela etiqueta.
+
+8
+00:00:28.535 --> 00:00:32.541
+Uma variável é exatamente isso: um nome que guarda um valor.
+
+9
+00:00:33.891 --> 00:00:37.083
+Em Python, criar uma variável é simples.
+
+10
+00:00:37.533 --> 00:00:40.564
+Escreva o nome, o sinal de igual e o valor.
+
+11
+00:00:41.014 --> 00:00:45.344
+Atenção: aqui o igual não quer dizer igualdade, como na matemática.
+
+12
+00:00:45.794 --> 00:00:47.559
+Ele quer dizer guarde.
+
+13
+00:00:48.009 --> 00:00:50.575
+Leia assim: idade recebe trinta.
+
+14
+00:00:51.025 --> 00:00:53.765
+Depois, print de idade mostra trinta.
+
+15
+00:00:54.215 --> 00:00:58.278
+Repare que idade está sem aspas, porque é um nome, e não um texto.
+
+16
+00:00:59.628 --> 00:01:02.635
+Essa diferença confunde muita gente no começo.
+
+17
+00:01:03.085 --> 00:01:06.823
+Print de idade sem aspas mostra o valor guardado, trinta.
+
+18
+00:01:07.273 --> 00:01:12.208
+Print de idade entre aspas mostra a palavra idade, porque com aspas é só um texto.
+
+19
+00:01:12.658 --> 00:01:16.175
+Guarde isso: sem aspas, o Python procura a variável.

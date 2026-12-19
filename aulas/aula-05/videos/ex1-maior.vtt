@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.508
+Leia dois números e mostre o maior.
+
+2
+00:00:02.958 --> 00:00:05.442
+A armadilha aqui é esquecer o empate.
+
+3
+00:00:05.892 --> 00:00:07.924
+Se a for maior, mostro a.
+
+4
+00:00:08.374 --> 00:00:10.951
+Senão, se b for maior, mostro b.
+
+5
+00:00:11.401 --> 00:00:15.105
+Senão, sobrou só uma possibilidade: são iguais.
+
+6
+00:00:15.555 --> 00:00:17.958
+Sempre pense em todos os casos.

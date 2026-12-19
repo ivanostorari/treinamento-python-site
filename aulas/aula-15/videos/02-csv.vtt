@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.204
+CSV quer dizer valores separados por vírgula.
+
+2
+00:00:03.654 --> 00:00:15.276
+É uma planilha em formato de texto: cada linha é um registro, cada coluna é separada por vírgula ou ponto e vírgula, e a primeira linha costuma ser o cabeçalho, com o nome das colunas.
+
+3
+00:00:15.726 --> 00:00:21.148
+Abre no Excel, no Google Planilhas, e é o formato mais comum em ciência de dados.
+
+4
+00:00:22.498 --> 00:00:24.901
+O Python tem o módulo csv pronto.
+
+5
+00:00:25.351 --> 00:00:31.528
+O DictReader lê o arquivo e transforma cada linha num dicionário, usando o cabeçalho como chaves.
+
+6
+00:00:31.978 --> 00:00:36.505
+Assim você acessa as colunas pelo nome: linha de nome, linha de nota.
+
+7
+00:00:36.955 --> 00:00:40.253
+Bem mais seguro do que contar posições com split.
+
+8
+00:00:40.703 --> 00:00:45.962
+O newline igual a vazio é uma recomendação da documentação para arquivos CSV.
+
+9
+00:00:47.312 --> 00:00:50.586
+Para gravar, o DictWriter faz o caminho inverso.
+
+10
+00:00:51.036 --> 00:00:57.445
+Informo os nomes das colunas em fieldnames, gravo o cabeçalho com writeheader e todas as linhas com writerows.
+
+11
+00:00:57.895 --> 00:01:00.542
+Uma lista de dicionários vira uma planilha.
+
+12
+00:01:00.992 --> 00:01:06.959
+Se a planilha usa ponto e vírgula, como é comum no Brasil, passe delimiter igual a ponto e vírgula.

@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.975
+Olá!
+
+2
+00:00:01.425 --> 00:00:06.418
+Chegamos ao último bloco do curso: machine learning, ou aprendizado de máquina.
+
+3
+00:00:06.868 --> 00:00:15.842
+É a área que está por trás de recomendações de filmes, detecção de fraudes, previsão de demanda e de muito do que chamamos de inteligência artificial.
+
+4
+00:00:16.292 --> 00:00:19.311
+Vamos entender a ideia com calma, sem fórmulas.
+
+5
+00:00:20.661 --> 00:00:28.497
+Na programação tradicional, você escreve as regras: se o e-mail tem a palavra promoção e vem de um desconhecido, é spam.
+
+6
+00:00:28.947 --> 00:00:32.326
+Mas as regras do mundo real são complicadas demais.
+
+7
+00:00:32.776 --> 00:00:40.171
+No machine learning, você dá milhares de exemplos, e-mails já marcados como spam ou não, e o algoritmo descobre as regras sozinho.
+
+8
+00:00:40.621 --> 00:00:44.673
+As informações de entrada chamamos de características, ou X.
+
+9
+00:00:45.123 --> 00:00:48.397
+E o que queremos prever chamamos de alvo, ou y.
+
+10
+00:00:49.747 --> 00:00:52.510
+Existem três tipos principais de problema.
+
+11
+00:00:52.960 --> 00:00:56.768
+Regressão, quando o alvo é um número, como o preço de um imóvel.
+
+12
+00:00:57.218 --> 00:01:03.720
+Classificação, quando o alvo é uma categoria, como spam ou não spam, ou se o cliente vai cancelar a assinatura.
+
+13
+00:01:04.170 --> 00:01:08.466
+Esses dois são supervisionados, porque os exemplos vêm com a resposta.
+
+14
+00:01:08.916 --> 00:01:16.021
+E o agrupamento é não supervisionado: não há resposta, e o algoritmo encontra grupos parecidos, como perfis de clientes.

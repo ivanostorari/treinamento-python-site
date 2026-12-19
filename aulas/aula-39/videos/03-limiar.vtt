@@ -1,0 +1,53 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:09.462
+O classification report mostra precisão, recall e F1 de cada classe de uma vez, e é o primeiro relatório que um cientista de dados olha num classificador.
+
+2
+00:00:10.812 --> 00:00:15.050
+E aqui está um superpoder das probabilidades: você escolhe o limiar.
+
+3
+00:00:15.500 --> 00:00:17.682
+O padrão é cinquenta por cento.
+
+4
+00:00:18.132 --> 00:00:28.883
+Baixando para trinta por cento, o modelo marca mais clientes como risco: o recall sobe, você encontra mais gente que ia cancelar, mas a precisão cai, porque marca também quem ia ficar.
+
+5
+00:00:29.333 --> 00:00:33.327
+A escolha do limiar é uma decisão de negócio, não só técnica.
+
+6
+00:00:34.677 --> 00:00:35.792
+Fechando.
+
+7
+00:00:36.242 --> 00:00:40.375
+Classificadores seguem o mesmo padrão, com o predict proba de bônus.
+
+8
+00:00:40.825 --> 00:00:42.520
+Estratifique a divisão.
+
+9
+00:00:42.970 --> 00:00:44.874
+Leia a matriz de confusão.
+
+10
+00:00:45.324 --> 00:00:48.087
+Escolha a métrica pelo custo dos erros.
+
+11
+00:00:48.537 --> 00:00:51.207
+E ajuste o limiar conforme o negócio.
+
+12
+00:00:51.657 --> 00:00:58.321
+Na próxima aula, a última de conteúdo do curso: validação cruzada, pipelines e como salvar o modelo.
+
+13
+00:00:58.771 --> 00:00:59.863
+Até lá!

@@ -1,0 +1,57 @@
+{
+ "videos": [
+  {
+   "id": "01-http",
+   "titulo": "Como a web conversa",
+   "duracao": 62,
+   "mp4": "01-http.mp4",
+   "vtt": "01-http.vtt",
+   "poster": "slides/01-http-01.png",
+   "slides": [
+    "slides/01-http-01.png",
+    "slides/01-http-02.png",
+    "slides/01-http-03.png"
+   ]
+  },
+  {
+   "id": "02-json",
+   "titulo": "Lendo respostas JSON",
+   "duracao": 51,
+   "mp4": "02-json.mp4",
+   "vtt": "02-json.vtt",
+   "poster": "slides/02-json-01.png",
+   "slides": [
+    "slides/02-json-01.png",
+    "slides/02-json-02.png",
+    "slides/02-json-03.png"
+   ]
+  },
+  {
+   "id": "03-requests",
+   "titulo": "A biblioteca requests",
+   "duracao": 107,
+   "mp4": "03-requests.mp4",
+   "vtt": "03-requests.vtt",
+   "poster": "slides/03-requests-01.png",
+   "slides": [
+    "slides/03-requests-01.png",
+    "slides/03-requests-02.png",
+    "slides/03-requests-03.png",
+    "slides/03-requests-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-cotacao",
+   "titulo": "Exercício resolvido: cotação do dólar",
+   "duracao": 19,
+   "mp4": "ex1-cotacao.mp4",
+   "vtt": "ex1-cotacao.vtt",
+   "poster": "slides/ex1-cotacao-01.png",
+   "slides": [
+    "slides/ex1-cotacao-01.png"
+   ]
+  }
+ ]
+}

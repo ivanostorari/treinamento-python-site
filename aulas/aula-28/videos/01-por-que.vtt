@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.717
+Olá, e bem-vindo à trilha de dados!
+
+2
+00:00:03.167 --> 00:00:08.507
+A partir de agora, vamos usar Python como os cientistas e analistas de dados usam.
+
+3
+00:00:08.957 --> 00:00:16.991
+E tudo começa com o NumPy, a biblioteca sobre a qual o pandas, o scikit-learn e quase todo o ecossistema de dados foram construídos.
+
+4
+00:00:18.341 --> 00:00:20.025
+Por que não usar listas?
+
+5
+00:00:20.475 --> 00:00:26.756
+Uma lista aceita qualquer tipo misturado, e por isso o Python precisa conferir item por item, o que é lento.
+
+6
+00:00:27.206 --> 00:00:35.623
+Um array do NumPy guarda um tipo só, num bloco contínuo de memória, e as contas são feitas em código C, muitas vezes cem vezes mais rápido.
+
+7
+00:00:36.073 --> 00:00:40.195
+E o melhor: você escreve a conta para o array inteiro, sem for.
+
+8
+00:00:41.544 --> 00:00:44.319
+Por convenção, importamos o NumPy como np.
+
+9
+00:00:44.769 --> 00:00:47.927
+Np array cria um array a partir de uma lista.
+
+10
+00:00:48.377 --> 00:00:53.509
+E agora, preços vezes um vírgula um aumenta dez por cento em todos os preços de uma vez.
+
+11
+00:00:53.959 --> 00:00:59.497
+Isso se chama vetorização: a operação é aplicada em cada elemento, automaticamente.
+
+12
+00:00:59.947 --> 00:01:02.756
+Soma e média também são métodos do array.

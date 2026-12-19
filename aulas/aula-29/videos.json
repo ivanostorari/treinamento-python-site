@@ -1,0 +1,56 @@
+{
+ "videos": [
+  {
+   "id": "01-conceitos",
+   "titulo": "Series e DataFrame",
+   "duracao": 60,
+   "mp4": "01-conceitos.mp4",
+   "vtt": "01-conceitos.vtt",
+   "poster": "slides/01-conceitos-01.png",
+   "slides": [
+    "slides/01-conceitos-01.png",
+    "slides/01-conceitos-02.png",
+    "slides/01-conceitos-03.png"
+   ]
+  },
+  {
+   "id": "02-lendo",
+   "titulo": "Lendo e inspecionando dados",
+   "duracao": 60,
+   "mp4": "02-lendo.mp4",
+   "vtt": "02-lendo.vtt",
+   "poster": "slides/02-lendo-01.png",
+   "slides": [
+    "slides/02-lendo-01.png",
+    "slides/02-lendo-02.png"
+   ]
+  },
+  {
+   "id": "03-selecionando",
+   "titulo": "Selecionando dados",
+   "duracao": 99,
+   "mp4": "03-selecionando.mp4",
+   "vtt": "03-selecionando.vtt",
+   "poster": "slides/03-selecionando-01.png",
+   "slides": [
+    "slides/03-selecionando-01.png",
+    "slides/03-selecionando-02.png",
+    "slides/03-selecionando-03.png",
+    "slides/03-selecionando-04.png"
+   ]
+  }
+ ],
+ "exercicios": [
+  {
+   "id": "ex1-ranking",
+   "titulo": "Exercício resolvido: ranking de faturamento",
+   "duracao": 20,
+   "mp4": "ex1-ranking.mp4",
+   "vtt": "ex1-ranking.vtt",
+   "poster": "slides/ex1-ranking-01.png",
+   "slides": [
+    "slides/ex1-ranking-01.png"
+   ]
+  }
+ ]
+}

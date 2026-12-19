@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+O JSON é o formato de dados mais usado na internet.
+
+2
+00:00:04.130 --> 00:00:06.267
+Quase toda API devolve JSON.
+
+3
+00:00:06.717 --> 00:00:11.860
+E a boa notícia: ele é praticamente igual aos dicionários e listas do Python.
+
+4
+00:00:12.310 --> 00:00:17.627
+Chaves, colchetes, textos entre aspas duplas, números e verdadeiro ou falso.
+
+5
+00:00:18.977 --> 00:00:23.459
+Para salvar, use json ponto dump, passando os dados e o arquivo.
+
+6
+00:00:23.909 --> 00:00:27.763
+O indent igual a dois deixa o arquivo organizado e fácil de ler.
+
+7
+00:00:28.213 --> 00:00:32.184
+E o ensure ascii igual a False mantém os acentos como eles são.
+
+8
+00:00:32.634 --> 00:00:36.360
+Com uma linha, a sua lista de dicionários inteira está salva.
+
+9
+00:00:37.710 --> 00:00:45.210
+Para carregar, json ponto load devolve exatamente a estrutura que foi salva: listas, dicionários, números e textos.
+
+10
+00:00:45.660 --> 00:00:50.432
+E repare no try: na primeira vez que o programa roda, o arquivo ainda não existe.
+
+11
+00:00:50.882 --> 00:00:55.085
+Então, se der FileNotFoundError, começo com uma agenda vazia.
+
+12
+00:00:55.535 --> 00:00:59.506
+Juntando a aula passada com esta, o programa fica robusto.
+
+13
+00:01:00.855 --> 00:01:05.012
+Existem também as versões com s no final: dumps e loads.
+
+14
+00:01:05.462 --> 00:01:08.318
+Elas trabalham com textos em vez de arquivos.
+
+15
+00:01:08.768 --> 00:01:13.609
+Você vai usar muito o loads quando receber dados de uma API, no bloco seis.
+
+16
+00:01:14.059 --> 00:01:17.531
+Repare que o True do Python vira true minúsculo no JSON.
+
+17
+00:01:18.881 --> 00:01:19.960
+Fechando.
+
+18
+00:01:20.410 --> 00:01:23.533
+Use sempre with open, com o modo e o encoding.
+
+19
+00:01:23.983 --> 00:01:26.700
+Cuidado com o w, que apaga o conteúdo.
+
+20
+00:01:27.150 --> 00:01:31.446
+Para planilhas, o módulo csv com DictReader e DictWriter.
+
+21
+00:01:31.896 --> 00:01:35.089
+Para estruturas de dados, json dump e load.
+
+22
+00:01:35.539 --> 00:01:37.965
+Agora os seus programas têm memória!
+
+23
+00:01:38.415 --> 00:01:39.808
+Até a próxima.

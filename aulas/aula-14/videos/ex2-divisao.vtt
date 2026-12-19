@@ -1,0 +1,13 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.132
+Uma divisão segura: se o divisor for zero, em vez de quebrar, a função devolve None.
+
+2
+00:00:05.582 --> 00:00:09.692
+Quem chamou pode testar o resultado com if e decidir o que mostrar.
+
+3
+00:00:10.142 --> 00:00:13.880
+Repare que a função não faz print: ela só devolve dados.

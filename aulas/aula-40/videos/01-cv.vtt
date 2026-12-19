@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.940
+Olá!
+
+2
+00:00:01.390 --> 00:00:05.930
+Esta é a última aula de conteúdo do Treinamento Python dois mil e vinte e sete.
+
+3
+00:00:06.380 --> 00:00:17.142
+Vamos fechar com as ferramentas que transformam um experimento num modelo profissional: validação cruzada, pipelines, ajuste de hiperparâmetros e como salvar o modelo para usar depois.
+
+4
+00:00:18.492 --> 00:00:23.903
+Com uma única divisão de treino e teste, o resultado depende da sorte do sorteio.
+
+5
+00:00:24.353 --> 00:00:26.663
+A validação cruzada resolve isso.
+
+6
+00:00:27.113 --> 00:00:30.480
+Ela divide os dados em k partes, por exemplo cinco.
+
+7
+00:00:30.930 --> 00:00:35.806
+Treina cinco vezes, cada vez deixando uma parte diferente de fora para testar.
+
+8
+00:00:36.256 --> 00:00:43.210
+No fim, você tem cinco notas, e a média e o desvio dizem não só o quão bom é o modelo, mas o quão estável ele é.
+
+9
+00:00:44.560 --> 00:00:50.957
+O cross val score faz tudo numa linha: recebe o modelo, os dados, o número de partes e a métrica.
+
+10
+00:00:51.407 --> 00:00:58.826
+Um detalhe que confunde: no scikit-learn, as notas seguem a regra de que maior é melhor, então os erros vêm com sinal negativo.
+
+11
+00:00:59.276 --> 00:01:01.830
+Basta inverter o sinal para ler o MAE.

@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.287
+Qual palavra aparece mais vezes?
+
+2
+00:00:02.737 --> 00:00:04.606
+Conto com o padrão do get.
+
+3
+00:00:05.056 --> 00:00:08.853
+Depois uso max com o parâmetro key igual a contagem ponto get.
+
+4
+00:00:09.303 --> 00:00:13.076
+Isso diz ao max: compare as chaves pelo valor de contagem.
+
+5
+00:00:13.526 --> 00:00:19.331
+Resultado: o, com duas aparições, empatado com rato; o max pega o primeiro que encontrou.

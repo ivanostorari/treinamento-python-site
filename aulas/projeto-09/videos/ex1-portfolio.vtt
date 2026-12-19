@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:08.824
+Para o portfólio, publique no GitHub um README que conte o problema, os dados, o método, o resultado, com o MAE comparado ao baseline, e as limitações.
+
+2
+00:00:09.274 --> 00:00:12.652
+Um notebook limpo, com texto explicando cada passo.
+
+3
+00:00:13.102 --> 00:00:15.273
+O requirements ponto txt.
+
+4
+00:00:15.723 --> 00:00:23.316
+E se quiser impressionar, uma demonstração: um painel em Streamlit, ou uma API com FastAPI que recebe um imóvel e devolve o preço.
+
+5
+00:00:23.766 --> 00:00:25.972
+Parabéns por concluir o curso!
+
+6
+00:00:26.422 --> 00:00:30.323
+Agora é praticar, construir projetos e continuar aprendendo.

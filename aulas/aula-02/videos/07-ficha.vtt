@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.844
+Agora vamos juntar tudo num programa completo.
+
+2
+00:00:03.294 --> 00:00:09.366
+O objetivo é mostrar uma ficha de cadastro bonita na tela, com título, bordas e dados alinhados.
+
+3
+00:00:09.816 --> 00:00:14.159
+Vamos usar print, sep, end, barra n e barra t.
+
+4
+00:00:15.509 --> 00:00:17.169
+Começando pela borda.
+
+5
+00:00:17.619 --> 00:00:21.253
+Olha que truque legal: igual entre aspas, vezes trinta.
+
+6
+00:00:21.703 --> 00:00:25.847
+Quando você multiplica um texto por um número, o Python repete o texto.
+
+7
+00:00:26.297 --> 00:00:28.945
+Então isso desenha trinta sinais de igual.
+
+8
+00:00:29.395 --> 00:00:31.322
+Sem precisar digitar um por um.
+
+9
+00:00:32.672 --> 00:00:34.135
+Agora os dados.
+
+10
+00:00:34.585 --> 00:00:38.961
+Uso barra t depois de cada rótulo, para os valores ficarem alinhados.
+
+11
+00:00:39.411 --> 00:00:45.391
+E no último print, uso end com duas quebras de linha, para deixar uma linha em branco antes do rodapé.
+
+12
+00:00:46.741 --> 00:00:50.433
+E o rodapé, com um sep diferente e um símbolo de verificado.
+
+13
+00:00:50.883 --> 00:00:56.107
+Rodando o programa, aparece uma ficha organizada, com bordas em cima e embaixo.
+
+14
+00:00:56.557 --> 00:01:02.199
+Com quatro ferramentas simples, você já consegue deixar a saída do seu programa caprichada.
+
+15
+00:01:03.549 --> 00:01:04.989
+Fechando a aula.
+
+16
+00:01:05.439 --> 00:01:08.934
+O print aceita vários valores separados por vírgula.
+
+17
+00:01:09.384 --> 00:01:11.996
+O sep e o end controlam o formato.
+
+18
+00:01:12.446 --> 00:01:15.221
+Barra n quebra linha, barra t alinha.
+
+19
+00:01:15.671 --> 00:01:17.795
+E comentários explicam o porquê.
+
+20
+00:01:18.245 --> 00:01:21.299
+Agora vá praticar, porque é praticando que fica.
+
+21
+00:01:21.749 --> 00:01:23.223
+Até a próxima!

@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.473
+O split quebra um texto em pedaços.
+
+2
+00:00:02.923 --> 00:00:06.197
+Sem argumento, ele separa pelos espaços.
+
+3
+00:00:06.647 --> 00:00:09.410
+O resultado é uma lista, com cada palavra.
+
+4
+00:00:09.860 --> 00:00:15.921
+Listas são o assunto do bloco três, mas já dá para usar: len da lista diz quantas palavras a frase tem.
+
+5
+00:00:16.371 --> 00:00:20.527
+Você também pode separar por outro caractere, como split vírgula.
+
+6
+00:00:21.877 --> 00:00:25.476
+O join faz o contrário: junta pedaços usando um separador.
+
+7
+00:00:25.926 --> 00:00:28.109
+O separador vem antes do ponto.
+
+8
+00:00:28.559 --> 00:00:31.519
+Barra ponto join junta as partes com barras.
+
+9
+00:00:31.969 --> 00:00:35.081
+Split e join são um par que você vai usar o tempo todo.
+
+10
+00:00:36.430 --> 00:00:39.658
+Um detalhe importante: strings são imutáveis.
+
+11
+00:00:40.108 --> 00:00:42.871
+Você não pode trocar uma letra diretamente.
+
+12
+00:00:43.321 --> 00:00:44.993
+Tentar dá TypeError.
+
+13
+00:00:45.443 --> 00:00:50.702
+Os métodos, como upper e replace, não mudam o texto original: eles criam um texto novo.
+
+14
+00:00:51.152 --> 00:00:55.495
+Por isso, quando quiser guardar o resultado, atribua de volta à variável.
+
+15
+00:00:56.844 --> 00:00:59.805
+Fechando a aula e o conteúdo do bloco dois.
+
+16
+00:01:00.255 --> 00:01:03.726
+Índices começam em zero e menos um é o último.
+
+17
+00:01:04.176 --> 00:01:06.324
+Fatiamento pega pedaços.
+
+18
+00:01:06.774 --> 00:01:10.582
+Os métodos fazem quase tudo que você precisar com textos.
+
+19
+00:01:11.032 --> 00:01:13.099
+E strings são imutáveis.
+
+20
+00:01:13.549 --> 00:01:18.239
+Depois dos exercícios, tem o projetinho do bloco: um jogo de adivinhação.
+
+21
+00:01:18.689 --> 00:01:19.827
+Até lá!

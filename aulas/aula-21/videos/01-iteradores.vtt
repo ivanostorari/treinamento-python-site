@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:00.952
+Olá!
+
+2
+00:00:01.402 --> 00:00:05.431
+Hoje vamos abrir o capô do Python e ver como o for funciona por dentro.
+
+3
+00:00:05.881 --> 00:00:12.347
+Depois, você vai aprender duas ferramentas muito usadas em código profissional: geradores e decoradores.
+
+4
+00:00:12.797 --> 00:00:16.280
+Parecem avançadas, mas com calma ficam simples.
+
+5
+00:00:17.630 --> 00:00:21.160
+Uma lista é um iterável: algo que pode ser percorrido.
+
+6
+00:00:21.610 --> 00:00:29.098
+Quando você escreve um for, o Python chama iter na lista, e recebe um iterador, que é um objeto que sabe entregar o próximo item.
+
+7
+00:00:29.548 --> 00:00:35.539
+Depois chama next, várias vezes, até o iterador avisar que acabou, com a exceção StopIteration.
+
+8
+00:00:35.989 --> 00:00:39.402
+O for faz tudo isso escondido, e para de forma elegante.
+
+9
+00:00:40.752 --> 00:00:44.572
+Você pode criar suas próprias classes que funcionam no for.
+
+10
+00:00:45.022 --> 00:00:53.288
+Basta implementar dois métodos: dunder iter, que devolve o iterador, e dunder next, que entrega o próximo valor ou lança StopIteration.
+
+11
+00:00:53.738 --> 00:00:56.443
+Funciona, mas é bastante código.
+
+12
+00:00:56.893 --> 00:00:59.099
+E é aí que entram os geradores.

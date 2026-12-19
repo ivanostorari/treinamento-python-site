@@ -1,0 +1,65 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.529
+Você pode entregar vários valores para o print de uma vez.
+
+2
+00:00:03.979 --> 00:00:05.942
+É só separar por vírgula.
+
+3
+00:00:06.392 --> 00:00:11.210
+Aqui eu tenho três argumentos: o texto Tenho, o número trinta e o texto anos.
+
+4
+00:00:11.660 --> 00:00:15.619
+O print mostra os três na mesma linha, com um espaço entre eles.
+
+5
+00:00:16.969 --> 00:00:19.650
+E se eu não quiser espaço entre os valores?
+
+6
+00:00:20.100 --> 00:00:22.806
+Aí entra o sep, que vem de separador.
+
+7
+00:00:23.256 --> 00:00:29.223
+Escrevendo sep igual a barra, o print coloca uma barra entre os valores, em vez do espaço.
+
+8
+00:00:29.673 --> 00:00:31.902
+Olha que útil para montar uma data.
+
+9
+00:00:33.252 --> 00:00:37.339
+Normalmente, depois de cada print, o Python pula para a próxima linha.
+
+10
+00:00:37.789 --> 00:00:40.784
+Quem controla isso é o end, que quer dizer final.
+
+11
+00:00:41.234 --> 00:00:46.470
+Se eu escrevo end igual a três pontinhos, o print termina com três pontos e não pula de linha.
+
+12
+00:00:46.920 --> 00:00:49.695
+Por isso o próximo print continua na mesma linha.
+
+13
+00:00:51.045 --> 00:00:53.820
+Resumindo: a vírgula separa os valores.
+
+14
+00:00:54.270 --> 00:00:58.043
+O sep diz o que vai entre eles, e o padrão é um espaço.
+
+15
+00:00:58.493 --> 00:01:02.185
+O end diz o que vai no final, e o padrão é pular de linha.
+
+16
+00:01:02.635 --> 00:01:04.806
+Você vai usar muito esses dois.

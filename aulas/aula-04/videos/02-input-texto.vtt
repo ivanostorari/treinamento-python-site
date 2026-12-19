@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.717
+Agora uma armadilha que pega todo iniciante.
+
+2
+00:00:03.167 --> 00:00:06.952
+Peço a idade, a pessoa digita trinta, e eu tento somar um.
+
+3
+00:00:07.402 --> 00:00:08.830
+Dá TypeError!
+
+4
+00:00:09.280 --> 00:00:10.290
+Por quê?
+
+5
+00:00:10.740 --> 00:00:13.073
+Porque o input sempre devolve texto.
+
+6
+00:00:13.523 --> 00:00:18.016
+O que está guardado em idade é o texto trinta, entre aspas, e não o número.
+
+7
+00:00:18.466 --> 00:00:20.405
+E texto mais número não dá.
+
+8
+00:00:21.755 --> 00:00:25.807
+Dá para confirmar com a função type, que vimos na aula passada.
+
+9
+00:00:26.257 --> 00:00:29.752
+Mesmo digitando só números, o tipo é str.
+
+10
+00:00:30.202 --> 00:00:32.268
+Para o input, tudo é texto.
+
+11
+00:00:32.718 --> 00:00:36.131
+Então, se você quiser fazer conta, precisa converter.
+
+12
+00:00:37.481 --> 00:00:41.347
+A solução é a função int, que converte um texto em número inteiro.
+
+13
+00:00:41.797 --> 00:00:43.771
+Coloco o input dentro do int.
+
+14
+00:00:44.221 --> 00:00:49.806
+O Python primeiro faz a pergunta, recebe o texto trinta, e o int transforma no número trinta.
+
+15
+00:00:50.256 --> 00:00:54.551
+Agora a conta funciona: ano que vem você terá trinta e um anos.
+
+16
+00:00:55.901 --> 00:01:01.474
+Se o número pode ter casas decimais, como altura, peso ou preço, use float em vez de int.
+
+17
+00:01:01.924 --> 00:01:07.009
+Atenção: o usuário precisa digitar com ponto, um ponto setenta e cinco.
+
+18
+00:01:07.459 --> 00:01:10.141
+Com vírgula, o Python não entende e dá erro.
+
+19
+00:01:10.591 --> 00:01:13.354
+Mais para frente a gente aprende a tratar isso.
+
+20
+00:01:14.704 --> 00:01:19.569
+E existe o caminho contrário: a função str transforma um número em texto.
+
+21
+00:01:20.019 --> 00:01:22.410
+Assim você pode juntar com o mais.
+
+22
+00:01:22.860 --> 00:01:28.073
+Mas, sinceramente, na maioria das vezes a f-string resolve isso de um jeito mais bonito.
