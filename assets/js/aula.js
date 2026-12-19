@@ -99,6 +99,7 @@
     btnConcluir.setAttribute("aria-pressed", String(feita));
     btnConcluir.textContent = feita ? "✓ Aula concluída (clique para desmarcar)" : "✓ Marcar aula como concluída";
     btnConcluir.classList.toggle("secundario", feita);
+    btnConcluir.classList.toggle("verde", !feita);
     estadoConcluida.textContent = msg || (feita ? "Concluída. Siga para a próxima aula quando quiser."
       : "Quando você assistir todos os vídeos, ela é marcada sozinha.");
   }
@@ -113,17 +114,22 @@
     return [...dados.videos, ...dados.videos_exercicios].every((v) => vistos.has(v.id));
   }
   if (btnConcluir) {
-    btnConcluir.addEventListener("click", () => definirConcluida(!lerConcluidas().has(dados.numero)));
+    btnConcluir.addEventListener("click", () => {
+      const marcar = !lerConcluidas().has(dados.numero);
+      gravar("desmarcada", !marcar); // quem desmarcou à mão não é remarcado ao abrir a página
+      definirConcluida(marcar);
+    });
     document.addEventListener("video-visto", () => {
       if (viuTudo() && !lerConcluidas().has(dados.numero))
         definirConcluida(true, "Você assistiu todos os vídeos, então marquei esta aula como concluída.");
     });
-    if (viuTudo() && !lerConcluidas().has(dados.numero)) definirConcluida(true);
+    if (viuTudo() && !lerConcluidas().has(dados.numero) && !ler("desmarcada", false)) definirConcluida(true);
     else mostrarConcluida();
   }
 
   /* ---------- Prática com Pyodide ---------- */
-  const workerUrl = $("#pratica").dataset.worker + location.search;
+  const baseWorker = $("#pratica").dataset.worker;
+  const workerUrl = baseWorker + (location.search ? (baseWorker.includes("?") ? "&" : "?") + location.search.slice(1) : "");
   let worker, pedidos = {}, proximoId = 1, carregado = false;
   const estado = $("#estado");
 
